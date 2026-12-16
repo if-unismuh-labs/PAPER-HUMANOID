@@ -2,8 +2,13 @@
 DS002,Hot for Robots! (state sexual arousal and willingness to engage erotically with robots),B,2022,not reported,yes
 DS005,Persuasive power of robot touch (NAO; Hoffmann & Kraemer 2021) - S1 Dataset,B,2021,not reported,yes
 DS006,Gaze behaviour toward women vs gynoid robots (Szczuka & Kraemer 2019),B,2019,not reported,yes
+DS010,Explicit and implicit attractiveness of sex robots vs women (Szczuka & Kraemer 2017),B,2017,not reported,yes
+DS300,Flirting with or through media: sexual attractiveness of a flirtatious voice assistant vs computer-mediated human (Szczuka 2022),B,2022,not reported,yes
+DS301,Uncanny valley and mucosal immune activation (sIgA) in VR with cartoon/uncanny/realistic agents (Diekhof et al. 2025),B,2025,not reported,yes
+DS302,Age-related differences in fixation pattern on a companion robot (Oh & Ju 2020),B,2020,not reported,yes
+DS303,Sexual attraction modulates interpersonal distance and approach-avoidance toward virtual persons in VR (Welsch et al. 2020),B,2020,not reported,yes
+DS401,"Falling in love with AI virtual agents: physical attractiveness, perceived interactivity and parasocial romantic relationships - behavioral + fNIRS beta data (OSF kgq67)",B,2026,not reported,yes
 DS003,Technically in Love (individual differences and sexual/platonic relationships with robots),C,2024,not reported,yes
-DS010,Explicit and implicit attractiveness of sex robots vs women (Szczuka & Kraemer 2017),C,2017,not reported,yes
 DS012,Robot Intimacy Receptivity Scale (RIRS) validation (Balazadeh & Kajonius 2025),C,2025,not reported,yes
 DS020,RIRS Arabic-speaking validation dataset (OSF 9qnct),C,2026,not reported,yes
 DS021,"Sex robots and personality (Dube et al., CHB 2022; OSF x3pna)",C,2022,not reported,yes
@@ -11,6 +16,12 @@ DS025,Self-disclosure to a robot and liking/social attraction (Mou et al. 2023),
 DS126,Becoming Human: anthropomorphism and authenticity influence romantic attractiveness of chat agents (supplement),C,2025,not reported,yes
 DS215,Lonely Hearts & Artificial Minds: survey on relationships with AI companions vs AI assistants (openICPSR),C,2025,2024-11-21..2024-12-21,yes
 DS216,Romantic relationships between humans and chatbots: romantic fantasy and relationship intensity (Ebner & Szczuka 2026),C,2026,not reported,yes
+DS305,Virtually in love: romantic anthropomorphism and desire for a real-world relationship with a virtual agent (Koike et al. 2022),C,2022,not reported,yes
+DS307,A 50 ms exposure elicits the uncanny valley: attractiveness/eeriness/humanness of human-robot morphs (Yam et al. 2024),C,2024,not reported,yes
+DS308,"Agent vs avatar ECAs: humanness, eeriness and attractiveness (Thaler et al. 2020)",C,2020,not reported,yes
+DS309,"Give me space: sex, attractiveness and mind perception and comfort distance for humans vs humanoid robots (Pazhoohi et al. 2023)",C,2023,not reported,yes
+DS310,"Team robot identification theory: robot attractiveness, social attraction and team performance (You & Robert 2022)",C,2022,not reported,yes
+DS400,No Red Romance for Robots? Investigating the Red Attraction Effect in Humanlike Robots (OSF jfuy7),C,2026,not reported,yes
 DS001,AFFECT-HRI: physiological data for affective computing in HRI with anthropomorphic service robots,D,2024,not reported in readme (folder snapshot anonymized 2023-10-23),yes
 DS004,"Dynamics of human-robot trust attitude and behaviour (anthropomorphism x failure type), Exp. 1-2",D,2023,not reported,yes
 DS007,Amygdala activation in controlled vs automatic evaluations of humanoid robots (fMRI),D,2024,not reported,yes
@@ -60,6 +71,23 @@ DS142,Raw HRV & EDA for 'When questionnaires hide a difference: replay speed in 
 DS205,Uncanny Valley Effect: Electrophysiological Measures - EEG data (Yamaguchi),D,2025,"2023 (behavioural file dates, INSPECTED s01: 2023-05-02)",yes
 DS206,"Uncanny Valley Effect: explicit and implicit measures (affective priming, SC-IAT) of robot faces (Yamaguchi et al., IJHCS 2025)",D,2025,not reported,yes
 DS218,Uncanny but not confusing: multisite mouse-tracking study of 182 robot/human faces (Mathur et al.),D,2020,not reported,yes
+DS313,Shape/decoration of anthropomorphic robot design: UEQ and eye tracking (Song 2025),D,2025,not reported,yes
+DS314,Receiving human and android facial mimicry: empathy and salivary oxytocin (Hsu et al. 2025),D,2025,not reported,yes
+DS315,Electrodermal and behavioural responses to human vs AI-generated faces (Panozzo 2026 preprint),D,2026,not reported,yes
+DS316,EEG and subjective responses to a hyperrealistic virtual influencer (Lee & Seock 2026),D,2026,not reported,yes
+DS317,Degree of anthropomorphism of robots: ERP/ERSP and affection ratings (Wu et al. 2024),D,2024,not reported,yes
+DS318,Humanoid robot design preferences with EEG and eye tracker (Liu et al. 2019),D,2019,not reported,yes
+DS319,Tactile interaction with Pepper: SCR and impressions (Zhou et al. 2021),D,2021,not reported,yes
+DS320,Touching body parts of a humanoid robot is physiologically arousing (Li et al. 2017),D,2017,not reported,yes
+DS321,"Emotional expressiveness of a female digital human: loneliness, stress, HR/EDA (Loveys et al. 2021)",D,2021,not reported,yes
+DS322,Haptic biosignals and proxemics toward VR agents (Ooms et al. 2025),D,2025,not reported,yes
+DS323,Haptic pattern similarity and social perceptions of VR agents (Jang et al. 2025),D,2025,not reported,yes
+DS324,Gender and attractiveness of motion and proximity to virtual walkers (Zibrek et al. 2020),D,2020,not reported,yes
+DS325,Realistic appearance of virtual characters in VR: appeal/affinity and proximity (Zibrek et al. 2017; 2018),D,2018,not reported,yes
+DS326,Hybrid-face robot: EEG responses to expressions (Wairagkar et al. 2021),D,2021,not reported,yes
+DS327,Global eye-tracking metrics for humanoid robot design (Li et al. 2020) and attention/decision-making in robot appearance selection (Khoo et al. 2022),D,2020,not reported,yes
+DS328,"Robot gaze and voice human-likeness: subjective perception, visual attention (Li & Guo 2022)",D,2022,not reported,yes
+DS402,EEG Data for Emotive Response to Robot Facial Expressions (Miko robot; Wairagkar et al.),D,2021,not reported,yes
 DS009,"EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",E,2022,not reported,yes
 DS023,"Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",E,2023,not reported,yes
 DS111,Uncanny valley and hierarchy of facial features along human-likeness continua: eye-tracking (avatar-human morphs),E,2020,not reported,yes
@@ -75,6 +103,10 @@ DS212,"MatchNMingle (Mingle part on 4TU.ResearchData; speed dates + cocktail par
 DS217,Mathur & Reichling robot-face mechano-humanness and likability norms (89 faces; aggregate file redistributed in Yamaguchi OSF),E,2016,not reported,no
 DS219,ABOT (Anthropomorphic roBOT) Database - 251 real-world robots with human-likeness scores,E,2018,not reported,yes
 DS220,Replication data: No evidence that facial attractiveness enhances gaze cueing (gaze-contingent eye tracking; Roth & Terburg),E,2026,not reported,yes
+DS304,Differential gaze patterns in facial attractiveness and beauty evaluation of virtual characters (Shi et al. 2026),E,2026,not reported,yes
+DS306,"Avatar facial anthropomorphism: body ownership, attractiveness, social presence and collaborative performance (Dubosc et al. 2021; Gorisse et al. 2020)",E,2021,not reported,yes
+DS311,Generative brain-computer interface for personally attractive GAN faces (Spapé et al. 2021),E,2021,not reported,yes
+DS312,Biting the forbidden fruit: flirting with a virtual agent and attraction to real alternatives (Birnbaum et al. 2022),E,2022,not reported,yes
 DS026,Lonely human and dominant robot: similarity vs complementary attraction (Yu & Fan 2024; six studies),X,2024,not reported,yes
 DS027,Intimacy with socially interactive AI: preferences for physical robots vs virtual agents by relationship type (Liang & Ollier-Malaterre 2026),X,2026,not reported,yes
 DS124,UE-HRI: user engagement in spontaneous HRI with Pepper,X,2017,not reported,yes
@@ -92,13 +124,22 @@ DS227,Replika / AI-companion app-review and community-sentiment datasets (Zenodo
 DS228,"Friends, lovers or nothing: perceptions of sex robots and platonic love robots (Nordmo et al. 2020)",X,2020,not reported,yes
 DS229,"Otakuism and the appeal of sex robots (Appel, Marker & Mara 2019)",X,2019,not reported,yes
 DS230,Moral psychology of sex robots: pathogen disgust and condemnation (Koverola et al.; OSF),X,2018,not reported,yes
-YEAR_2017,3 datasets published in 2017,C:1; D:1; X:1,2017,,yes
-YEAR_2018,4 datasets published in 2018,D:2; E:1; X:1,2018,,yes
-YEAR_2019,6 datasets published in 2019,B:1; D:1; E:2; X:2,2019,,yes
-YEAR_2020,6 datasets published in 2020,D:3; E:1; X:2,2020,,yes
-YEAR_2021,5 datasets published in 2021,B:1; D:1; E:2; X:1,2021,,yes
-YEAR_2022,8 datasets published in 2022,B:1; C:1; D:2; E:3; X:1,2022,,yes
-YEAR_2023,9 datasets published in 2023,C:1; D:6; E:1; X:1,2023,,yes
-YEAR_2024,14 datasets published in 2024,C:1; D:10; E:1; X:2,2024,,yes
-YEAR_2025,14 datasets published in 2025,C:3; D:9; E:1; X:1,2025,,yes
-YEAR_2026,23 datasets published in 2026,C:2; D:14; E:2; X:5,2026,,yes
+DS329,Assessment of perceived attractiveness/usability of RAMCIP robotic assistant (Gerłowska et al. 2018),X,2018,not reported,yes
+DS330,Dating a synthetic character is like dating a man (Hoorn et al. 2018),X,2018,not reported,yes
+DS331,Real is the new sexy: perceived realness and self-reported sexual arousal to images (Marini et al. 2024),X,2024,not reported,yes
+DS332,Avoidance of novelty contributes to the uncanny valley (Sasaki et al. 2017),X,2017,not reported,yes
+DS333,Artificial companions shape embodied desire and human attraction (Bruni 2026),X,2026,not reported,yes
+DS334,Enhancement of handshake attraction through multimodal stimulation (Kumagai & Nonomura 2023),X,2023,not reported,yes
+DS335,Perceptions and responsiveness to intimacy with robots (Edirisinghe & Cheok 2018),X,2018,not reported,yes
+DS336,Digital coach for low-literate learners (Schouten et al. 2017),X,2017,not reported,yes
+DS337,Physical attractiveness as equalizer for virtual vs human influencers (Kuo & Le 2025),X,2025,not reported,yes
+YEAR_2017,6 datasets published in 2017,B:1; D:2; X:3,2017,,yes
+YEAR_2018,8 datasets published in 2018,D:3; E:1; X:4,2018,,yes
+YEAR_2019,7 datasets published in 2019,B:1; D:2; E:2; X:2,2019,,yes
+YEAR_2020,11 datasets published in 2020,B:2; C:1; D:5; E:1; X:2,2020,,yes
+YEAR_2021,11 datasets published in 2021,B:1; D:5; E:4; X:1,2021,,yes
+YEAR_2022,13 datasets published in 2022,B:2; C:3; D:3; E:4; X:1,2022,,yes
+YEAR_2023,11 datasets published in 2023,C:2; D:6; E:1; X:2,2023,,yes
+YEAR_2024,17 datasets published in 2024,C:2; D:11; E:1; X:3,2024,,yes
+YEAR_2025,20 datasets published in 2025,B:1; C:3; D:13; E:1; X:2,2025,,yes
+YEAR_2026,29 datasets published in 2026,B:1; C:3; D:16; E:3; X:6,2026,,yes

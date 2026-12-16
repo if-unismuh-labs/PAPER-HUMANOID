@@ -16,3 +16,12 @@ DS227,Replika / AI-companion app-review and community-sentiment datasets (Zenodo
 DS228,"Friends, lovers or nothing: perceptions of sex robots and platonic love robots (Nordmo et al. 2020)",X,No explicit attraction instrument; data on request only.,Supplementary,,10.3389/fpsyg.2020.00355,DOCUMENTATION_READ
 DS229,"Otakuism and the appeal of sex robots (Appel, Marker & Mara 2019)",X,No explicit attraction instrument; no data statement/repository found.,Supplementary,,10.3389/fpsyg.2019.00569,DOCUMENTATION_READ
 DS230,Moral psychology of sex robots: pathogen disgust and condemnation (Koverola et al.; OSF),X,Moral judgement of others' sex-robot use; no attraction measure.,OSF,,,METADATA_ONLY
+DS329,Assessment of perceived attractiveness/usability of RAMCIP robotic assistant (Gerłowska et al. 2018),X,AttrakDiff/UEQ product attractiveness; questionnaire only; N=18.,Other,,10.3389/fneur.2018.00392,METADATA_ONLY
+DS330,Dating a synthetic character is like dating a man (Hoorn et al. 2018),X,Speed-date Turing test with virtual human (N=54); no verified attraction instrument or paired physiology/behavior.,Other,,10.1007/s12369-018-0496-1,METADATA_ONLY
+DS331,Real is the new sexy: perceived realness and self-reported sexual arousal to images (Marini et al. 2024),X,"Sexual arousal self-report (not attraction), online, no paired modality.",Other,,10.1080/02699931.2023.2296581,METADATA_ONLY
+DS332,Avoidance of novelty contributes to the uncanny valley (Sasaki et al. 2017),X,Eeriness only.,Other,,10.3389/fpsyg.2017.01792,METADATA_ONLY
+DS333,Artificial companions shape embodied desire and human attraction (Bruni 2026),X,Theoretical article; no participants.,Other,,10.3389/fpsyg.2026.1966880,METADATA_ONLY
+DS334,Enhancement of handshake attraction through multimodal stimulation (Kumagai & Nonomura 2023),X,Attraction toward pop-idol picture with tactile grip; no robot/agent target.,Other,,10.3390/technologies11040086,METADATA_ONLY
+DS335,Perceptions and responsiveness to intimacy with robots (Edirisinghe & Cheok 2018),X,User-perception survey; no paired modality verified.,Other,,10.1007/978-3-319-76369-9_11,METADATA_ONLY
+DS336,Digital coach for low-literate learners (Schouten et al. 2017),X,No attraction measure; off-topic.,Other,,10.1109/tlt.2017.2698471,METADATA_ONLY
+DS337,Physical attractiveness as equalizer for virtual vs human influencers (Kuo & Le 2025),X,Survey/experiment self-report only (likely C at best); no paired modality.,Other,,10.1016/j.apmrv.2025.100359,METADATA_ONLY

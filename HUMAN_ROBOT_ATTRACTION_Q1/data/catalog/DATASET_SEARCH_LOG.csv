@@ -193,6 +193,733 @@ robot attractiveness,GitHub search/repositories (gh api),2026-12-16,24,0,total=2
 social robot engagement dataset,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
 human robot interaction eye tracking dataset,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
 seed exclusion,scope rule,2026-12-16,0,0,"AFFECT-HRI, OSF htzny, OSF rv8xg, MultiPhysio-HRC, SenseCobot (incl. SenseCobotFusion), HRI-SENSE, MHHRI seen in results but not re-audited (other agent).",hri_search_log.json
+(titles.title:attraction OR descriptions.description:attraction) AND (robot OR robots OR android OR humanoid),DataCite API resource-type=dataset,2026-12-16 (UTC; time not recorded),14,0,dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""interpersonal attraction"" robot",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""physical attractiveness"" robot",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness android,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness humanoid,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sex robot""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sex robots""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+gynoid,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),31,0,dataset-repository search by previous agent; total hits=31; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+romantic robot,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""social attraction"" robot",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"attraction humanoid ""skin conductance""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot attractiveness ""eye tracking""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot pupil attractiveness,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""uncanny valley"" attractiveness",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""uncanny valley"" physiological",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Geminoid,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+android Erica,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot voice attractiveness,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot companion intimacy,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"Godspeed ""heart rate""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Godspeed robot,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),5,0,dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+LOVOT,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Harmony robot,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),6,0,dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Pepper robot attraction,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot attractiveness,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractive robot,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),10,0,dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attract* AND robot*,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=178; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness AND robot*,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attraction AND robot* AND (participants OR questionnaire),DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""heart rate"" AND questionnaire",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),5,0,dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""skin conductance""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),9,0,dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""electrodermal""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),29,0,dataset-repository search by previous agent; total hits=29; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""galvanic skin response""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),16,0,dataset-repository search by previous agent; total hits=16; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND pupil*,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),43,0,dataset-repository search by previous agent; total hits=43; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""eye tracking"" AND participants",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),42,0,dataset-repository search by previous agent; total hits=42; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+android AND robot AND participants,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+humanoid AND physiological,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),15,0,dataset-repository search by previous agent; total hits=15; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""social robot"" AND physiological",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),6,0,dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""uncanny valley"" AND robot*",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),14,0,dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""uncanny valley""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),54,0,dataset-repository search by previous agent; total hits=54; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+sex* AND robot* AND survey,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),15,0,dataset-repository search by previous agent; total hits=15; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+intimacy AND robot*,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),10,0,dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+love AND robot* AND participants,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""human-robot interaction"" AND attract*",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+companion robot AND loneliness,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""robot appearance"" AND participants",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),10,0,dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"attractiveness AND (avatar OR ""virtual agent"" OR ""virtual character"" OR chatbot)",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"attraction AND (avatar OR ""virtual agent"" OR chatbot OR ""conversational agent"")",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"attractiveness AND ""uncanny""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+eeriness AND attractiveness,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+eeriness AND robot*,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""humanness"" AND ""eeriness""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND romantic,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""sexual""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),27,0,dataset-repository search by previous agent; total hits=27; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sexbot""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""love doll"" OR ""sex doll""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""artificial partner"" OR ""artificial companion""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),9,0,dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""voice"" AND attractiveness",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""robot"" AND ""physical attractiveness""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""robot"" AND ""social attraction""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""robot"" AND ""task attraction""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""McCroskey"" AND (robot OR agent)",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""Godspeed""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),23,0,dataset-repository search by previous agent; total hits=23; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""Godspeed questionnaire""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),9,0,dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""likeability"" AND robot* AND physiological",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""facial EMG""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot* AND ""heart rate variability"" AND social",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),8,0,dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND EEG AND participants AND social,DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),20,0,dataset-repository search by previous agent; total hits=20; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""humanoid robot"" AND participants",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),44,0,dataset-repository search by previous agent; total hits=44; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""android robot""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""social robot"" AND experiment AND data",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),13,0,dataset-repository search by previous agent; total hits=13; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""Pepper"" AND robot AND participants",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),8,0,dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""NAO"" AND robot AND participants AND questionnaire",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""Furhat""",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),13,0,dataset-repository search by previous agent; total hits=13; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""Sophia"" AND robot",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),11,0,dataset-repository search by previous agent; total hits=11; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""Erica"" AND robot",DataCite API resource-type-id=dataset,2026-12-16 (UTC; time not recorded),6,0,dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),8,0,dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attraction robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+interpersonal attraction robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+physical attractiveness robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+sex robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),25,0,dataset-repository search by previous agent; total hits=25; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+sex robots,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),31,0,dataset-repository search by previous agent; total hits=31; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+gynoid,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+romantic robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot love,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),5,0,dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+social attraction robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness android,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness humanoid,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot skin conductance,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot heart rate,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),17,0,dataset-repository search by previous agent; total hits=17; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot pupil,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),12,0,dataset-repository search by previous agent; total hits=12; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot eye tracking attractiveness,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+uncanny valley attractiveness,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+uncanny valley physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Geminoid,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Erica android,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot voice attractiveness,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot intimacy,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),9,0,dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Godspeed heart rate,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+LOVOT,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Pepper robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),27,0,dataset-repository search by previous agent; total hits=27; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot attractive,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness virtual agent,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness avatar physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot sexual arousal,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+erotic robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot partner relationship,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),9,0,dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot companion loneliness physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+humanoid robot electrodermal,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+humanoid robot EEG,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),8,0,dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+android robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),15,0,dataset-repository search by previous agent; total hits=15; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot touch skin conductance,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot gaze skin conductance,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot facial EMG,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),7,0,dataset-repository search by previous agent; total hits=7; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Szczuka,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),13,0,dataset-repository search by previous agent; total hits=13; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Kramer robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+uncanny valley eye tracking,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+uncanny valley EEG,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),6,0,dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot face attractiveness,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot gender attractiveness,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+dating robot,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot speed dating,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+chatbot romantic attraction,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+AI companion attraction,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot crush,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+sex doll,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),19,0,dataset-repository search by previous agent; total hits=19; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attractiveness,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=303; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attractiveness,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=313; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=attractiveness of robot,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=attractiveness of robot,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=attractive robot,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=attractive robot,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=sex robot,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),5,0,dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=sex robot,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=gynoid,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=gynoid,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=android,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=136; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=android,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),10,0,dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=interpersonal attraction,OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),7,0,dataset-repository search by previous agent; total hits=7; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=interpersonal attraction,OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),20,0,dataset-repository search by previous agent; total hits=20; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),303,0,dataset-repository search by previous agent; total hits=303; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),313,0,dataset-repository search by previous agent; total hits=313; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attraction (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),262,0,dataset-repository search by previous agent; total hits=262; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attraction (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),194,0,dataset-repository search by previous agent; total hits=194; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attractive (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),371,0,dataset-repository search by previous agent; total hits=371; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[title]=attractive (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),360,0,dataset-repository search by previous agent; total hits=360; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16 (UTC; time not recorded),313,0,dataset-repository search by previous agent; total hits=313; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+filter[description]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16 (UTC; time not recorded),705,0,dataset-repository search by previous agent; total hits=705; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.3389,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.3389",DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.1371,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.1371",DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17632,DataCite API (all types),2026-12-16 (UTC; time not recorded),5,0,dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.17632",DataCite API (all types),2026-12-16 (UTC; time not recorded),11,0,dataset-repository search by previous agent; total hits=11; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4121,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.4121",DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34894,DataCite API (all types),2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.34894",DataCite API (all types),2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17026,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.17026",DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34973,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.34973",DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5445,DataCite API (all types),2026-12-16 (UTC; time not recorded),5,0,dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.5445",DataCite API (all types),2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4119,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.4119",DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.7910,DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.7910",DataCite API (all types),2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.6084,DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=222; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.6084",DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=149; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5061,DataCite API (all types),2026-12-16 (UTC; time not recorded),14,0,dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.5061",DataCite API (all types),2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot AND attractiveness,https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot AND attraction,https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sex robot"" OR ""sex robots""",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"android AND robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR pupil)",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"humanoid AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil)",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""uncanny valley""",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot AND (romantic OR intimacy OR love),https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+Godspeed,https://dataverse.harvard.edu /api/search type=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot AND (attractiveness OR attraction OR attractive),https://borealisdata.ca /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil OR ""eye tracking"")",https://borealisdata.ca /api/search type=dataset,2026-12-16 (UTC; time not recorded),3,0,dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sex robot"" OR ""sex robots"" OR android OR humanoid",https://borealisdata.ca /api/search type=dataset,2026-12-16 (UTC; time not recorded),14,0,dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot AND (attractiveness OR attraction OR attractive),https://dataverse.no /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil OR ""eye tracking"")",https://dataverse.no /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sex robot"" OR ""sex robots"" OR android OR humanoid",https://dataverse.no /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot AND (attractiveness OR attraction OR attractive),https://data.aussda.at /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil OR ""eye tracking"")",https://data.aussda.at /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"""sex robot"" OR ""sex robots"" OR android OR humanoid",https://data.aussda.at /api/search type=dataset,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.17185 (DuEPublico UDE),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=162; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.4119 (Bielefeld PUB),DataCite API (all types),2026-12-16 (UTC; time not recorded),74,0,dataset-repository search by previous agent; total hits=74; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.35097 (KIT RADAR),DataCite API (all types),2026-12-16 (UTC; time not recorded),24,0,dataset-repository search by previous agent; total hits=24; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.5445 (KIT),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=1164; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.5878 (SND Sweden),DataCite API (all types),2026-12-16 (UTC; time not recorded),11,0,dataset-repository search by previous agent; total hits=11; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.18910 (Osaka Univ),DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.4121 (4TU),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=465; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.34973 (Radboud),DataCite API (all types),2026-12-16 (UTC; time not recorded),7,0,dataset-repository search by previous agent; total hits=7; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.17026 (DANS),DataCite API (all types),2026-12-16 (UTC; time not recorded),21,0,dataset-repository search by previous agent; total hits=21; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.34894 (DataverseNL),DataCite API (all types),2026-12-16 (UTC; time not recorded),44,0,dataset-repository search by previous agent; total hits=44; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.17632 (Mendeley),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=2168; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.25932 (?),DataCite API (all types),2026-12-16 (UTC; time not recorded),22,0,dataset-repository search by previous agent; total hits=22; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.48436 (TU Wien),DataCite API (all types),2026-12-16 (UTC; time not recorded),34,0,dataset-repository search by previous agent; total hits=34; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.18419 (DaRUS),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=847; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.17617 (Edmond),DataCite API (all types),2026-12-16 (UTC; time not recorded),40,0,dataset-repository search by previous agent; total hits=40; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.23668 (PsychArchives),DataCite API (all types),2026-12-16 (UTC; time not recorded),18,0,dataset-repository search by previous agent; total hits=18; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.5160 (PsychData),DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot* OR android OR humanoid prefix=10.17605 (OSF),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=7423; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Szczuka),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=146; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Krämer),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=6185; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Kramer AND Nicole),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=1263; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Bartneck),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=163; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(MacDorman),DataCite API (all types),2026-12-16 (UTC; time not recorded),33,0,dataset-repository search by previous agent; total hits=33; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Rosenthal-von der Pütten),DataCite API (all types),2026-12-16 (UTC; time not recorded),53,0,dataset-repository search by previous agent; total hits=53; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Mara AND Martina),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=3369; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Appel AND Markus),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=365; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Eyssel),DataCite API (all types),2026-12-16 (UTC; time not recorded),42,0,dataset-repository search by previous agent; total hits=42; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Kühne AND Katharina),DataCite API (all types),2026-12-16 (UTC; time not recorded),44,0,dataset-repository search by previous agent; total hits=44; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Ishiguro),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=1119; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Sato AND Wataru),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=380; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Minato),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=472; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Dubé AND Simon),DataCite API (all types),2026-12-16 (UTC; time not recorded),38,0,dataset-repository search by previous agent; total hits=38; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Döring AND Nicola),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=125; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Koverola),DataCite API (all types),2026-12-16 (UTC; time not recorded),33,0,dataset-repository search by previous agent; total hits=33; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Laakasuo),DataCite API (all types),2026-12-16 (UTC; time not recorded),92,0,dataset-repository search by previous agent; total hits=92; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Złotowski),DataCite API (all types),2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Stein AND Jan-Philipp),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=1163; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Wykowska),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=119; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Cross AND Emily),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=693; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Riddoch),DataCite API (all types),2026-12-16 (UTC; time not recorded),80,0,dataset-repository search by previous agent; total hits=80; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Kätsyri),DataCite API (all types),2026-12-16 (UTC; time not recorded),4,0,dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Ho AND Chin-Chang),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=917; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Zhang AND Jian AND pupil),DataCite API (all types),2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Hanson AND David),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=9167; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Nordmo),DataCite API (all types),2026-12-16 (UTC; time not recorded),40,0,dataset-repository search by previous agent; total hits=40; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Edwards AND Autumn),DataCite API (all types),2026-12-16 (UTC; time not recorded),19,0,dataset-repository search by previous agent; total hits=19; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+creators.name:(Ciardo),DataCite API (all types),2026-12-16 (UTC; time not recorded),100,0,dataset-repository search by previous agent; total hits=179; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot sexual arousal physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+sexual robot eye tracking,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+android attractiveness rating,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+humanoid robot attractiveness rating,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot appearance attractiveness physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+attractiveness uncanny valley robots,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot face preference eye tracking,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot kawaii,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot cuteness physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+cute robot heart rate,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot touch oxytocin,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+social robot oxytocin,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot hug physiological,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot hugging heart rate,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+android heart rate,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+humanoid robot pupil dilation,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot voice pupil,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),2,0,dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot voice skin conductance,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+mutual gaze robot skin conductance,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+robot companion love,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+human-robot romance,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),1,0,dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+red attraction robots,OSF SHARE index-card-search,2026-12-16 (UTC; time not recorded),0,0,dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry,recovery_lit_search_log.json
+"(robot OR android OR humanoid) AND (attraction OR attractiveness OR ""interpersonal attraction"") AND (""skin conductance"" OR EDA OR GSR OR ""heart rate"" OR EEG OR fNIRS OR pupil OR ""eye tracking"" OR oxytocin) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:30Z,50,0,hitCount=498 (resumed session query; kept count from title screening),recovery_lit_search_log.json
+"ABSTRACT:(robot OR android OR humanoid) AND ABSTRACT:(attractiveness OR ""interpersonal attraction"" OR ""social attraction"" OR ""physical attraction"") AND (ABSTRACT:(""skin conductance"" OR ""electrodermal"" OR ""heart rate"" OR EEG OR ERP OR fNIRS OR pupil* OR ""eye tracking"" OR ""eye-tracking"" OR gaze OR oxytocin)) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,3,2,hitCount=3,recovery_lit_search_log.json
+"ABSTRACT:(""sex robot"" OR ""sex doll"" OR gynoid OR ""sexual robot"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,50,0,hitCount=685,recovery_lit_search_log.json
+"ABSTRACT:(""uncanny valley"") AND ABSTRACT:(attractiveness OR attractive) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,5,1,hitCount=5,recovery_lit_search_log.json
+"ABSTRACT:(android OR geminoid OR ""android robot"") AND ABSTRACT:(attractiveness OR attraction) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,4,0,hitCount=4,recovery_lit_search_log.json
+ABSTRACT:(robot) AND ABSTRACT:(attractiveness) AND ABSTRACT:(voice) AND PUB_YEAR:[2017 TO 2026],EuropePMC,2026-12-16T19:31Z,0,0,hitCount=0,recovery_lit_search_log.json
+"ABSTRACT:(""virtual agent"" OR ""virtual character"" OR avatar OR ""embodied agent"") AND ABSTRACT:(attractiveness OR ""interpersonal attraction"") AND ABSTRACT:(""skin conductance"" OR ""heart rate"" OR EEG OR pupil* OR ""eye tracking"" OR gaze OR proxemic* OR distance) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,7,0,hitCount=7,recovery_lit_search_log.json
+"ABSTRACT:(robot) AND ABSTRACT:(proxemic* OR ""approach distance"" OR ""interpersonal distance"") AND ABSTRACT:(attractive*) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,0,0,hitCount=0,recovery_lit_search_log.json
+"ABSTRACT:(robot) AND ABSTRACT:(romantic OR ""romantic attraction"" OR love) AND ABSTRACT:(EEG OR ERP OR ""event-related"" OR fMRI OR fNIRS OR ""skin conductance"" OR pupil*) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,2,0,hitCount=2,recovery_lit_search_log.json
+ABSTRACT:(robot face*) AND ABSTRACT:(pupil* OR pupillometry) AND PUB_YEAR:[2017 TO 2026],EuropePMC,2026-12-16T19:32Z,5,0,hitCount=5,recovery_lit_search_log.json
+robot attractiveness eye tracking,OpenAlex,2026-12-16T19:32Z,50,3,,recovery_lit_search_log.json
+robot attractiveness skin conductance,OpenAlex,2026-12-16T19:32Z,50,0,,recovery_lit_search_log.json
+android attractiveness physiological,OpenAlex,2026-12-16T19:32Z,50,0,,recovery_lit_search_log.json
+sex robot eye tracking,OpenAlex,2026-12-16T19:32Z,50,0,,recovery_lit_search_log.json
+sex robot gaze attractiveness,OpenAlex,2026-12-16T19:32Z,50,1,,recovery_lit_search_log.json
+uncanny valley attractiveness EEG,OpenAlex,2026-12-16T19:32Z,50,3,,recovery_lit_search_log.json
+uncanny valley attractiveness eye tracking,OpenAlex,2026-12-16T19:33Z,50,1,,recovery_lit_search_log.json
+robot face pupil dilation attractiveness,OpenAlex,2026-12-16T19:33Z,50,1,,recovery_lit_search_log.json
+robot voice attractiveness heart rate,OpenAlex,2026-12-16T19:33Z,50,0,,recovery_lit_search_log.json
+interpersonal attraction robot physiological,OpenAlex,2026-12-16T19:33Z,50,1,,recovery_lit_search_log.json
+social attraction robot heart rate,OpenAlex,2026-12-16T19:33Z,50,0,,recovery_lit_search_log.json
+physical attraction robot gaze,OpenAlex,2026-12-16T19:33Z,50,1,,recovery_lit_search_log.json
+geminoid physiological response attractiveness,OpenAlex,2026-12-16T19:33Z,39,1,,recovery_lit_search_log.json
+robot attractiveness proxemics approach distance,OpenAlex,2026-12-16T19:33Z,50,0,,recovery_lit_search_log.json
+virtual agent attractiveness skin conductance,OpenAlex,2026-12-16T19:33Z,50,4,,recovery_lit_search_log.json
+avatar attractiveness eye tracking virtual reality,OpenAlex,2026-12-16T19:33Z,50,2,,recovery_lit_search_log.json
+robot attractiveness ERP,OpenAlex,2026-12-16T19:33Z,50,1,,recovery_lit_search_log.json
+attractive robot EEG,OpenAlex,2026-12-16T19:33Z,50,3,,recovery_lit_search_log.json
+sexual arousal robot physiological,OpenAlex,2026-12-16T19:33Z,50,4,,recovery_lit_search_log.json
+humanoid robot attractiveness fNIRS,OpenAlex,2026-12-16T19:33Z,50,2,,recovery_lit_search_log.json
+robot appearance attractiveness implicit measure,OpenAlex,2026-12-16T19:33Z,50,0,,recovery_lit_search_log.json
+McCroskey attraction robot,OpenAlex,2026-12-16T19:33Z,50,1,,recovery_lit_search_log.json
+robot attractiveness Godspeed physiological,OpenAlex,2026-12-16T19:33Z,50,2,,recovery_lit_search_log.json
+romantic robot neural responses,OpenAlex,2026-12-16T19:33Z,50,0,,recovery_lit_search_log.json
+gynoid robot visual attention,OpenAlex,2026-12-16T19:33Z,50,0,,recovery_lit_search_log.json
+robot attractiveness eye tracking,SemanticScholar,2026-12-16T19:34Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+sex robot gaze,SemanticScholar,2026-12-16T19:35Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+android attractiveness skin conductance,SemanticScholar,2026-12-16T19:36Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+uncanny valley attractiveness physiological,SemanticScholar,2026-12-16T19:36Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+robot interpersonal attraction heart rate,SemanticScholar,2026-12-16T19:37Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+robot attractiveness pupil,SemanticScholar,2026-12-16T19:38Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+attractive robot EEG event-related potential,SemanticScholar,2026-12-16T19:39Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+virtual agent attractiveness physiological arousal,SemanticScholar,2026-12-16T19:40Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+robot attractiveness approach distance proxemics,SemanticScholar,2026-12-16T19:40Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+robot voice attractiveness physiological,SemanticScholar,2026-12-16T19:41Z,0,0,error: ERR HTTP Error 429: ,recovery_lit_search_log.json
+robot attractiveness eye tracking,Crossref,2026-12-16T19:42Z,0,0,error,recovery_lit_search_log.json
+sex robot eye tracking,Crossref,2026-12-16T19:42Z,40,0,,recovery_lit_search_log.json
+uncanny valley attractiveness physiological,Crossref,2026-12-16T19:42Z,40,0,,recovery_lit_search_log.json
+interpersonal attraction robot physiological measures,Crossref,2026-12-16T19:42Z,0,0,error,recovery_lit_search_log.json
+robot attractiveness electrodermal,Crossref,2026-12-16T19:43Z,0,0,error,recovery_lit_search_log.json
+Ho MacDorman attractiveness index uncanny EEG,OpenAlex,2026-12-16T19:44Z,26,1,,recovery_lit_search_log.json
+Ho MacDorman attractiveness eeriness eye tracking,OpenAlex,2026-12-16T19:44Z,30,2,,recovery_lit_search_log.json
+android robot face attractiveness ERP,OpenAlex,2026-12-16T19:44Z,30,2,,recovery_lit_search_log.json
+service robot facial attractiveness event-related potentials,OpenAlex,2026-12-16T19:44Z,30,1,,recovery_lit_search_log.json
+robot face attractiveness N170 LPP,OpenAlex,2026-12-16T19:44Z,22,1,,recovery_lit_search_log.json
+humanoid robot face attractiveness eye movements,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+virtual character appeal proximity virtual reality,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+virtual human attractiveness interpersonal distance,OpenAlex,2026-12-16T19:45Z,30,3,,recovery_lit_search_log.json
+avatar attractiveness heart rate skin conductance,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+embodied conversational agent attractiveness physiological,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+speed dating robot,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+flirting robot,OpenAlex,2026-12-16T19:45Z,30,2,,recovery_lit_search_log.json
+robot flirting heart rate,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+sex doll eye tracking,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+sex robot implicit attitudes reaction time,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+sexual interest artificial partner gaze,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+attractiveness robot pupillometry,OpenAlex,2026-12-16T19:45Z,30,2,,recovery_lit_search_log.json
+erotic robot physiological arousal,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+android Geminoid skin conductance,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+android ERICA attractiveness,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+robot gender attractiveness eye tracking,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+robot appearance attractiveness EEG Kansei,OpenAlex,2026-12-16T19:45Z,30,1,,recovery_lit_search_log.json
+robot attractiveness heart rate variability,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+interpersonal attraction virtual agent skin conductance,OpenAlex,2026-12-16T19:45Z,30,2,,recovery_lit_search_log.json
+social robot attraction electrodermal activity,OpenAlex,2026-12-16T19:45Z,30,3,,recovery_lit_search_log.json
+attractive voice synthetic heart rate,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+synthetic voice attractiveness EEG,OpenAlex,2026-12-16T19:45Z,30,2,,recovery_lit_search_log.json
+robot voice attractiveness pupil,OpenAlex,2026-12-16T19:45Z,30,2,,recovery_lit_search_log.json
+uncanny valley approach avoidance behavior attractiveness,OpenAlex,2026-12-16T19:45Z,30,3,,recovery_lit_search_log.json
+robot hug oxytocin attraction,OpenAlex,2026-12-16T19:45Z,30,0,,recovery_lit_search_log.json
+"ABSTRACT:(""uncanny valley"") AND (ABSTRACT:(EEG OR ERP OR ""eye tracking"" OR ""eye-tracking"" OR pupil* OR ""skin conductance"" OR fMRI OR fNIRS OR EMG)) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,11,2,hitCount=11,recovery_lit_search_log.json
+"ABSTRACT:(robot*) AND ABSTRACT:(""attractiveness"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,26,4,hitCount=26,recovery_lit_search_log.json
+"ABSTRACT:(""virtual human"" OR ""virtual character*"" OR ""virtual agent*"") AND ABSTRACT:(attractiveness) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,4,0,hitCount=4,recovery_lit_search_log.json
+"ABSTRACT:(robot*) AND ABSTRACT:(""sexual"" OR ""romantic"") AND ABSTRACT:(""eye tracking"" OR ""eye-tracking"" OR gaze OR pupil* OR ""heart rate"" OR ""skin conductance"" OR EEG) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,2,0,hitCount=2,recovery_lit_search_log.json
+"ABSTRACT:(android OR humanoid) AND ABSTRACT:(face*) AND ABSTRACT:(ERP OR ""event-related potential*"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,0,0,hitCount=0,recovery_lit_search_log.json
+android robot attractiveness physiological,Crossref,2026-12-16T19:45Z,40,1,,recovery_lit_search_log.json
+robot facial attractiveness ERP,Crossref,2026-12-16T19:46Z,0,0,error,recovery_lit_search_log.json
+sex doll eye tracking attractiveness,Crossref,2026-12-16T19:46Z,0,0,error,recovery_lit_search_log.json
+virtual character attractiveness proximity,Crossref,2026-12-16T19:46Z,0,0,error,recovery_lit_search_log.json
+robot interpersonal attraction psychophysiology,Crossref,2026-12-16T19:47Z,0,0,error,recovery_lit_search_log.json
+Belda-Medina Calvo-Ferrer chatbot attractiveness 2022,OpenAlex,2026-12-16T19:55Z,5,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+Liu Sourina humanoid robot design preferences EEG eye tracker,OpenAlex,2026-12-16T19:55Z,5,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+Ho MacDorman measuring uncanny valley effect refinements indices humanness attractiveness eeriness,OpenAlex,2026-12-16T19:55Z,5,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+chatbot romantic attraction physiological,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+AI companion attraction heart rate experiment,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+voice assistant sexual attractiveness pupil,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+virtual reality sex robot sexual arousal measurement,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+robot attractiveness approach avoidance task,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+AI-generated faces attractiveness eye tracking,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+AI-generated faces attractiveness EEG,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+humanoid robot interpersonal distance attractiveness virtual reality,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+virtual agent romantic interest skin conductance speed date,OpenAlex,2026-12-16T20:07Z,30,0, (resumed session query; kept count from title screening),recovery_lit_search_log.json
+"ABSTRACT:(""social robot"" OR ""humanoid robot"" OR android) AND ABSTRACT:(""social attraction"" OR ""physical attraction"" OR ""task attraction"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T20:09Z,0,0,hitCount=0 (resumed session query; kept count from title screening),recovery_lit_search_log.json
+"ABSTRACT:(chatbot OR ""AI companion"" OR ""conversational agent"") AND ABSTRACT:(attraction OR attractiveness) AND ABSTRACT:(EEG OR ""heart rate"" OR ""skin conductance"" OR ""eye tracking"" OR pupil* OR fNIRS) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T20:11Z,0,0,hitCount=0 (resumed session query; kept count from title screening),recovery_lit_search_log.json
+"ABSTRACT:(""AI-generated"" OR ""artificial faces"" OR ""synthetic faces"") AND ABSTRACT:(attractiveness) AND ABSTRACT:(EEG OR ERP OR ""eye tracking"" OR pupil* OR ""skin conductance"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T20:11Z,1,0,hitCount=1 (resumed session query; kept count from title screening),recovery_lit_search_log.json
+OSF preprint API 3vtcz / rctg7 data links,OSF API v2 /preprints/,2026-12-16T20:15Z,2,2,"verification of data links for DS305, DS315",recovery_lit_search_log.json
+"OSF files listing 7uq6r, p6d9u, df79m",OSF API v2 /nodes/files,2026-12-16T20:15Z,3,2,p6d9u returned 401 (private),recovery_lit_search_log.json
+"Full-text verification PMC7173797, PMC7374295, PMC12028283, PMC8902147, PMC12365102, PMC8663575",Europe PMC fullTextXML,2026-12-16T20:15Z,6,6,"DA statements, instruments, N",recovery_lit_search_log.json
+Publisher/repository pages (deepblue You&Robert; TU/e Li&Guo; T&F Shi 2026; JMIR),web fetch,2026-12-16T20:15Z,4,0,403/blocked; not bypassed,recovery_lit_search_log.json
+pearl.plymouth.ac.uk/psy-research/728,web fetch,2026-12-16T20:15Z,1,1,Pazhoohi 2023 abstract,recovery_lit_search_log.json
+(titles.title:attraction OR descriptions.description:attraction) AND (robot OR robots OR android OR humanoid),DataCite API resource-type=dataset,2026-12-16,14,0,total=14 (previous agent),recovery_repo_search_log.json
+"""interpersonal attraction"" robot",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""physical attractiveness"" robot",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+attractiveness android,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+attractiveness humanoid,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""sex robot""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""sex robots""",DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+gynoid,DataCite API resource-type-id=dataset,2026-12-16,31,0,total=31 (previous agent),recovery_repo_search_log.json
+romantic robot,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""social attraction"" robot",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"attraction humanoid ""skin conductance""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"robot attractiveness ""eye tracking""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot pupil attractiveness,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""uncanny valley"" attractiveness",DataCite API resource-type-id=dataset,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+"""uncanny valley"" physiological",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+Geminoid,DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+android Erica,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot voice attractiveness,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot companion intimacy,DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+"Godspeed ""heart rate""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+Godspeed robot,DataCite API resource-type-id=dataset,2026-12-16,5,0,total=5 (previous agent),recovery_repo_search_log.json
+LOVOT,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+Harmony robot,DataCite API resource-type-id=dataset,2026-12-16,6,0,total=6 (previous agent),recovery_repo_search_log.json
+Pepper robot attraction,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot attractiveness,DataCite API resource-type-id=dataset,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+attractive robot,DataCite API resource-type-id=dataset,2026-12-16,10,0,total=10 (previous agent),recovery_repo_search_log.json
+attract* AND robot*,DataCite API resource-type-id=dataset,2026-12-16,100,0,total=178 (previous agent),recovery_repo_search_log.json
+attractiveness AND robot*,DataCite API resource-type-id=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+attraction AND robot* AND (participants OR questionnaire),DataCite API resource-type-id=dataset,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+"robot* AND ""heart rate"" AND questionnaire",DataCite API resource-type-id=dataset,2026-12-16,5,0,total=5 (previous agent),recovery_repo_search_log.json
+"robot* AND ""skin conductance""",DataCite API resource-type-id=dataset,2026-12-16,9,0,total=9 (previous agent),recovery_repo_search_log.json
+"robot* AND ""electrodermal""",DataCite API resource-type-id=dataset,2026-12-16,29,0,total=29 (previous agent),recovery_repo_search_log.json
+"robot* AND ""galvanic skin response""",DataCite API resource-type-id=dataset,2026-12-16,16,0,total=16 (previous agent),recovery_repo_search_log.json
+robot* AND pupil*,DataCite API resource-type-id=dataset,2026-12-16,43,0,total=43 (previous agent),recovery_repo_search_log.json
+"robot* AND ""eye tracking"" AND participants",DataCite API resource-type-id=dataset,2026-12-16,42,0,total=42 (previous agent),recovery_repo_search_log.json
+android AND robot AND participants,DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+humanoid AND physiological,DataCite API resource-type-id=dataset,2026-12-16,15,0,total=15 (previous agent),recovery_repo_search_log.json
+"""social robot"" AND physiological",DataCite API resource-type-id=dataset,2026-12-16,6,0,total=6 (previous agent),recovery_repo_search_log.json
+"""uncanny valley"" AND robot*",DataCite API resource-type-id=dataset,2026-12-16,14,0,total=14 (previous agent),recovery_repo_search_log.json
+"""uncanny valley""",DataCite API resource-type-id=dataset,2026-12-16,54,0,total=54 (previous agent),recovery_repo_search_log.json
+sex* AND robot* AND survey,DataCite API resource-type-id=dataset,2026-12-16,15,0,total=15 (previous agent),recovery_repo_search_log.json
+intimacy AND robot*,DataCite API resource-type-id=dataset,2026-12-16,10,0,total=10 (previous agent),recovery_repo_search_log.json
+love AND robot* AND participants,DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+"""human-robot interaction"" AND attract*",DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+companion robot AND loneliness,DataCite API resource-type-id=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+"""robot appearance"" AND participants",DataCite API resource-type-id=dataset,2026-12-16,10,0,total=10 (previous agent),recovery_repo_search_log.json
+"attractiveness AND (avatar OR ""virtual agent"" OR ""virtual character"" OR chatbot)",DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+"attraction AND (avatar OR ""virtual agent"" OR chatbot OR ""conversational agent"")",DataCite API resource-type-id=dataset,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+"attractiveness AND ""uncanny""",DataCite API resource-type-id=dataset,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+eeriness AND attractiveness,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+eeriness AND robot*,DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""humanness"" AND ""eeriness""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND romantic,DataCite API resource-type-id=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+"robot* AND ""sexual""",DataCite API resource-type-id=dataset,2026-12-16,27,0,total=27 (previous agent),recovery_repo_search_log.json
+"""sexbot""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""love doll"" OR ""sex doll""",DataCite API resource-type-id=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+"""artificial partner"" OR ""artificial companion""",DataCite API resource-type-id=dataset,2026-12-16,9,0,total=9 (previous agent),recovery_repo_search_log.json
+"robot* AND ""voice"" AND attractiveness",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""robot"" AND ""physical attractiveness""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""robot"" AND ""social attraction""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""robot"" AND ""task attraction""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""McCroskey"" AND (robot OR agent)",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""Godspeed""",DataCite API resource-type-id=dataset,2026-12-16,23,0,total=23 (previous agent),recovery_repo_search_log.json
+"""Godspeed questionnaire""",DataCite API resource-type-id=dataset,2026-12-16,9,0,total=9 (previous agent),recovery_repo_search_log.json
+"""likeability"" AND robot* AND physiological",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"robot* AND ""facial EMG""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"robot* AND ""heart rate variability"" AND social",DataCite API resource-type-id=dataset,2026-12-16,8,0,total=8 (previous agent),recovery_repo_search_log.json
+robot* AND EEG AND participants AND social,DataCite API resource-type-id=dataset,2026-12-16,20,0,total=20 (previous agent),recovery_repo_search_log.json
+"""humanoid robot"" AND participants",DataCite API resource-type-id=dataset,2026-12-16,44,0,total=44 (previous agent),recovery_repo_search_log.json
+"""android robot""",DataCite API resource-type-id=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""social robot"" AND experiment AND data",DataCite API resource-type-id=dataset,2026-12-16,13,0,total=13 (previous agent),recovery_repo_search_log.json
+"""Pepper"" AND robot AND participants",DataCite API resource-type-id=dataset,2026-12-16,8,0,total=8 (previous agent),recovery_repo_search_log.json
+"""NAO"" AND robot AND participants AND questionnaire",DataCite API resource-type-id=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+"""Furhat""",DataCite API resource-type-id=dataset,2026-12-16,13,0,total=13 (previous agent),recovery_repo_search_log.json
+"""Sophia"" AND robot",DataCite API resource-type-id=dataset,2026-12-16,11,0,total=11 (previous agent),recovery_repo_search_log.json
+"""Erica"" AND robot",DataCite API resource-type-id=dataset,2026-12-16,6,0,total=6 (previous agent),recovery_repo_search_log.json
+attractiveness robot,OSF SHARE index-card-search,2026-12-16,8,0,total=8 (previous agent),recovery_repo_search_log.json
+attraction robot,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+interpersonal attraction robot,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+physical attractiveness robot,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+sex robot,OSF SHARE index-card-search,2026-12-16,25,0,total=25 (previous agent),recovery_repo_search_log.json
+sex robots,OSF SHARE index-card-search,2026-12-16,31,0,total=31 (previous agent),recovery_repo_search_log.json
+gynoid,OSF SHARE index-card-search,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+romantic robot,OSF SHARE index-card-search,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+robot love,OSF SHARE index-card-search,2026-12-16,5,0,total=5 (previous agent),recovery_repo_search_log.json
+social attraction robot,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+attractiveness android,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+attractiveness humanoid,OSF SHARE index-card-search,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+robot skin conductance,OSF SHARE index-card-search,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+robot heart rate,OSF SHARE index-card-search,2026-12-16,17,0,total=17 (previous agent),recovery_repo_search_log.json
+robot pupil,OSF SHARE index-card-search,2026-12-16,12,0,total=12 (previous agent),recovery_repo_search_log.json
+robot eye tracking attractiveness,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+uncanny valley attractiveness,OSF SHARE index-card-search,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+uncanny valley physiological,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+Geminoid,OSF SHARE index-card-search,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+Erica android,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot voice attractiveness,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot intimacy,OSF SHARE index-card-search,2026-12-16,9,0,total=9 (previous agent),recovery_repo_search_log.json
+Godspeed heart rate,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+LOVOT,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+Pepper robot,OSF SHARE index-card-search,2026-12-16,27,0,total=27 (previous agent),recovery_repo_search_log.json
+robot attractive,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+attractiveness virtual agent,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+attractiveness avatar physiological,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot sexual arousal,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+erotic robot,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot partner relationship,OSF SHARE index-card-search,2026-12-16,9,0,total=9 (previous agent),recovery_repo_search_log.json
+robot companion loneliness physiological,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+humanoid robot electrodermal,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+humanoid robot EEG,OSF SHARE index-card-search,2026-12-16,8,0,total=8 (previous agent),recovery_repo_search_log.json
+android robot,OSF SHARE index-card-search,2026-12-16,15,0,total=15 (previous agent),recovery_repo_search_log.json
+robot touch skin conductance,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot gaze skin conductance,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot facial EMG,OSF SHARE index-card-search,2026-12-16,7,0,total=7 (previous agent),recovery_repo_search_log.json
+Szczuka,OSF SHARE index-card-search,2026-12-16,13,0,total=13 (previous agent),recovery_repo_search_log.json
+Kramer robot,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+uncanny valley eye tracking,OSF SHARE index-card-search,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+uncanny valley EEG,OSF SHARE index-card-search,2026-12-16,6,0,total=6 (previous agent),recovery_repo_search_log.json
+robot face attractiveness,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot gender attractiveness,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+dating robot,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+robot speed dating,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+chatbot romantic attraction,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+AI companion attraction,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot crush,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+sex doll,OSF SHARE index-card-search,2026-12-16,19,0,total=19 (previous agent),recovery_repo_search_log.json
+filter[title]=attractiveness,OSF API v2 /nodes/,2026-12-16,100,0,total=303 (previous agent),recovery_repo_search_log.json
+filter[title]=attractiveness,OSF API v2 /registrations/,2026-12-16,100,0,total=313 (previous agent),recovery_repo_search_log.json
+filter[description]=attractiveness of robot,OSF API v2 /nodes/,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+filter[description]=attractiveness of robot,OSF API v2 /registrations/,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+filter[description]=attractive robot,OSF API v2 /nodes/,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+filter[description]=attractive robot,OSF API v2 /registrations/,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+filter[title]=sex robot,OSF API v2 /nodes/,2026-12-16,5,0,total=5 (previous agent),recovery_repo_search_log.json
+filter[title]=sex robot,OSF API v2 /registrations/,2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+filter[title]=gynoid,OSF API v2 /nodes/,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+filter[title]=gynoid,OSF API v2 /registrations/,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+filter[title]=android,OSF API v2 /nodes/,2026-12-16,100,0,total=136 (previous agent),recovery_repo_search_log.json
+filter[title]=android,OSF API v2 /registrations/,2026-12-16,10,0,total=10 (previous agent),recovery_repo_search_log.json
+filter[description]=interpersonal attraction,OSF API v2 /nodes/,2026-12-16,7,0,total=7 (previous agent),recovery_repo_search_log.json
+filter[description]=interpersonal attraction,OSF API v2 /registrations/,2026-12-16,20,0,total=20 (previous agent),recovery_repo_search_log.json
+filter[title]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16,303,0,total=303 (previous agent),recovery_repo_search_log.json
+filter[title]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16,313,0,total=313 (previous agent),recovery_repo_search_log.json
+filter[title]=attraction (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16,262,0,total=262 (previous agent),recovery_repo_search_log.json
+filter[title]=attraction (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16,194,0,total=194 (previous agent),recovery_repo_search_log.json
+filter[title]=attractive (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16,371,0,total=371 (previous agent),recovery_repo_search_log.json
+filter[title]=attractive (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16,360,0,total=360 (previous agent),recovery_repo_search_log.json
+filter[description]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /nodes/,2026-12-16,313,0,total=313 (previous agent),recovery_repo_search_log.json
+filter[description]=attractiveness (post-filter robot/agent/AI terms),OSF API v2 /registrations/,2026-12-16,705,0,total=705 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.3389,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.3389",DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.1371,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.1371",DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17632,DataCite API (all types),2026-12-16,5,0,total=5 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.17632",DataCite API (all types),2026-12-16,11,0,total=11 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4121,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.4121",DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34894,DataCite API (all types),2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.34894",DataCite API (all types),2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17026,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.17026",DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34973,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.34973",DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5445,DataCite API (all types),2026-12-16,5,0,total=5 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.5445",DataCite API (all types),2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4119,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.4119",DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.7910,DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.7910",DataCite API (all types),2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.6084,DataCite API (all types),2026-12-16,100,0,total=222 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.6084",DataCite API (all types),2026-12-16,100,0,total=149 (previous agent),recovery_repo_search_log.json
+robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5061,DataCite API (all types),2026-12-16,14,0,total=14 (previous agent),recovery_repo_search_log.json
+"(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR ""skin conductance"" OR ""heart rate"" OR pupil*) prefix=10.5061",DataCite API (all types),2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+robot AND attractiveness,https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot AND attraction,https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+"""sex robot"" OR ""sex robots""",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"android AND robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR pupil)",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"humanoid AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil)",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+"""uncanny valley""",https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+robot AND (romantic OR intimacy OR love),https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+Godspeed,https://dataverse.harvard.edu /api/search type=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+robot AND (attractiveness OR attraction OR attractive),https://borealisdata.ca /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil OR ""eye tracking"")",https://borealisdata.ca /api/search type=dataset,2026-12-16,3,0,total=3 (previous agent),recovery_repo_search_log.json
+"""sex robot"" OR ""sex robots"" OR android OR humanoid",https://borealisdata.ca /api/search type=dataset,2026-12-16,14,0,total=14 (previous agent),recovery_repo_search_log.json
+robot AND (attractiveness OR attraction OR attractive),https://dataverse.no /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil OR ""eye tracking"")",https://dataverse.no /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""sex robot"" OR ""sex robots"" OR android OR humanoid",https://dataverse.no /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot AND (attractiveness OR attraction OR attractive),https://data.aussda.at /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"robot AND (physiological OR ""skin conductance"" OR ""heart rate"" OR EEG OR pupil OR ""eye tracking"")",https://data.aussda.at /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"""sex robot"" OR ""sex robots"" OR android OR humanoid",https://data.aussda.at /api/search type=dataset,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.17185 (DuEPublico UDE),DataCite API (all types),2026-12-16,100,0,total=162 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.4119 (Bielefeld PUB),DataCite API (all types),2026-12-16,74,0,total=74 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.35097 (KIT RADAR),DataCite API (all types),2026-12-16,24,0,total=24 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.5445 (KIT),DataCite API (all types),2026-12-16,100,0,total=1164 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.5878 (SND Sweden),DataCite API (all types),2026-12-16,11,0,total=11 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.18910 (Osaka Univ),DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.4121 (4TU),DataCite API (all types),2026-12-16,100,0,total=465 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.34973 (Radboud),DataCite API (all types),2026-12-16,7,0,total=7 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.17026 (DANS),DataCite API (all types),2026-12-16,21,0,total=21 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.34894 (DataverseNL),DataCite API (all types),2026-12-16,44,0,total=44 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.17632 (Mendeley),DataCite API (all types),2026-12-16,100,0,total=2168 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.25932 (?),DataCite API (all types),2026-12-16,22,0,total=22 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.48436 (TU Wien),DataCite API (all types),2026-12-16,34,0,total=34 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.18419 (DaRUS),DataCite API (all types),2026-12-16,100,0,total=847 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.17617 (Edmond),DataCite API (all types),2026-12-16,40,0,total=40 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.23668 (PsychArchives),DataCite API (all types),2026-12-16,18,0,total=18 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.5160 (PsychData),DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot* OR android OR humanoid prefix=10.17605 (OSF),DataCite API (all types),2026-12-16,100,0,total=7423 (previous agent),recovery_repo_search_log.json
+creators.name:(Szczuka),DataCite API (all types),2026-12-16,100,0,total=146 (previous agent),recovery_repo_search_log.json
+creators.name:(Krämer),DataCite API (all types),2026-12-16,100,0,total=6185 (previous agent),recovery_repo_search_log.json
+creators.name:(Kramer AND Nicole),DataCite API (all types),2026-12-16,100,0,total=1263 (previous agent),recovery_repo_search_log.json
+creators.name:(Bartneck),DataCite API (all types),2026-12-16,100,0,total=163 (previous agent),recovery_repo_search_log.json
+creators.name:(MacDorman),DataCite API (all types),2026-12-16,33,0,total=33 (previous agent),recovery_repo_search_log.json
+creators.name:(Rosenthal-von der Pütten),DataCite API (all types),2026-12-16,53,0,total=53 (previous agent),recovery_repo_search_log.json
+creators.name:(Mara AND Martina),DataCite API (all types),2026-12-16,100,0,total=3369 (previous agent),recovery_repo_search_log.json
+creators.name:(Appel AND Markus),DataCite API (all types),2026-12-16,100,0,total=365 (previous agent),recovery_repo_search_log.json
+creators.name:(Eyssel),DataCite API (all types),2026-12-16,42,0,total=42 (previous agent),recovery_repo_search_log.json
+creators.name:(Kühne AND Katharina),DataCite API (all types),2026-12-16,44,0,total=44 (previous agent),recovery_repo_search_log.json
+creators.name:(Ishiguro),DataCite API (all types),2026-12-16,100,0,total=1119 (previous agent),recovery_repo_search_log.json
+creators.name:(Sato AND Wataru),DataCite API (all types),2026-12-16,100,0,total=380 (previous agent),recovery_repo_search_log.json
+creators.name:(Minato),DataCite API (all types),2026-12-16,100,0,total=472 (previous agent),recovery_repo_search_log.json
+creators.name:(Dubé AND Simon),DataCite API (all types),2026-12-16,38,0,total=38 (previous agent),recovery_repo_search_log.json
+creators.name:(Döring AND Nicola),DataCite API (all types),2026-12-16,100,0,total=125 (previous agent),recovery_repo_search_log.json
+creators.name:(Koverola),DataCite API (all types),2026-12-16,33,0,total=33 (previous agent),recovery_repo_search_log.json
+creators.name:(Laakasuo),DataCite API (all types),2026-12-16,92,0,total=92 (previous agent),recovery_repo_search_log.json
+creators.name:(Złotowski),DataCite API (all types),2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+creators.name:(Stein AND Jan-Philipp),DataCite API (all types),2026-12-16,100,0,total=1163 (previous agent),recovery_repo_search_log.json
+creators.name:(Wykowska),DataCite API (all types),2026-12-16,100,0,total=119 (previous agent),recovery_repo_search_log.json
+creators.name:(Cross AND Emily),DataCite API (all types),2026-12-16,100,0,total=693 (previous agent),recovery_repo_search_log.json
+creators.name:(Riddoch),DataCite API (all types),2026-12-16,80,0,total=80 (previous agent),recovery_repo_search_log.json
+creators.name:(Kätsyri),DataCite API (all types),2026-12-16,4,0,total=4 (previous agent),recovery_repo_search_log.json
+creators.name:(Ho AND Chin-Chang),DataCite API (all types),2026-12-16,100,0,total=917 (previous agent),recovery_repo_search_log.json
+creators.name:(Zhang AND Jian AND pupil),DataCite API (all types),2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+creators.name:(Hanson AND David),DataCite API (all types),2026-12-16,100,0,total=9167 (previous agent),recovery_repo_search_log.json
+creators.name:(Nordmo),DataCite API (all types),2026-12-16,40,0,total=40 (previous agent),recovery_repo_search_log.json
+creators.name:(Edwards AND Autumn),DataCite API (all types),2026-12-16,19,0,total=19 (previous agent),recovery_repo_search_log.json
+creators.name:(Ciardo),DataCite API (all types),2026-12-16,100,0,total=179 (previous agent),recovery_repo_search_log.json
+robot sexual arousal physiological,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+sexual robot eye tracking,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+android attractiveness rating,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+humanoid robot attractiveness rating,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+robot appearance attractiveness physiological,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+attractiveness uncanny valley robots,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot face preference eye tracking,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot kawaii,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+robot cuteness physiological,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+cute robot heart rate,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot touch oxytocin,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+social robot oxytocin,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot hug physiological,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+robot hugging heart rate,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+android heart rate,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+humanoid robot pupil dilation,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+robot voice pupil,OSF SHARE index-card-search,2026-12-16,2,0,total=2 (previous agent),recovery_repo_search_log.json
+robot voice skin conductance,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+mutual gaze robot skin conductance,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+robot companion love,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+human-robot romance,OSF SHARE index-card-search,2026-12-16,1,0,total=1 (previous agent),recovery_repo_search_log.json
+red attraction robots,OSF SHARE index-card-search,2026-12-16,0,0,total=0 (previous agent),recovery_repo_search_log.json
+"(robot OR android OR humanoid) AND (attraction OR attractiveness OR ""interpersonal attraction"") AND (""skin conductance"" OR EDA OR GSR OR ""heart rate"" OR EEG OR fNIRS OR pupil OR ""eye tracking"" OR oxytocin) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:30Z,50,0,hitCount=498 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(robot OR android OR humanoid) AND ABSTRACT:(attractiveness OR ""interpersonal attraction"" OR ""social attraction"" OR ""physical attraction"") AND (ABSTRACT:(""skin conductance"" OR ""electrodermal"" OR ""heart rate"" OR EEG OR ERP OR fNIRS OR pupil* OR ""eye tracking"" OR ""eye-tracking"" OR gaze OR oxytocin)) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,3,0,hitCount=3 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(""sex robot"" OR ""sex doll"" OR gynoid OR ""sexual robot"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,50,0,hitCount=685 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(""uncanny valley"") AND ABSTRACT:(attractiveness OR attractive) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,5,0,hitCount=5 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(android OR geminoid OR ""android robot"") AND ABSTRACT:(attractiveness OR attraction) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,4,0,hitCount=4 (previous agent; literature-side lookup),recovery_repo_search_log.json
+ABSTRACT:(robot) AND ABSTRACT:(attractiveness) AND ABSTRACT:(voice) AND PUB_YEAR:[2017 TO 2026],EuropePMC,2026-12-16T19:31Z,0,0,hitCount=0 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(""virtual agent"" OR ""virtual character"" OR avatar OR ""embodied agent"") AND ABSTRACT:(attractiveness OR ""interpersonal attraction"") AND ABSTRACT:(""skin conductance"" OR ""heart rate"" OR EEG OR pupil* OR ""eye tracking"" OR gaze OR proxemic* OR distance) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,7,0,hitCount=7 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(robot) AND ABSTRACT:(proxemic* OR ""approach distance"" OR ""interpersonal distance"") AND ABSTRACT:(attractive*) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,0,0,hitCount=0 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(robot) AND ABSTRACT:(romantic OR ""romantic attraction"" OR love) AND ABSTRACT:(EEG OR ERP OR ""event-related"" OR fMRI OR fNIRS OR ""skin conductance"" OR pupil*) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:31Z,2,0,hitCount=2 (previous agent; literature-side lookup),recovery_repo_search_log.json
+ABSTRACT:(robot face*) AND ABSTRACT:(pupil* OR pupillometry) AND PUB_YEAR:[2017 TO 2026],EuropePMC,2026-12-16T19:32Z,5,0,hitCount=5 (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness eye tracking,OpenAlex,2026-12-16T19:32Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness skin conductance,OpenAlex,2026-12-16T19:32Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+android attractiveness physiological,OpenAlex,2026-12-16T19:32Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+sex robot eye tracking,OpenAlex,2026-12-16T19:32Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+sex robot gaze attractiveness,OpenAlex,2026-12-16T19:32Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+uncanny valley attractiveness EEG,OpenAlex,2026-12-16T19:32Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+uncanny valley attractiveness eye tracking,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot face pupil dilation attractiveness,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot voice attractiveness heart rate,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+interpersonal attraction robot physiological,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+social attraction robot heart rate,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+physical attraction robot gaze,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+geminoid physiological response attractiveness,OpenAlex,2026-12-16T19:33Z,39,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness proxemics approach distance,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+virtual agent attractiveness skin conductance,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+avatar attractiveness eye tracking virtual reality,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness ERP,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+attractive robot EEG,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+sexual arousal robot physiological,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+humanoid robot attractiveness fNIRS,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot appearance attractiveness implicit measure,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+McCroskey attraction robot,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness Godspeed physiological,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+romantic robot neural responses,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+gynoid robot visual attention,OpenAlex,2026-12-16T19:33Z,50,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness eye tracking,SemanticScholar,2026-12-16T19:34Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+sex robot gaze,SemanticScholar,2026-12-16T19:35Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+android attractiveness skin conductance,SemanticScholar,2026-12-16T19:36Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+uncanny valley attractiveness physiological,SemanticScholar,2026-12-16T19:36Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot interpersonal attraction heart rate,SemanticScholar,2026-12-16T19:37Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness pupil,SemanticScholar,2026-12-16T19:38Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+attractive robot EEG event-related potential,SemanticScholar,2026-12-16T19:39Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+virtual agent attractiveness physiological arousal,SemanticScholar,2026-12-16T19:40Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness approach distance proxemics,SemanticScholar,2026-12-16T19:40Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot voice attractiveness physiological,SemanticScholar,2026-12-16T19:41Z,0,0,error: ERR HTTP Error 429:  (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness eye tracking,Crossref,2026-12-16T19:42Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+sex robot eye tracking,Crossref,2026-12-16T19:42Z,40,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+uncanny valley attractiveness physiological,Crossref,2026-12-16T19:42Z,40,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+interpersonal attraction robot physiological measures,Crossref,2026-12-16T19:42Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness electrodermal,Crossref,2026-12-16T19:43Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+Ho MacDorman attractiveness index uncanny EEG,OpenAlex,2026-12-16T19:44Z,26,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+Ho MacDorman attractiveness eeriness eye tracking,OpenAlex,2026-12-16T19:44Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+android robot face attractiveness ERP,OpenAlex,2026-12-16T19:44Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+service robot facial attractiveness event-related potentials,OpenAlex,2026-12-16T19:44Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot face attractiveness N170 LPP,OpenAlex,2026-12-16T19:44Z,22,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+humanoid robot face attractiveness eye movements,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+virtual character appeal proximity virtual reality,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+virtual human attractiveness interpersonal distance,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+avatar attractiveness heart rate skin conductance,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+embodied conversational agent attractiveness physiological,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+speed dating robot,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+flirting robot,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot flirting heart rate,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+sex doll eye tracking,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+sex robot implicit attitudes reaction time,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+sexual interest artificial partner gaze,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+attractiveness robot pupillometry,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+erotic robot physiological arousal,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+android Geminoid skin conductance,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+android ERICA attractiveness,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot gender attractiveness eye tracking,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot appearance attractiveness EEG Kansei,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot attractiveness heart rate variability,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+interpersonal attraction virtual agent skin conductance,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+social robot attraction electrodermal activity,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+attractive voice synthetic heart rate,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+synthetic voice attractiveness EEG,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot voice attractiveness pupil,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+uncanny valley approach avoidance behavior attractiveness,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot hug oxytocin attraction,OpenAlex,2026-12-16T19:45Z,30,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(""uncanny valley"") AND (ABSTRACT:(EEG OR ERP OR ""eye tracking"" OR ""eye-tracking"" OR pupil* OR ""skin conductance"" OR fMRI OR fNIRS OR EMG)) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,11,0,hitCount=11 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(robot*) AND ABSTRACT:(""attractiveness"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,26,0,hitCount=26 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(""virtual human"" OR ""virtual character*"" OR ""virtual agent*"") AND ABSTRACT:(attractiveness) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,4,0,hitCount=4 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(robot*) AND ABSTRACT:(""sexual"" OR ""romantic"") AND ABSTRACT:(""eye tracking"" OR ""eye-tracking"" OR gaze OR pupil* OR ""heart rate"" OR ""skin conductance"" OR EEG) AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,2,0,hitCount=2 (previous agent; literature-side lookup),recovery_repo_search_log.json
+"ABSTRACT:(android OR humanoid) AND ABSTRACT:(face*) AND ABSTRACT:(ERP OR ""event-related potential*"") AND PUB_YEAR:[2017 TO 2026]",EuropePMC,2026-12-16T19:45Z,0,0,hitCount=0 (previous agent; literature-side lookup),recovery_repo_search_log.json
+android robot attractiveness physiological,Crossref,2026-12-16T19:45Z,40,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+robot facial attractiveness ERP,Crossref,2026-12-16T19:46Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+sex doll eye tracking attractiveness,Crossref,2026-12-16T19:46Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+virtual character attractiveness proximity,Crossref,2026-12-16T19:46Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+robot interpersonal attraction psychophysiology,Crossref,2026-12-16T19:47Z,0,0,error (previous agent; literature-side lookup),recovery_repo_search_log.json
+Belda-Medina Calvo-Ferrer chatbot attractiveness 2022,OpenAlex,2026-12-16T19:55Z,5,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+Liu Sourina humanoid robot design preferences EEG eye tracker,OpenAlex,2026-12-16T19:55Z,5,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+Ho MacDorman measuring uncanny valley effect refinements indices humanness attractiveness eeriness,OpenAlex,2026-12-16T19:55Z,5,0,(previous agent; literature-side lookup),recovery_repo_search_log.json
+"OSF files resolve crkmt/ut4jd -> nodes kgq67, jfuy7",OSF API v2,2026-12-16T20:05Z,2,1,"DS401, DS400 kept (SAMPLE_INSPECTED from already-downloaded files)",recovery_repo_search_log.json
+Dynamic Pupil Cues in Human-Robot Interaction ... (title),OpenAlex + Crossref,2026-12-16T20:06Z,28,0,only figshare record itself; no article,recovery_repo_search_log.json
+dynamic pupil robot / pupil cues humanoid robot observer pupil / pupil mimicry robot social evaluation / robot pupil dilation video,OpenAlex (from 2024),2026-12-16T20:07Z,24,0,no DS101 article,recovery_repo_search_log.json
+TITLE:pupil AND TITLE:robot 2025-2026; ABSTRACT:'dynamic pupil',Europe PMC,2026-12-16T20:07Z,1,0,no DS101 article,recovery_repo_search_log.json
+"""Dynamic Pupil Cues"" human-robot interaction Zhang 2026",web_search,2026-12-16T20:08Z,2,0,no DS101 article,recovery_repo_search_log.json
+10.1057/s41599-026-06613-5 abstract/authors,OpenAlex,2026-12-16T20:08Z,1,0,"DS401 paper: fNIRS, CCNU corresponding authors",recovery_repo_search_log.json
+No Red Romance for Robots red attraction effect humanlike robots,OpenAlex,2026-12-16T20:08Z,8,0,DS400 OpenAlex record without DOI,recovery_repo_search_log.json
+"DataCite 10.5281/zenodo.5784856, 10.4121/b6706c6d..., 10.15131/shef.data.29821235",DataCite API,2026-12-16T20:10Z,3,1,DS402 kept (D); ASAQ validity (4TU) and Sheffield Furhat perception data screened out (no attraction / no physiology),recovery_repo_search_log.json
 "OSF API list files nodes htzny, rv8xg, uswd2 (recursive)",api.osf.io,2026-12-16,3,3,All public; small tabular files downloaded and inspected.,seeds_search_log.json
 Europe PMC core search by DOI for 20 seed papers,Europe PMC REST,2026-12-16,20,7,"Frequent HTTP 503; switched to OpenAlex for metadata, fetched 7 PMC full-text XMLs (PMC8099132, PMC6491769, PMC8873380, PMC10757042, PMC12117049, PMC10909527, PMC10123290).",seeds_search_log.json
 "OpenAlex works by DOI (title, year, OA status, abstracts) for 20 seed DOIs",OpenAlex,2026-12-16,20,20,Used for abstracts of non-PMC papers.,seeds_search_log.json

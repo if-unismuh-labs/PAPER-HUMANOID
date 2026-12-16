@@ -101,4 +101,6 @@ Daftar lengkap ada di `data/catalog/DATASET_MASTER_REGISTRY.csv` / `.xlsx`.
 | O3 | Pengumpulan data primer (attraction tervalidasi terhadap robot nyata + EDA/BVP + gaze) | Judul dan N02/N03 tetap utuh; perlu etik, perangkat, dan waktu | — |
 | O4 | Kirim permintaan data (draf A–F) sambil menjalankan O1/O2 | Tidak menyelesaikan kebutuhan fisiologi robot | DS010, DS012, DS025, DS009, DS211, DS212 |
 
+Catatan DATA-01B: penomoran opsi ini (O3 = data primer, O4 = permintaan data) kini juga dipakai di `docs/DATASET_ACQUISITION_PLAN.md`, yang sebelumnya keliru memberi label O3/O4 secara terbalik. Status terbaru: `reports/DATASET_RECOVERY_REPORT.md`.
+
 Rekomendasi eksekutor (bukan keputusan): **O2 + O4** bila targetnya publikasi dari data sekunder, atau **O3** bila judul dan kontribusi fisiologis harus dipertahankan.

@@ -65,6 +65,8 @@ def load():
     recs, logs = [], []
     for f in sorted(CAND.glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
+        if f.name.endswith("_updates.txt"):
+            continue
         if f.name.endswith("_search_log.json"):
             for e in data:
                 logs.append(e | {"agent_file": f.name})
@@ -118,7 +120,7 @@ def main() -> int:
         n = as_int(r.get("n_participants_independent"))
         rows.append({
             "dataset_id": r["dataset_id"], "name": r["name"], "proposed_tier": r.get("proposed_tier", ""),
-            "tier_rationale": r.get("tier_rationale", ""), "repository": r.get("repository", ""),
+            "tier_rationale": r.get("tier_rationale", ""), "target_agent": r.get("target_agent", ""), "repository": r.get("repository", ""),
             "dataset_doi": r.get("dataset_doi", ""), "landing_url": r.get("landing_url", ""),
             "linked_publication_doi": r.get("linked_publication_doi", ""), "year_published": r.get("year_published", ""),
             "collection_period": r.get("collection_period", ""),
@@ -214,6 +216,35 @@ def main() -> int:
                           "evidence_level": r["evidence_level"], "recommended_action": action})
     write("DATASET_DOWNLOAD_PRIORITY.csv", prio_rows)
 
+    def has(v):
+        return "yes" if v and v.strip().lower() not in ("", "none", "not reported", "no") else "no"
+
+    def domain(t):
+        t = (t or "").lower()
+        if "physical" in t:
+            return "PHYSICAL_ROBOT"
+        if "robot" in t:
+            return "ROBOT_DEPICTED_OR_IMAGINED"
+        if t:
+            return "OTHER_ARTIFICIAL_AGENT"
+        return ""
+    fm = []
+    for r in rows:
+        if r["proposed_tier"] == "X":
+            continue
+        fm.append({"dataset_id": r["dataset_id"], "name": r["name"], "tier": r["proposed_tier"], "target_agent": r["target_agent"],
+                   "target_domain": domain(r["target_agent"]), "attraction": r["attraction_present"], "physiological": has(r["physiological"]),
+                   "emotional": has(r["emotional"]), "behavioral": has(r["behavioral"]), "paired_same_participants": r["paired_same_participants"],
+                   "n_participants": r["n_participants_independent"], "access": r["access"], "evidence_level": r["evidence_level"],
+                   **{k: r[f"{k}_support"] for k in ("N01", "N02", "N03", "N04", "N05", "N06")}})
+    write("DATASET_FEASIBILITY_MATRIX.csv", fm)
+    summary_extra = {
+        "tierB_by_domain": dict(Counter(f["target_domain"] for f in fm if f["tier"] == "B")),
+        "robot_attraction_with_physiology_paired": [f["dataset_id"] for f in fm if f["tier"] in ("A", "B") and f["physiological"] == "yes"
+                                                    and f["target_domain"] in ("PHYSICAL_ROBOT", "ROBOT_DEPICTED_OR_IMAGINED")],
+        "artificial_agent_attraction_with_physiology_paired": [f["dataset_id"] for f in fm if f["tier"] in ("A", "B") and f["physiological"] == "yes"],
+    }
+
     ex = [{k: r[k] for k in ("dataset_id", "name", "proposed_tier", "exclusion_reason", "repository", "dataset_doi",
                              "linked_publication_doi", "evidence_level")} for r in rows if r["proposed_tier"] == "X"]
     write("DATASET_EXCLUSION_REGISTRY.csv", ex or [{"dataset_id": "", "name": "", "proposed_tier": "", "exclusion_reason": "",
@@ -234,7 +265,7 @@ def main() -> int:
         "datasets_in_window": sum(1 for y in yc if y["in_window_2017_2026"] == "yes" and not y["dataset_id"].startswith("YEAR_")),
         "inspection_quota_used_bytes": used, "inspection_quota_bytes": 5_000_000_000,
         "downloads": dict(Counter(m["status"] for m in man)),
-        "search_log_entries": len(log_rows), "n_eligible_non_X": len(eligible),
+        "search_log_entries": len(log_rows), "n_eligible_non_X": len(eligible), **summary_extra,
     }
     (CAT / "CATALOG_SUMMARY.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False), encoding="utf-8")
 
@@ -255,6 +286,8 @@ def main() -> int:
     ok("Tier A/B require attraction present and paired", all(r["attraction_present"] == "yes" and r["paired_same_participants"] == "yes"
                                                             for r in rows if r["proposed_tier"] in ("A", "B")),
        [r["dataset_id"] for r in rows if r["proposed_tier"] in ("A", "B") and not (r["attraction_present"] == "yes" and r["paired_same_participants"] == "yes")])
+    ok("Every Tier A/B/C record states its target agent", all(r["target_agent"] for r in rows if r["proposed_tier"] in ("A", "B", "C")),
+       [r["dataset_id"] for r in rows if r["proposed_tier"] in ("A", "B", "C") and not r["target_agent"]])
     ok("Tier D/E carry no attraction-as-label claim for robots", all(r["proposed_tier"] != "D" or r["attraction_present"] != "yes" for r in rows),
        [r["dataset_id"] for r in rows if r["proposed_tier"] == "D" and r["attraction_present"] == "yes"])
     ok("Inspection quota ≤ 5,000,000,000 bytes", used <= 5_000_000_000, f"{used:,}")

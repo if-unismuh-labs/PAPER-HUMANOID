@@ -1,0 +1,12 @@
+[
+ {
+  "dataset_id": "DS101",
+  "finding": "No linked article located: OpenAlex (4 title/keyword searches), Crossref bibliographic search, Europe PMC (TITLE/ABSTRACT pupil+robot, 'dynamic pupil' 2024-2026) and a web search return only the figshare record itself (OpenAlex lists it as a 2026 dataset by Jian Zhang, no affiliation, no related identifiers in DataCite). DataCite description (ds101.json): N=49 participants, 2x2x3 within-subject (pupil state dynamic/static x embodiment human/robot x appearance child/adult male/adult female), twelve 16-s videos, six social-evaluation items on 7-point scales, observer pupil diameter baseline-corrected with an individual 24-s baseline; CC-BY-4.0; 284,606,909 bytes; figshare 403 from this machine (not bypassed). The six items are NOT named anywhere accessible, so whether any is an attractiveness/attraction item remains UNRESOLVED. Keep attraction_present='unclear', tier D; upgrade to B only after a browser check of figshare files/codebook shows an explicit attractiveness item.",
+  "evidence_url": "https://api.datacite.org/dois/10.6084/m9.figshare.32769570"
+ },
+ {
+  "dataset_id": "DS101",
+  "finding": "access_contact/owner: 'Jian Zhang' as printed on DataCite; no institution printed. Access OPEN (figshare CC-BY-4.0) but unreachable from this environment.",
+  "evidence_url": "https://doi.org/10.6084/m9.figshare.32769570"
+ }
+]

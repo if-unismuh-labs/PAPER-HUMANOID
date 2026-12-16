@@ -1,0 +1,309 @@
+[
+ {
+  "dataset_id": "DS400",
+  "name": "No Red Romance for Robots? Investigating the Red Attraction Effect in Humanlike Robots (OSF jfuy7)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/jfuy7/",
+  "download_files": [
+   {
+    "name": "data/complete_data_color_final.csv",
+    "url": "https://osf.io/download/69776887111b0e315293b412/",
+    "size_bytes": 140140,
+    "md5": ""
+   },
+   {
+    "name": "data/color2_final_not_cleaned.xlsx",
+    "url": "https://osf.io/download/69776888d3dd20bc4d93b242/",
+    "size_bytes": 1363672,
+    "md5": ""
+   },
+   {
+    "name": "data/Gators_raw.xlsx",
+    "url": "https://osf.io/download/69776885b7df4149cd93b105/",
+    "size_bytes": 15056,
+    "md5": ""
+   },
+   {
+    "name": "analysis_redattraction.R",
+    "url": "https://osf.io/download/ut4jd/",
+    "size_bytes": 15910,
+    "md5": "816b44c603a1c74421a6a1ae008eff29"
+   },
+   {
+    "name": "Scale of Trust in Automated Systems scale.pdf",
+    "url": "",
+    "size_bytes": 125084,
+    "md5": "58a405bc2b9ab86d4c89042b45adf302"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 44,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 online session per participant",
+  "n_observations": "704 rows = 44 participants x 16 humanlike robot images (cleaned); uncleaned long file 40,657 responses from 77 IDs (INSPECTED)",
+  "n_features": "21 columns cleaned (attractiveness, likability, trust, money, distance, loud, demographics, GAToRS Personal/Societal)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "single 'attractiveness' rating screen per robot (1-9 scale observed range)",
+   "item_level": true,
+   "construct_validity": "Single-item rated attractiveness of robot images (red-attraction paradigm); likeability (2 items) and trust (TAS items) recorded separately and NOT counted as attraction."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "willingness to pay ('money', 0-500)",
+   "'distance' and 'loud' per-participant constants (meaning not documented in files; possibly setup/check variables)"
+  ],
+  "individual": [
+   "age",
+   "gender (all female)",
+   "sexuality (all heterosexual)",
+   "education",
+   "occupation",
+   "language",
+   "GAToRS (General Attitudes Towards Robots) Personal/Societal; raw RA1-RA20"
+  ],
+  "robot": [
+   "16 humanlike robot images",
+   "background colour red vs white (between-subjects: 26 red, 18 white)",
+   "robot gender label male/female"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": false,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "CSV, XLSX, R script",
+  "total_size_bytes": "",
+  "version": "OSF node created 2026-01-13",
+  "license": "not specified on OSF node",
+  "access": "OPEN",
+  "access_contact": "OSF project page (contributor: Katharina Kühne)",
+  "quality_notes": "Cleaning script excludes non-serious, technical-problem, non-heterosexual and male participants; cleaned N=44 from 77 raw IDs. Survey-image paradigm only.",
+  "leakage_risks": "Repeated measures per participant (16 robots) - split by participant ID.",
+  "cross_dataset_compatibility": "Attractiveness ratings of robot images comparable with Szczuka/Kraemer image-rating datasets; no physiology.",
+  "storage_compute": "<2 MB",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/jfuy7/",
+   "https://api.osf.io/v2/nodes/jfuy7/files/osfstorage/"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Explicit item-level robot attractiveness rating, but paired data are questionnaire/WTP only; no physiological or observed behavioral modality.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Colour (red) manipulation of robot attractiveness; questionnaire-only."
+  },
+  "exclusion_reason": "",
+  "notes": "Previously downloaded by earlier agent (manifest DS400_RedRomanceRobots). No linked paper DOI found (OpenAlex record without DOI).",
+  "corresponding_author": "Katharina Kühne (OSF contributor; institution not printed on OSF node)",
+  "data_owner_route": "OPEN on OSF; questions via OSF project contributor"
+ },
+ {
+  "dataset_id": "DS401",
+  "name": "Falling in love with AI virtual agents: physical attractiveness, perceived interactivity and parasocial romantic relationships - behavioral + fNIRS beta data (OSF kgq67)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/kgq67/",
+  "download_files": [
+   {
+    "name": "study 1 behavioral data.xlsx",
+    "url": "https://osf.io/download/crkmt/",
+    "size_bytes": 33044,
+    "md5": "3fc31fbe6ba0bea92a9b9437704a838e"
+   },
+   {
+    "name": "study 2 behavioral data.xlsx",
+    "url": "https://osf.io/download/vb72n/",
+    "size_bytes": 10269,
+    "md5": "dab883ad88f4b5fabe767ea4ec144328"
+   },
+   {
+    "name": "study 2 beta data.xlsx",
+    "url": "https://osf.io/download/hz63u/",
+    "size_bytes": 36698,
+    "md5": "8c61723d86683948ed5df4549087c68d"
+   },
+   {
+    "name": "study 1 behavioral data.sav",
+    "url": "",
+    "size_bytes": 22867,
+    "md5": "0deb8c39e8fdb299f2bd723daf628c8f"
+   },
+   {
+    "name": "study 2 behavioral data.sav",
+    "url": "",
+    "size_bytes": 6099,
+    "md5": "967782274aa1af41de863b9a044f09a6"
+   },
+   {
+    "name": "study 2 beta data.sav",
+    "url": "",
+    "size_bytes": 38590,
+    "md5": "92eeadcdfd3dbc3c891aa883b14a3cec"
+   }
+  ],
+  "linked_publication_doi": "10.1057/s41599-026-06613-5",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "Study 1: 117; Study 2: 41 (fNIRS beta file; 42 rows in Study 2 behavioral file)",
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 lab/online session per participant per study",
+  "n_observations": "Study 1: 117 x 54 vars (2x2 between: physical attractiveness high/low x interactivity); Study 2: 41 subjects x 42 fNIRS channel betas x 2 task phases (A*, C*) + PSL + anxiety",
+  "n_features": "Study1 54; Study2 beta 88; Study2 behavioral 30",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic",
+    "attractiveness"
+   ],
+   "instrument": "Physical attractiveness of AI virtual human manipulated (high/low, Study 1); 'look1-5' appearance items; PSL = parasocial romantic relationship scale (11 items, psl1-psl11)",
+   "item_level": true,
+   "construct_validity": "Parasocial romantic relationship (desire/feeling of romantic relationship with the agent) qualifies as romantic attraction under schema; exact item wording not yet verified (paper full text not read). Physical attractiveness is a manipulated factor; 'look' items probably appearance evaluation/manipulation check (unverified)."
+  },
+  "physiological": [
+   {
+    "signal": "fNIRS (GLM beta values, 42 channels; regions reported incl. DLPFC, angular gyrus, supramarginal gyrus, S1)",
+    "sampling_rate_hz": "",
+    "device": "not reported in files"
+   }
+  ],
+  "emotional": [
+   "anxiety (scale)",
+   "feel1-6 (experience/feelings toward agent)"
+  ],
+  "behavioral": [
+   "willingness to continue interacting (0-100)",
+   "willingness to pay (0-100)"
+  ],
+  "individual": [
+   "gender (all female)",
+   "age",
+   "knowledge (kn1-3)"
+  ],
+  "robot": [
+   "AI virtual human agent (developed by authors)",
+   "physical attractiveness high/low",
+   "perceived interactivity high/low"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": false,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "XLSX + SPSS .sav",
+  "total_size_bytes": 147567,
+  "version": "OSF node created 2025-12-24",
+  "license": "not specified on OSF node",
+  "access": "OPEN",
+  "access_contact": "OSF project page; corresponding authors per OpenAlex: Gengfeng Niu, Zongkui Zhou (Central China Normal University)",
+  "quality_notes": "Only processed fNIRS betas (no raw optical data). Study 2 behavioral vs beta files differ by 1 participant; join key '序号' vs 'subject' needs checking. Column labels partly Chinese.",
+  "leakage_risks": "Between-subject conditions; small N in Study 2 (41).",
+  "cross_dataset_compatibility": "Virtual-agent romantic attraction + fNIRS; comparable to DS136 (Brain-IHM) only loosely.",
+  "storage_compute": "<0.2 MB",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/kgq67/",
+   "https://api.openalex.org/works/doi:10.1057/s41599-026-06613-5",
+   "https://doi.org/10.1057/s41599-026-06613-5"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Romantic-attraction (parasocial romantic relationship) scale + physical-attractiveness manipulation paired with fNIRS betas and anxiety in the same Study 2 participants; behavior limited to intentions (continue/pay), so not A.",
+  "novelty_support": {
+   "N01": "SUPPORTS",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Rare open neural (fNIRS) + romantic attraction to AI agents; female-only sample."
+  },
+  "exclusion_reason": "",
+  "notes": "Previously downloaded by earlier agent (manifest DS401_FallingInLoveAIAgents).",
+  "corresponding_author": "Gengfeng Niu; Zongkui Zhou (Central China Normal University) - corresponding flags per OpenAlex",
+  "data_owner_route": "OPEN on OSF (owner: Siyu Jin, OSF contributor)"
+ },
+ {
+  "dataset_id": "DS402",
+  "name": "EEG Data for Emotive Response to Robot Facial Expressions (Miko robot; Wairagkar et al.)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.5784856",
+  "landing_url": "https://zenodo.org/records/5784856",
+  "download_files": [],
+  "linked_publication_doi": "10.1109/jiot.2021.3097592",
+  "year_published": 2021,
+  "collection_period": "not reported",
+  "n_participants_independent": 10,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "1",
+  "n_observations": "10 participants x 240 EEG trials (60 per emotion), 16 channels, 128 Hz (METADATA)",
+  "n_features": "16 EEG channels + stimulus markers",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none",
+   "item_level": false,
+   "construct_validity": "No attraction measure."
+  },
+  "physiological": [
+   {
+    "signal": "EEG 16 channels (raw + ICA-cleaned)",
+    "sampling_rate_hz": 128,
+    "device": "not reported in metadata"
+   }
+  ],
+  "emotional": [
+   "robot facial expression category (angry/happy/sad/surprised/neutral) as stimulus label"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "Miko social robot digital face"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": "unclear",
+  "format": "EEG files + README + code",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "Zenodo record",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.5784856"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physiological HRI dataset (EEG to robot faces) without attraction label.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "",
+  "notes": "Zenodo API file list not retrieved (Zenodo blocked for curl; not bypassed).",
+  "corresponding_author": "Maitreyee Wairagkar; Ravi Vaidyanathan (Imperial College London)",
+  "data_owner_route": "OPEN on Zenodo"
+ }
+]

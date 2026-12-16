@@ -1,0 +1,2946 @@
+[
+ {
+  "query": "(titles.title:attraction OR descriptions.description:attraction) AND (robot OR robots OR android OR humanoid)",
+  "source": "DataCite API resource-type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"interpersonal attraction\" robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"physical attractiveness\" robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness android",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness humanoid",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sex robot\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sex robots\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "gynoid",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 31,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=31; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "romantic robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"social attraction\" robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attraction humanoid \"skin conductance\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot attractiveness \"eye tracking\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot pupil attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"uncanny valley\" attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"uncanny valley\" physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Geminoid",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "android Erica",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot voice attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot companion intimacy",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Godspeed \"heart rate\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Godspeed robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "LOVOT",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Harmony robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Pepper robot attraction",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractive robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attract* AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=178; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attraction AND robot* AND (participants OR questionnaire)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"heart rate\" AND questionnaire",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"skin conductance\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"electrodermal\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 29,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=29; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"galvanic skin response\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 16,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=16; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND pupil*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 43,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=43; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"eye tracking\" AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 42,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=42; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "android AND robot AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "humanoid AND physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 15,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=15; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"social robot\" AND physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"uncanny valley\" AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"uncanny valley\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 54,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=54; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "sex* AND robot* AND survey",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 15,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=15; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "intimacy AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "love AND robot* AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"human-robot interaction\" AND attract*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "companion robot AND loneliness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"robot appearance\" AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness AND (avatar OR \"virtual agent\" OR \"virtual character\" OR chatbot)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attraction AND (avatar OR \"virtual agent\" OR chatbot OR \"conversational agent\")",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness AND \"uncanny\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "eeriness AND attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "eeriness AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"humanness\" AND \"eeriness\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND romantic",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"sexual\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 27,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=27; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sexbot\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"love doll\" OR \"sex doll\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"artificial partner\" OR \"artificial companion\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"voice\" AND attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"robot\" AND \"physical attractiveness\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"robot\" AND \"social attraction\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"robot\" AND \"task attraction\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"McCroskey\" AND (robot OR agent)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"Godspeed\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 23,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=23; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"Godspeed questionnaire\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"likeability\" AND robot* AND physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"facial EMG\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND \"heart rate variability\" AND social",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND EEG AND participants AND social",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 20,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=20; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"humanoid robot\" AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 44,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=44; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"android robot\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"social robot\" AND experiment AND data",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=13; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"Pepper\" AND robot AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"NAO\" AND robot AND participants AND questionnaire",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"Furhat\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=13; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"Sophia\" AND robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 11,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=11; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"Erica\" AND robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "interpersonal attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "physical attractiveness robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "sex robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=25; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "sex robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 31,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=31; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "gynoid",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "romantic robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot love",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "social attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness android",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness humanoid",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 17,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=17; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot pupil",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 12,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=12; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot eye tracking attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "uncanny valley attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "uncanny valley physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Geminoid",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Erica android",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot voice attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot intimacy",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Godspeed heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "LOVOT",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Pepper robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 27,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=27; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot attractive",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness virtual agent",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness avatar physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot sexual arousal",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "erotic robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot partner relationship",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=9; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot companion loneliness physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "humanoid robot electrodermal",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "humanoid robot EEG",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=8; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "android robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 15,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=15; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot touch skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot gaze skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot facial EMG",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=7; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Szczuka",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=13; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Kramer robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "uncanny valley eye tracking",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "uncanny valley EEG",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=6; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot face attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot gender attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "dating robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot speed dating",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "chatbot romantic attraction",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "AI companion attraction",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot crush",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "sex doll",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 19,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=19; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attractiveness",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=303; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attractiveness",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=313; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=attractiveness of robot",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=attractiveness of robot",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=attractive robot",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=attractive robot",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=sex robot",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=sex robot",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=gynoid",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=gynoid",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=android",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=136; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=android",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=10; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=interpersonal attraction",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=7; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=interpersonal attraction",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 20,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=20; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 303,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=303; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 313,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=313; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attraction (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 262,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=262; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attraction (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 194,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=194; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attractive (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 371,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=371; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[title]=attractive (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 360,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=360; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 313,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=313; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "filter[description]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 705,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=705; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.3389",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.3389",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.1371",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.1371",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17632",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.17632",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 11,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=11; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4121",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.4121",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34894",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.34894",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17026",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.17026",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34973",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.34973",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5445",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=5; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.5445",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4119",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.4119",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.7910",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.7910",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.6084",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=222; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.6084",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=149; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5061",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.5061",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND attractiveness",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND attraction",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\"",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "android AND robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR pupil)",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "humanoid AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil)",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"uncanny valley\"",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (romantic OR intimacy OR love)",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "Godspeed",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction OR attractive)",
+  "source": "https://borealisdata.ca /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil OR \"eye tracking\")",
+  "source": "https://borealisdata.ca /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\" OR android OR humanoid",
+  "source": "https://borealisdata.ca /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=14; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction OR attractive)",
+  "source": "https://dataverse.no /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil OR \"eye tracking\")",
+  "source": "https://dataverse.no /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\" OR android OR humanoid",
+  "source": "https://dataverse.no /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction OR attractive)",
+  "source": "https://data.aussda.at /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil OR \"eye tracking\")",
+  "source": "https://data.aussda.at /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\" OR android OR humanoid",
+  "source": "https://data.aussda.at /api/search type=dataset",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17185 (DuEPublico UDE)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=162; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.4119 (Bielefeld PUB)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 74,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=74; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.35097 (KIT RADAR)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 24,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=24; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.5445 (KIT)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1164; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.5878 (SND Sweden)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 11,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=11; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.18910 (Osaka Univ)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.4121 (4TU)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=465; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.34973 (Radboud)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=7; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17026 (DANS)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 21,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=21; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.34894 (DataverseNL)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 44,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=44; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17632 (Mendeley)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2168; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.25932 (?)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 22,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=22; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.48436 (TU Wien)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 34,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=34; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.18419 (DaRUS)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=847; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17617 (Edmond)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=40; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.23668 (PsychArchives)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 18,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=18; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.5160 (PsychData)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17605 (OSF)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=7423; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Szczuka)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=146; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Krämer)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=6185; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Kramer AND Nicole)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1263; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Bartneck)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=163; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(MacDorman)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 33,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=33; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Rosenthal-von der Pütten)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 53,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=53; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Mara AND Martina)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=3369; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Appel AND Markus)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=365; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Eyssel)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 42,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=42; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Kühne AND Katharina)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 44,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=44; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Ishiguro)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1119; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Sato AND Wataru)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=380; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Minato)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=472; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Dubé AND Simon)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 38,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=38; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Döring AND Nicola)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=125; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Koverola)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 33,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=33; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Laakasuo)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 92,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=92; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Złotowski)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Stein AND Jan-Philipp)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1163; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Wykowska)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=119; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Cross AND Emily)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=693; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Riddoch)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 80,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=80; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Kätsyri)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=4; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Ho AND Chin-Chang)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=917; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Zhang AND Jian AND pupil)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Hanson AND David)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=9167; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Nordmo)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=40; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Edwards AND Autumn)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 19,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=19; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "creators.name:(Ciardo)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=179; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot sexual arousal physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "sexual robot eye tracking",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "android attractiveness rating",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "humanoid robot attractiveness rating",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot appearance attractiveness physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "attractiveness uncanny valley robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot face preference eye tracking",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot kawaii",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot cuteness physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "cute robot heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot touch oxytocin",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "social robot oxytocin",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot hug physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot hugging heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "android heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "humanoid robot pupil dilation",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot voice pupil",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=2; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot voice skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "mutual gaze robot skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "robot companion love",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "human-robot romance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=1; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "red attraction robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "dataset-repository search by previous agent; total hits=0; no new eligible study records kept beyond those already in registry"
+ },
+ {
+  "query": "(robot OR android OR humanoid) AND (attraction OR attractiveness OR \"interpersonal attraction\") AND (\"skin conductance\" OR EDA OR GSR OR \"heart rate\" OR EEG OR fNIRS OR pupil OR \"eye tracking\" OR oxytocin) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:30Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": "hitCount=498 (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "ABSTRACT:(robot OR android OR humanoid) AND ABSTRACT:(attractiveness OR \"interpersonal attraction\" OR \"social attraction\" OR \"physical attraction\") AND (ABSTRACT:(\"skin conductance\" OR \"electrodermal\" OR \"heart rate\" OR EEG OR ERP OR fNIRS OR pupil* OR \"eye tracking\" OR \"eye-tracking\" OR gaze OR oxytocin)) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 3,
+  "n_kept": 2,
+  "note": "hitCount=3"
+ },
+ {
+  "query": "ABSTRACT:(\"sex robot\" OR \"sex doll\" OR gynoid OR \"sexual robot\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": "hitCount=685"
+ },
+ {
+  "query": "ABSTRACT:(\"uncanny valley\") AND ABSTRACT:(attractiveness OR attractive) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 5,
+  "n_kept": 1,
+  "note": "hitCount=5"
+ },
+ {
+  "query": "ABSTRACT:(android OR geminoid OR \"android robot\") AND ABSTRACT:(attractiveness OR attraction) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "hitCount=4"
+ },
+ {
+  "query": "ABSTRACT:(robot) AND ABSTRACT:(attractiveness) AND ABSTRACT:(voice) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=0"
+ },
+ {
+  "query": "ABSTRACT:(\"virtual agent\" OR \"virtual character\" OR avatar OR \"embodied agent\") AND ABSTRACT:(attractiveness OR \"interpersonal attraction\") AND ABSTRACT:(\"skin conductance\" OR \"heart rate\" OR EEG OR pupil* OR \"eye tracking\" OR gaze OR proxemic* OR distance) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "hitCount=7"
+ },
+ {
+  "query": "ABSTRACT:(robot) AND ABSTRACT:(proxemic* OR \"approach distance\" OR \"interpersonal distance\") AND ABSTRACT:(attractive*) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=0"
+ },
+ {
+  "query": "ABSTRACT:(robot) AND ABSTRACT:(romantic OR \"romantic attraction\" OR love) AND ABSTRACT:(EEG OR ERP OR \"event-related\" OR fMRI OR fNIRS OR \"skin conductance\" OR pupil*) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "hitCount=2"
+ },
+ {
+  "query": "ABSTRACT:(robot face*) AND ABSTRACT:(pupil* OR pupillometry) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "hitCount=5"
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "n_kept": 3,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "android attractiveness physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "sex robot eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "sex robot gaze attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "uncanny valley attractiveness EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "n_kept": 3,
+  "note": ""
+ },
+ {
+  "query": "uncanny valley attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot face pupil dilation attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot voice attractiveness heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "interpersonal attraction robot physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "social attraction robot heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "physical attraction robot gaze",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "geminoid physiological response attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 39,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness proxemics approach distance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "virtual agent attractiveness skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 4,
+  "note": ""
+ },
+ {
+  "query": "avatar attractiveness eye tracking virtual reality",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness ERP",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "attractive robot EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 3,
+  "note": ""
+ },
+ {
+  "query": "sexual arousal robot physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 4,
+  "note": ""
+ },
+ {
+  "query": "humanoid robot attractiveness fNIRS",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "robot appearance attractiveness implicit measure",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "McCroskey attraction robot",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness Godspeed physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "romantic robot neural responses",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "gynoid robot visual attention",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:34Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "sex robot gaze",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:35Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "android attractiveness skin conductance",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:36Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "uncanny valley attractiveness physiological",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:36Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "robot interpersonal attraction heart rate",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:37Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "robot attractiveness pupil",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:38Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "attractive robot EEG event-related potential",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:39Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "virtual agent attractiveness physiological arousal",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:40Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "robot attractiveness approach distance proxemics",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:40Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "robot voice attractiveness physiological",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:41Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error: ERR HTTP Error 429: "
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "sex robot eye tracking",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "uncanny valley attractiveness physiological",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "interpersonal attraction robot physiological measures",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "robot attractiveness electrodermal",
+  "source": "Crossref",
+  "date": "2026-12-16T19:43Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "Ho MacDorman attractiveness index uncanny EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 26,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "Ho MacDorman attractiveness eeriness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "android robot face attractiveness ERP",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "service robot facial attractiveness event-related potentials",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot face attractiveness N170 LPP",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 22,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "humanoid robot face attractiveness eye movements",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "virtual character appeal proximity virtual reality",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "virtual human attractiveness interpersonal distance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 3,
+  "note": ""
+ },
+ {
+  "query": "avatar attractiveness heart rate skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "embodied conversational agent attractiveness physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "speed dating robot",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "flirting robot",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "robot flirting heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "sex doll eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "sex robot implicit attitudes reaction time",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "sexual interest artificial partner gaze",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "attractiveness robot pupillometry",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "erotic robot physiological arousal",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "android Geminoid skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "android ERICA attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "robot gender attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot appearance attractiveness EEG Kansei",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness heart rate variability",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "interpersonal attraction virtual agent skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "social robot attraction electrodermal activity",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 3,
+  "note": ""
+ },
+ {
+  "query": "attractive voice synthetic heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "synthetic voice attractiveness EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "robot voice attractiveness pupil",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 2,
+  "note": ""
+ },
+ {
+  "query": "uncanny valley approach avoidance behavior attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 3,
+  "note": ""
+ },
+ {
+  "query": "robot hug oxytocin attraction",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "ABSTRACT:(\"uncanny valley\") AND (ABSTRACT:(EEG OR ERP OR \"eye tracking\" OR \"eye-tracking\" OR pupil* OR \"skin conductance\" OR fMRI OR fNIRS OR EMG)) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 11,
+  "n_kept": 2,
+  "note": "hitCount=11"
+ },
+ {
+  "query": "ABSTRACT:(robot*) AND ABSTRACT:(\"attractiveness\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 26,
+  "n_kept": 4,
+  "note": "hitCount=26"
+ },
+ {
+  "query": "ABSTRACT:(\"virtual human\" OR \"virtual character*\" OR \"virtual agent*\") AND ABSTRACT:(attractiveness) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "hitCount=4"
+ },
+ {
+  "query": "ABSTRACT:(robot*) AND ABSTRACT:(\"sexual\" OR \"romantic\") AND ABSTRACT:(\"eye tracking\" OR \"eye-tracking\" OR gaze OR pupil* OR \"heart rate\" OR \"skin conductance\" OR EEG) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "hitCount=2"
+ },
+ {
+  "query": "ABSTRACT:(android OR humanoid) AND ABSTRACT:(face*) AND ABSTRACT:(ERP OR \"event-related potential*\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=0"
+ },
+ {
+  "query": "android robot attractiveness physiological",
+  "source": "Crossref",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 40,
+  "n_kept": 1,
+  "note": ""
+ },
+ {
+  "query": "robot facial attractiveness ERP",
+  "source": "Crossref",
+  "date": "2026-12-16T19:46Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "sex doll eye tracking attractiveness",
+  "source": "Crossref",
+  "date": "2026-12-16T19:46Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "virtual character attractiveness proximity",
+  "source": "Crossref",
+  "date": "2026-12-16T19:46Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "robot interpersonal attraction psychophysiology",
+  "source": "Crossref",
+  "date": "2026-12-16T19:47Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "error"
+ },
+ {
+  "query": "Belda-Medina Calvo-Ferrer chatbot attractiveness 2022",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:55Z",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "Liu Sourina humanoid robot design preferences EEG eye tracker",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:55Z",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "Ho MacDorman measuring uncanny valley effect refinements indices humanness attractiveness eeriness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:55Z",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "chatbot romantic attraction physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "AI companion attraction heart rate experiment",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "voice assistant sexual attractiveness pupil",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "virtual reality sex robot sexual arousal measurement",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "robot attractiveness approach avoidance task",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "AI-generated faces attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "AI-generated faces attractiveness EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "humanoid robot interpersonal distance attractiveness virtual reality",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "virtual agent romantic interest skin conductance speed date",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 30,
+  "n_kept": 0,
+  "note": " (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "ABSTRACT:(\"social robot\" OR \"humanoid robot\" OR android) AND ABSTRACT:(\"social attraction\" OR \"physical attraction\" OR \"task attraction\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T20:09Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=0 (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "ABSTRACT:(chatbot OR \"AI companion\" OR \"conversational agent\") AND ABSTRACT:(attraction OR attractiveness) AND ABSTRACT:(EEG OR \"heart rate\" OR \"skin conductance\" OR \"eye tracking\" OR pupil* OR fNIRS) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T20:11Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=0 (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "ABSTRACT:(\"AI-generated\" OR \"artificial faces\" OR \"synthetic faces\") AND ABSTRACT:(attractiveness) AND ABSTRACT:(EEG OR ERP OR \"eye tracking\" OR pupil* OR \"skin conductance\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T20:11Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "hitCount=1 (resumed session query; kept count from title screening)"
+ },
+ {
+  "query": "OSF preprint API 3vtcz / rctg7 data links",
+  "source": "OSF API v2 /preprints/",
+  "date": "2026-12-16T20:15Z",
+  "n_results_screened": 2,
+  "n_kept": 2,
+  "note": "verification of data links for DS305, DS315"
+ },
+ {
+  "query": "OSF files listing 7uq6r, p6d9u, df79m",
+  "source": "OSF API v2 /nodes/files",
+  "date": "2026-12-16T20:15Z",
+  "n_results_screened": 3,
+  "n_kept": 2,
+  "note": "p6d9u returned 401 (private)"
+ },
+ {
+  "query": "Full-text verification PMC7173797, PMC7374295, PMC12028283, PMC8902147, PMC12365102, PMC8663575",
+  "source": "Europe PMC fullTextXML",
+  "date": "2026-12-16T20:15Z",
+  "n_results_screened": 6,
+  "n_kept": 6,
+  "note": "DA statements, instruments, N"
+ },
+ {
+  "query": "Publisher/repository pages (deepblue You&Robert; TU/e Li&Guo; T&F Shi 2026; JMIR)",
+  "source": "web fetch",
+  "date": "2026-12-16T20:15Z",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "403/blocked; not bypassed"
+ },
+ {
+  "query": "pearl.plymouth.ac.uk/psy-research/728",
+  "source": "web fetch",
+  "date": "2026-12-16T20:15Z",
+  "n_results_screened": 1,
+  "n_kept": 1,
+  "note": "Pazhoohi 2023 abstract"
+ }
+]

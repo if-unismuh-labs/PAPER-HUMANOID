@@ -1,6 +1,6 @@
 {
- "passed": 16,
- "total": 16,
+ "passed": 17,
+ "total": 17,
  "checks": [
   {
    "check": "Unique dataset IDs",
@@ -33,6 +33,11 @@
    "detail": "[]"
   },
   {
+   "check": "Every Tier A/B/C record states its target agent",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
    "check": "Tier D/E carry no attraction-as-label claim for robots",
    "passed": true,
    "detail": "[]"
@@ -40,7 +45,7 @@
   {
    "check": "Inspection quota ≤ 5,000,000,000 bytes",
    "passed": true,
-   "detail": "883,042,254"
+   "detail": "885,433,117"
   },
   {
    "check": "No checksum mismatch in manifest",
@@ -50,12 +55,12 @@
   {
    "check": "Search log non-empty",
    "passed": true,
-   "detail": "213"
+   "detail": "940"
   },
   {
    "check": "Candidate count target (≥ 40) met",
    "passed": true,
-   "detail": "93"
+   "detail": "134"
   },
   {
    "check": "Registry rows == access matrix rows",

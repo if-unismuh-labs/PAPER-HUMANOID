@@ -14,7 +14,7 @@
  },
  "override": {
   "DS006": {
-   "access": "OPEN",
+   "access": "ON_REQUEST",
    "evidence_level": "DOCUMENTATION_READ",
    "attraction": {
     "present": true,
@@ -27,8 +27,12 @@
     "construct_validity": "Single non-validated item; borderline under the construct rule"
    },
    "proposed_tier": "B",
-   "tier_rationale": "PROVISIONAL B: attractiveness/appeal ratings and eye tracking from the same 45-49 participants (static images of women and gynoid robots); supplement Data_Sheet_1.ZIP referenced in PMC full-text XML but its participant-level content could not be verified (Figshare 403, PMC reCAPTCHA) — verify manually in a browser; downgrade to X if it contains no participant-level data",
-   "notes": "Merged from DS006 (seeds), DS102 (HRI search), DS213 (attraction search). Paper N reported as 49 (seeds) / 45 analysed (other agents)."
+   "tier_rationale": "B (verified in full text, DATA-01B): 49 recruited, 45 analysed (15 heterosexual men, 12 homosexual men, 18 heterosexual women) after eye-tracking quality exclusions; SMI RED 500 dwell times per AOI and a post-task single 5-point appeal item 'I find the appearance of the [woman][robot] to be appealing' from the same participants. No data availability statement; the only supplement (Data Sheet 1) is cited for 'details' of the analysis, so participant-level data are presumed not public — request from the authors (University of Duisburg-Essen).",
+   "notes": "Merged DS006/DS102/DS213. DATA-01B full-text check (Front. Psychol. 2019, 10:693; PMC6491769).",
+   "n_participants_independent": 45,
+   "n_participants_basis": "PAPER",
+   "access_contact": "Corresponding author per article (Szczuka, University of Duisburg-Essen)",
+   "target_agent": "robot images (gynoid photographs)"
   },
   "DS203": {
    "evidence_level": "SAMPLE_INSPECTED",
@@ -71,6 +75,152 @@
   },
   "DS013": {
    "quality_notes": "Qualtrics export contains direct/indirect identifiers (variable names: IPAddress, StudentID, birth month/day) — sensitive. The local inspection copy was securely deleted (shred) on 2026-12-16; it must not be redistributed or re-downloaded without a data-protection plan. Heart-rate file retained locally (git-ignored)."
+  },
+  "DS008": {
+   "evidence_level": "DOCUMENTATION_READ",
+   "n_participants_independent": 20,
+   "n_participants_basis": "PAPER",
+   "proposed_tier": "D",
+   "attraction": {
+    "present": false,
+    "types": [],
+    "instrument": "none — 15 bipolar items (like/dislike, friendly, pleasant, nice, human-like, competent, ...) and 10 open questions on preference",
+    "item_level": "unclear",
+    "construct_validity": "Preference and likeability, not attraction"
+   },
+   "tier_rationale": "D (verified in full text, DATA-01B): GSR + facial-expression analysis + questionnaire for 20 participants interacting with two realistic humanoid robots; no attraction item. Supplementary Tables S1–S5 are aggregate results; no participant-level data deposited.",
+   "access": "NOT_AVAILABLE",
+   "access_contact": "Corresponding author per article (Strathearn & Ma, Staffordshire University)"
+  },
+  "DS010": {
+   "evidence_level": "DOCUMENTATION_READ",
+   "proposed_tier": "B",
+   "n_participants_independent": "229 (Study 1a, explicit only) + 41 (Study 1b, explicit + implicit)",
+   "n_participants_basis": "PAPER",
+   "paired_same_participants": true,
+   "access": "ON_REQUEST",
+   "access_contact": "Corresponding author per article (Szczuka & Krämer, University of Duisburg-Essen)",
+   "behavioral": [
+    "affective priming reaction times (48 prime-target trials; Study 1b)"
+   ],
+   "tier_rationale": "B (verified in full text, DATA-01B): Study 1b's 41 heterosexual men completed the affective-priming task and then the Study 1a survey with explicit (sexual) attractiveness ratings of women and female robots — explicit attraction + implicit RT from the same participants. Behavioural (RT) channel only, no physiology. No data availability statement — request needed.",
+   "target_agent": "robot images (female robots)"
+  },
+  "DS002": {
+   "target_agent": "generic robot (imagined, no stimulus)"
+  },
+  "DS005": {
+   "target_agent": "physical humanoid robot (NAO, live interaction)"
+  },
+  "DS300": {
+   "target_agent": "voice assistant (audio messages)",
+   "evidence_level": "SAMPLE_INSPECTED",
+   "n_participants_independent": 257,
+   "n_participants_basis": "INSPECTED",
+   "proposed_tier": "B",
+   "paired_same_participants": true,
+   "tier_rationale": "B (verified, DATA-01B): 257 rows × 12 aggregated variables in the open SPSS file — 4-item perceived sexual attractiveness of the flirtatious communication partner (α = .96 per paper) + behavioural interest in further messages + priming condition; target is a voice assistant vs human (CommunicationPartner). Aggregated scores only, no item-level data, no participant ID column."
+  },
+  "DS301": {
+   "target_agent": "virtual agents in VR (cartoon/uncanny/realistic)",
+   "evidence_level": "SAMPLE_INSPECTED",
+   "n_participants_independent": "74 rows (66 after documented exclusions)",
+   "n_participants_basis": "INSPECTED",
+   "proposed_tier": "B",
+   "paired_same_participants": true,
+   "tier_rationale": "B (verified, DATA-01B): open SPSS file with ID, VR group, salivary sIgA secretion baseline/post-VR, STAI state anxiety, presence, uncanny/somatic feelings and per-category agent ratings of human-likeness, ATTRACTIVENESS and eeriness — same participants. Physiology is a mucosal immune marker (not autonomic); targets are virtual agents, not robots."
+  },
+  "DS302": {
+   "target_agent": "physical robot mockup (inactive bear-like companion robot)",
+   "evidence_level": "DOCUMENTATION_READ",
+   "n_participants_independent": 62,
+   "n_participants_basis": "PAPER",
+   "proposed_tier": "B",
+   "paired_same_participants": true,
+   "access": "ON_REQUEST",
+   "access_contact": "Corresponding author per article (Oh & Ju, Kookmin University)",
+   "tier_rationale": "B (verified in full text, DATA-01B): 31 older + 31 younger adults; Tobii Pro Glasses 2 (50 Hz) gaze on a physical bear-like companion-robot mockup for 15 s, then BEHAVE physical attractiveness (4 of 5 McCroskey items; 'very sexy looking' dropped) and social likeability — same participants. No data availability statement → request needed. Only physical-robot dataset with attraction + gaze identified."
+  },
+  "DS303": {
+   "target_agent": "virtual human avatars in VR",
+   "evidence_level": "SAMPLE_INSPECTED",
+   "n_participants_independent": 72,
+   "n_participants_basis": "INSPECTED",
+   "proposed_tier": "B",
+   "paired_same_participants": true,
+   "access": "OPEN",
+   "n_observations": "INSPECTED: interpersonal-distance experiment 2,871 trials; approach–avoidance experiment 11,499 trials; 72 participants in both (median 40 and 160 trials per participant); per-trial 1–5 sexual attractiveness rating (rateVP), distance, initial RT, movement velocity",
+   "quality_notes": "R workspace image (PLOS S1 Data) contains quasi-identifiers (date of birth, place, nationality) — keep local, never commit or redistribute; paper notes EXP1/EXP2 labels are interchanged",
+   "tier_rationale": "B (verified, DATA-01B): per-trial sexual attractiveness ratings of virtual persons paired with approach–avoidance RT and interpersonal distance in VR from the same 72 participants. Targets are human avatars, not robots."
+  },
+  "DS304": {
+   "target_agent": "virtual faces (static images)",
+   "proposed_tier": "E",
+   "tier_rationale": "E (DATA-01B): attractiveness ratings of static computer-generated human faces with eye tracking (n=24); comparator for attraction–gaze divergence, not an agent/robot interaction; data not available."
+  },
+  "DS305": {
+   "target_agent": "virtual game agents (dating-sim characters)",
+   "proposed_tier": "C",
+   "tier_rationale": "C (provisional B, DATA-01B): desire for a real-world relationship with a virtual dating-game agent plus behaviour toward a human confederate reported in the paper, but the OSF project is private and pairing/N could not be verified from data; upgrade to B only after the owners confirm participant-level pairing."
+  },
+  "DS306": {
+   "target_agent": "self-avatar (VR)",
+   "proposed_tier": "E",
+   "tier_rationale": "E (DATA-01B): attractiveness of the participant's own avatar (self-representation), not attraction toward an interaction partner; task-time behaviour only; data not deposited."
+  },
+  "DS401": {
+   "target_agent": "AI virtual agent (screen-based virtual human)",
+   "evidence_level": "SAMPLE_INSPECTED",
+   "n_participants_independent": "Study 1: 117; Study 2 (fNIRS): 41",
+   "n_participants_basis": "INSPECTED",
+   "proposed_tier": "B",
+   "paired_same_participants": true,
+   "access": "OPEN",
+   "tier_rationale": "B (verified, DATA-01B): Study 2 beta file holds, per subject (n=41), the 11-item parasocial romantic relationship (PSL) score, state anxiety and 42-channel fNIRS GLM betas for two conditions — same participants in one file. Physical attractiveness of the agent is a manipulated factor (Study 1), not a measured rating. fNIRS is derived (betas), not raw. Target is a screen-based AI virtual agent; paper read at abstract level only (publisher 406)."
+  },
+  "DS003": {
+   "target_agent": "generic robot (imagined)"
+  },
+  "DS020": {
+   "target_agent": "generic robot (imagined)"
+  },
+  "DS021": {
+   "target_agent": "generic robot (imagined)"
+  },
+  "DS012": {
+   "target_agent": "generic robot (imagined)"
+  },
+  "DS025": {
+   "target_agent": "physical robot (live interaction)"
+  },
+  "DS126": {
+   "target_agent": "text chat agent"
+  },
+  "DS400": {
+   "target_agent": "robot images"
+  },
+  "DS307": {
+   "target_agent": "human–robot morphed faces"
+  },
+  "DS308": {
+   "target_agent": "embodied conversational agents"
+  },
+  "DS309": {
+   "target_agent": "robot images"
+  },
+  "DS310": {
+   "target_agent": "robots in teams"
+  },
+  "DS101": {
+   "total_size_bytes": 284606909,
+   "license": "CC-BY-4.0",
+   "tier_rationale": "D (unchanged, DATA-01B): 49 participants, pupil responses (observers) to dynamic/static pupil cues of human vs robot agents; six 7-point social-evaluation items not named in any reachable source; figshare blocked (403). Upgrade to B only if a browser check shows an explicit attractiveness item."
+  },
+  "DS215": {
+   "target_agent": "AI companion apps"
+  },
+  "DS216": {
+   "target_agent": "romantic chatbot partner"
   }
  }
 }

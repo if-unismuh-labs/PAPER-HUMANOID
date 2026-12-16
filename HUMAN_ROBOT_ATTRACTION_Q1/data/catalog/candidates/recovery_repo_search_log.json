@@ -1,0 +1,2874 @@
+[
+ {
+  "query": "(titles.title:attraction OR descriptions.description:attraction) AND (robot OR robots OR android OR humanoid)",
+  "source": "DataCite API resource-type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "total=14 (previous agent)"
+ },
+ {
+  "query": "\"interpersonal attraction\" robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"physical attractiveness\" robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "attractiveness android",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "attractiveness humanoid",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"sex robot\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"sex robots\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "gynoid",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 31,
+  "n_kept": 0,
+  "note": "total=31 (previous agent)"
+ },
+ {
+  "query": "romantic robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"social attraction\" robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "attraction humanoid \"skin conductance\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot attractiveness \"eye tracking\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot pupil attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"uncanny valley\" attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "\"uncanny valley\" physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "Geminoid",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "android Erica",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot voice attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot companion intimacy",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "Godspeed \"heart rate\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "Godspeed robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 (previous agent)"
+ },
+ {
+  "query": "LOVOT",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "Harmony robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "total=6 (previous agent)"
+ },
+ {
+  "query": "Pepper robot attraction",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "attractive robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "total=10 (previous agent)"
+ },
+ {
+  "query": "attract* AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=178 (previous agent)"
+ },
+ {
+  "query": "attractiveness AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "attraction AND robot* AND (participants OR questionnaire)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"heart rate\" AND questionnaire",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"skin conductance\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total=9 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"electrodermal\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 29,
+  "n_kept": 0,
+  "note": "total=29 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"galvanic skin response\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 16,
+  "n_kept": 0,
+  "note": "total=16 (previous agent)"
+ },
+ {
+  "query": "robot* AND pupil*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 43,
+  "n_kept": 0,
+  "note": "total=43 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"eye tracking\" AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 42,
+  "n_kept": 0,
+  "note": "total=42 (previous agent)"
+ },
+ {
+  "query": "android AND robot AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "humanoid AND physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 15,
+  "n_kept": 0,
+  "note": "total=15 (previous agent)"
+ },
+ {
+  "query": "\"social robot\" AND physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "total=6 (previous agent)"
+ },
+ {
+  "query": "\"uncanny valley\" AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "total=14 (previous agent)"
+ },
+ {
+  "query": "\"uncanny valley\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 54,
+  "n_kept": 0,
+  "note": "total=54 (previous agent)"
+ },
+ {
+  "query": "sex* AND robot* AND survey",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 15,
+  "n_kept": 0,
+  "note": "total=15 (previous agent)"
+ },
+ {
+  "query": "intimacy AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "total=10 (previous agent)"
+ },
+ {
+  "query": "love AND robot* AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "\"human-robot interaction\" AND attract*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "companion robot AND loneliness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "\"robot appearance\" AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "total=10 (previous agent)"
+ },
+ {
+  "query": "attractiveness AND (avatar OR \"virtual agent\" OR \"virtual character\" OR chatbot)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "attraction AND (avatar OR \"virtual agent\" OR chatbot OR \"conversational agent\")",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "attractiveness AND \"uncanny\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "eeriness AND attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "eeriness AND robot*",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"humanness\" AND \"eeriness\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND romantic",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"sexual\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 27,
+  "n_kept": 0,
+  "note": "total=27 (previous agent)"
+ },
+ {
+  "query": "\"sexbot\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"love doll\" OR \"sex doll\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "\"artificial partner\" OR \"artificial companion\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total=9 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"voice\" AND attractiveness",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"robot\" AND \"physical attractiveness\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"robot\" AND \"social attraction\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"robot\" AND \"task attraction\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"McCroskey\" AND (robot OR agent)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"Godspeed\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 23,
+  "n_kept": 0,
+  "note": "total=23 (previous agent)"
+ },
+ {
+  "query": "\"Godspeed questionnaire\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total=9 (previous agent)"
+ },
+ {
+  "query": "\"likeability\" AND robot* AND physiological",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"facial EMG\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND \"heart rate variability\" AND social",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "total=8 (previous agent)"
+ },
+ {
+  "query": "robot* AND EEG AND participants AND social",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 20,
+  "n_kept": 0,
+  "note": "total=20 (previous agent)"
+ },
+ {
+  "query": "\"humanoid robot\" AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 44,
+  "n_kept": 0,
+  "note": "total=44 (previous agent)"
+ },
+ {
+  "query": "\"android robot\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"social robot\" AND experiment AND data",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "total=13 (previous agent)"
+ },
+ {
+  "query": "\"Pepper\" AND robot AND participants",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "total=8 (previous agent)"
+ },
+ {
+  "query": "\"NAO\" AND robot AND participants AND questionnaire",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "\"Furhat\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "total=13 (previous agent)"
+ },
+ {
+  "query": "\"Sophia\" AND robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 11,
+  "n_kept": 0,
+  "note": "total=11 (previous agent)"
+ },
+ {
+  "query": "\"Erica\" AND robot",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "total=6 (previous agent)"
+ },
+ {
+  "query": "attractiveness robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "total=8 (previous agent)"
+ },
+ {
+  "query": "attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "interpersonal attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "physical attractiveness robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "sex robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=25 (previous agent)"
+ },
+ {
+  "query": "sex robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 31,
+  "n_kept": 0,
+  "note": "total=31 (previous agent)"
+ },
+ {
+  "query": "gynoid",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "romantic robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "robot love",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 (previous agent)"
+ },
+ {
+  "query": "social attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "attractiveness android",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "attractiveness humanoid",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "robot skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "robot heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 17,
+  "n_kept": 0,
+  "note": "total=17 (previous agent)"
+ },
+ {
+  "query": "robot pupil",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 12,
+  "n_kept": 0,
+  "note": "total=12 (previous agent)"
+ },
+ {
+  "query": "robot eye tracking attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "uncanny valley attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "uncanny valley physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "Geminoid",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "Erica android",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot voice attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot intimacy",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total=9 (previous agent)"
+ },
+ {
+  "query": "Godspeed heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "LOVOT",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "Pepper robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 27,
+  "n_kept": 0,
+  "note": "total=27 (previous agent)"
+ },
+ {
+  "query": "robot attractive",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "attractiveness virtual agent",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "attractiveness avatar physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot sexual arousal",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "erotic robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot partner relationship",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total=9 (previous agent)"
+ },
+ {
+  "query": "robot companion loneliness physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "humanoid robot electrodermal",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "humanoid robot EEG",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "total=8 (previous agent)"
+ },
+ {
+  "query": "android robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 15,
+  "n_kept": 0,
+  "note": "total=15 (previous agent)"
+ },
+ {
+  "query": "robot touch skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot gaze skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot facial EMG",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "total=7 (previous agent)"
+ },
+ {
+  "query": "Szczuka",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "total=13 (previous agent)"
+ },
+ {
+  "query": "Kramer robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "uncanny valley eye tracking",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "uncanny valley EEG",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "total=6 (previous agent)"
+ },
+ {
+  "query": "robot face attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot gender attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "dating robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot speed dating",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "chatbot romantic attraction",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "AI companion attraction",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot crush",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "sex doll",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 19,
+  "n_kept": 0,
+  "note": "total=19 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attractiveness",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=303 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attractiveness",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=313 (previous agent)"
+ },
+ {
+  "query": "filter[description]=attractiveness of robot",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "filter[description]=attractiveness of robot",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "filter[description]=attractive robot",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "filter[description]=attractive robot",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "filter[title]=sex robot",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 (previous agent)"
+ },
+ {
+  "query": "filter[title]=sex robot",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "filter[title]=gynoid",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "filter[title]=gynoid",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "filter[title]=android",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=136 (previous agent)"
+ },
+ {
+  "query": "filter[title]=android",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "total=10 (previous agent)"
+ },
+ {
+  "query": "filter[description]=interpersonal attraction",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "total=7 (previous agent)"
+ },
+ {
+  "query": "filter[description]=interpersonal attraction",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 20,
+  "n_kept": 0,
+  "note": "total=20 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 303,
+  "n_kept": 0,
+  "note": "total=303 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 313,
+  "n_kept": 0,
+  "note": "total=313 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attraction (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 262,
+  "n_kept": 0,
+  "note": "total=262 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attraction (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 194,
+  "n_kept": 0,
+  "note": "total=194 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attractive (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 371,
+  "n_kept": 0,
+  "note": "total=371 (previous agent)"
+ },
+ {
+  "query": "filter[title]=attractive (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 360,
+  "n_kept": 0,
+  "note": "total=360 (previous agent)"
+ },
+ {
+  "query": "filter[description]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /nodes/",
+  "date": "2026-12-16",
+  "n_results_screened": 313,
+  "n_kept": 0,
+  "note": "total=313 (previous agent)"
+ },
+ {
+  "query": "filter[description]=attractiveness (post-filter robot/agent/AI terms)",
+  "source": "OSF API v2 /registrations/",
+  "date": "2026-12-16",
+  "n_results_screened": 705,
+  "n_kept": 0,
+  "note": "total=705 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.3389",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.3389",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.1371",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.1371",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17632",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.17632",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 11,
+  "n_kept": 0,
+  "note": "total=11 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4121",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.4121",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34894",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.34894",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.17026",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.17026",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.34973",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.34973",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5445",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.5445",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.4119",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.4119",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.7910",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.7910",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.6084",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=222 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.6084",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=149 (previous agent)"
+ },
+ {
+  "query": "robot* AND (attract* OR romantic OR sexual OR intimacy) prefix=10.5061",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "total=14 (previous agent)"
+ },
+ {
+  "query": "(android OR humanoid OR geminoid) AND (attract* OR physiolog* OR \"skin conductance\" OR \"heart rate\" OR pupil*) prefix=10.5061",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "robot AND attractiveness",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot AND attraction",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\"",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "android AND robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR pupil)",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "humanoid AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil)",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "\"uncanny valley\"",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "robot AND (romantic OR intimacy OR love)",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "Godspeed",
+  "source": "https://dataverse.harvard.edu /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction OR attractive)",
+  "source": "https://borealisdata.ca /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil OR \"eye tracking\")",
+  "source": "https://borealisdata.ca /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 (previous agent)"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\" OR android OR humanoid",
+  "source": "https://borealisdata.ca /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 0,
+  "note": "total=14 (previous agent)"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction OR attractive)",
+  "source": "https://dataverse.no /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil OR \"eye tracking\")",
+  "source": "https://dataverse.no /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\" OR android OR humanoid",
+  "source": "https://dataverse.no /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction OR attractive)",
+  "source": "https://data.aussda.at /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot AND (physiological OR \"skin conductance\" OR \"heart rate\" OR EEG OR pupil OR \"eye tracking\")",
+  "source": "https://data.aussda.at /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "\"sex robot\" OR \"sex robots\" OR android OR humanoid",
+  "source": "https://data.aussda.at /api/search type=dataset",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17185 (DuEPublico UDE)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=162 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.4119 (Bielefeld PUB)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 74,
+  "n_kept": 0,
+  "note": "total=74 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.35097 (KIT RADAR)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 24,
+  "n_kept": 0,
+  "note": "total=24 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.5445 (KIT)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=1164 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.5878 (SND Sweden)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 11,
+  "n_kept": 0,
+  "note": "total=11 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.18910 (Osaka Univ)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.4121 (4TU)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=465 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.34973 (Radboud)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 7,
+  "n_kept": 0,
+  "note": "total=7 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17026 (DANS)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 21,
+  "n_kept": 0,
+  "note": "total=21 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.34894 (DataverseNL)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 44,
+  "n_kept": 0,
+  "note": "total=44 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17632 (Mendeley)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=2168 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.25932 (?)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 22,
+  "n_kept": 0,
+  "note": "total=22 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.48436 (TU Wien)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 34,
+  "n_kept": 0,
+  "note": "total=34 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.18419 (DaRUS)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=847 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17617 (Edmond)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": "total=40 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.23668 (PsychArchives)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 18,
+  "n_kept": 0,
+  "note": "total=18 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.5160 (PsychData)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot* OR android OR humanoid prefix=10.17605 (OSF)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=7423 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Szczuka)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=146 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Krämer)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=6185 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Kramer AND Nicole)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=1263 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Bartneck)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=163 (previous agent)"
+ },
+ {
+  "query": "creators.name:(MacDorman)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 33,
+  "n_kept": 0,
+  "note": "total=33 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Rosenthal-von der Pütten)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 53,
+  "n_kept": 0,
+  "note": "total=53 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Mara AND Martina)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=3369 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Appel AND Markus)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=365 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Eyssel)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 42,
+  "n_kept": 0,
+  "note": "total=42 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Kühne AND Katharina)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 44,
+  "n_kept": 0,
+  "note": "total=44 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Ishiguro)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=1119 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Sato AND Wataru)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=380 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Minato)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=472 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Dubé AND Simon)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 38,
+  "n_kept": 0,
+  "note": "total=38 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Döring AND Nicola)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=125 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Koverola)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 33,
+  "n_kept": 0,
+  "note": "total=33 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Laakasuo)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 92,
+  "n_kept": 0,
+  "note": "total=92 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Złotowski)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Stein AND Jan-Philipp)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=1163 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Wykowska)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=119 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Cross AND Emily)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=693 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Riddoch)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 80,
+  "n_kept": 0,
+  "note": "total=80 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Kätsyri)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total=4 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Ho AND Chin-Chang)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=917 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Zhang AND Jian AND pupil)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Hanson AND David)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=9167 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Nordmo)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": "total=40 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Edwards AND Autumn)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 19,
+  "n_kept": 0,
+  "note": "total=19 (previous agent)"
+ },
+ {
+  "query": "creators.name:(Ciardo)",
+  "source": "DataCite API (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=179 (previous agent)"
+ },
+ {
+  "query": "robot sexual arousal physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "sexual robot eye tracking",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "android attractiveness rating",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "humanoid robot attractiveness rating",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot appearance attractiveness physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "attractiveness uncanny valley robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot face preference eye tracking",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot kawaii",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot cuteness physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "cute robot heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot touch oxytocin",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "social robot oxytocin",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot hug physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "robot hugging heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "android heart rate",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "humanoid robot pupil dilation",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot voice pupil",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 (previous agent)"
+ },
+ {
+  "query": "robot voice skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "mutual gaze robot skin conductance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "robot companion love",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "human-robot romance",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 (previous agent)"
+ },
+ {
+  "query": "red attraction robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 (previous agent)"
+ },
+ {
+  "query": "(robot OR android OR humanoid) AND (attraction OR attractiveness OR \"interpersonal attraction\") AND (\"skin conductance\" OR EDA OR GSR OR \"heart rate\" OR EEG OR fNIRS OR pupil OR \"eye tracking\" OR oxytocin) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:30Z",
+  "n_results_screened": 50,
+  "note": "hitCount=498 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot OR android OR humanoid) AND ABSTRACT:(attractiveness OR \"interpersonal attraction\" OR \"social attraction\" OR \"physical attraction\") AND (ABSTRACT:(\"skin conductance\" OR \"electrodermal\" OR \"heart rate\" OR EEG OR ERP OR fNIRS OR pupil* OR \"eye tracking\" OR \"eye-tracking\" OR gaze OR oxytocin)) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 3,
+  "note": "hitCount=3 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(\"sex robot\" OR \"sex doll\" OR gynoid OR \"sexual robot\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 50,
+  "note": "hitCount=685 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(\"uncanny valley\") AND ABSTRACT:(attractiveness OR attractive) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 5,
+  "note": "hitCount=5 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(android OR geminoid OR \"android robot\") AND ABSTRACT:(attractiveness OR attraction) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 4,
+  "note": "hitCount=4 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot) AND ABSTRACT:(attractiveness) AND ABSTRACT:(voice) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 0,
+  "note": "hitCount=0 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(\"virtual agent\" OR \"virtual character\" OR avatar OR \"embodied agent\") AND ABSTRACT:(attractiveness OR \"interpersonal attraction\") AND ABSTRACT:(\"skin conductance\" OR \"heart rate\" OR EEG OR pupil* OR \"eye tracking\" OR gaze OR proxemic* OR distance) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 7,
+  "note": "hitCount=7 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot) AND ABSTRACT:(proxemic* OR \"approach distance\" OR \"interpersonal distance\") AND ABSTRACT:(attractive*) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 0,
+  "note": "hitCount=0 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot) AND ABSTRACT:(romantic OR \"romantic attraction\" OR love) AND ABSTRACT:(EEG OR ERP OR \"event-related\" OR fMRI OR fNIRS OR \"skin conductance\" OR pupil*) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:31Z",
+  "n_results_screened": 2,
+  "note": "hitCount=2 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot face*) AND ABSTRACT:(pupil* OR pupillometry) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 5,
+  "note": "hitCount=5 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "android attractiveness physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex robot eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex robot gaze attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "uncanny valley attractiveness EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:32Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "uncanny valley attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot face pupil dilation attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot voice attractiveness heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "interpersonal attraction robot physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "social attraction robot heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "physical attraction robot gaze",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "geminoid physiological response attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 39,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness proxemics approach distance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "virtual agent attractiveness skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "avatar attractiveness eye tracking virtual reality",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness ERP",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "attractive robot EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sexual arousal robot physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "humanoid robot attractiveness fNIRS",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot appearance attractiveness implicit measure",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "McCroskey attraction robot",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness Godspeed physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "romantic robot neural responses",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "gynoid robot visual attention",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:33Z",
+  "n_results_screened": 50,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:34Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex robot gaze",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:35Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "android attractiveness skin conductance",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:36Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "uncanny valley attractiveness physiological",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:36Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot interpersonal attraction heart rate",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:37Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness pupil",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:38Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "attractive robot EEG event-related potential",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:39Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "virtual agent attractiveness physiological arousal",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:40Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness approach distance proxemics",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:40Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot voice attractiveness physiological",
+  "source": "SemanticScholar",
+  "date": "2026-12-16T19:41Z",
+  "n_results_screened": 0,
+  "note": "error: ERR HTTP Error 429:  (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex robot eye tracking",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 40,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "uncanny valley attractiveness physiological",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 40,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "interpersonal attraction robot physiological measures",
+  "source": "Crossref",
+  "date": "2026-12-16T19:42Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness electrodermal",
+  "source": "Crossref",
+  "date": "2026-12-16T19:43Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "Ho MacDorman attractiveness index uncanny EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 26,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "Ho MacDorman attractiveness eeriness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "android robot face attractiveness ERP",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "service robot facial attractiveness event-related potentials",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot face attractiveness N170 LPP",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:44Z",
+  "n_results_screened": 22,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "humanoid robot face attractiveness eye movements",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "virtual character appeal proximity virtual reality",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "virtual human attractiveness interpersonal distance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "avatar attractiveness heart rate skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "embodied conversational agent attractiveness physiological",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "speed dating robot",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "flirting robot",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot flirting heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex doll eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex robot implicit attitudes reaction time",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sexual interest artificial partner gaze",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "attractiveness robot pupillometry",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "erotic robot physiological arousal",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "android Geminoid skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "android ERICA attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot gender attractiveness eye tracking",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot appearance attractiveness EEG Kansei",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot attractiveness heart rate variability",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "interpersonal attraction virtual agent skin conductance",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "social robot attraction electrodermal activity",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "attractive voice synthetic heart rate",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "synthetic voice attractiveness EEG",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot voice attractiveness pupil",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "uncanny valley approach avoidance behavior attractiveness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot hug oxytocin attraction",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 30,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(\"uncanny valley\") AND (ABSTRACT:(EEG OR ERP OR \"eye tracking\" OR \"eye-tracking\" OR pupil* OR \"skin conductance\" OR fMRI OR fNIRS OR EMG)) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 11,
+  "note": "hitCount=11 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot*) AND ABSTRACT:(\"attractiveness\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 26,
+  "note": "hitCount=26 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(\"virtual human\" OR \"virtual character*\" OR \"virtual agent*\") AND ABSTRACT:(attractiveness) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 4,
+  "note": "hitCount=4 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(robot*) AND ABSTRACT:(\"sexual\" OR \"romantic\") AND ABSTRACT:(\"eye tracking\" OR \"eye-tracking\" OR gaze OR pupil* OR \"heart rate\" OR \"skin conductance\" OR EEG) AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 2,
+  "note": "hitCount=2 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "ABSTRACT:(android OR humanoid) AND ABSTRACT:(face*) AND ABSTRACT:(ERP OR \"event-related potential*\") AND PUB_YEAR:[2017 TO 2026]",
+  "source": "EuropePMC",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 0,
+  "note": "hitCount=0 (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "android robot attractiveness physiological",
+  "source": "Crossref",
+  "date": "2026-12-16T19:45Z",
+  "n_results_screened": 40,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot facial attractiveness ERP",
+  "source": "Crossref",
+  "date": "2026-12-16T19:46Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "sex doll eye tracking attractiveness",
+  "source": "Crossref",
+  "date": "2026-12-16T19:46Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "virtual character attractiveness proximity",
+  "source": "Crossref",
+  "date": "2026-12-16T19:46Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "robot interpersonal attraction psychophysiology",
+  "source": "Crossref",
+  "date": "2026-12-16T19:47Z",
+  "n_results_screened": 0,
+  "note": "error (previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "Belda-Medina Calvo-Ferrer chatbot attractiveness 2022",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:55Z",
+  "n_results_screened": 5,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "Liu Sourina humanoid robot design preferences EEG eye tracker",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:55Z",
+  "n_results_screened": 5,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "Ho MacDorman measuring uncanny valley effect refinements indices humanness attractiveness eeriness",
+  "source": "OpenAlex",
+  "date": "2026-12-16T19:55Z",
+  "n_results_screened": 5,
+  "note": "(previous agent; literature-side lookup)",
+  "n_kept": 0
+ },
+ {
+  "query": "OSF files resolve crkmt/ut4jd -> nodes kgq67, jfuy7",
+  "source": "OSF API v2",
+  "date": "2026-12-16T20:05Z",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "DS401, DS400 kept (SAMPLE_INSPECTED from already-downloaded files)"
+ },
+ {
+  "query": "Dynamic Pupil Cues in Human-Robot Interaction ... (title)",
+  "source": "OpenAlex + Crossref",
+  "date": "2026-12-16T20:06Z",
+  "n_results_screened": 28,
+  "n_kept": 0,
+  "note": "only figshare record itself; no article"
+ },
+ {
+  "query": "dynamic pupil robot / pupil cues humanoid robot observer pupil / pupil mimicry robot social evaluation / robot pupil dilation video",
+  "source": "OpenAlex (from 2024)",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 24,
+  "n_kept": 0,
+  "note": "no DS101 article"
+ },
+ {
+  "query": "TITLE:pupil AND TITLE:robot 2025-2026; ABSTRACT:'dynamic pupil'",
+  "source": "Europe PMC",
+  "date": "2026-12-16T20:07Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "no DS101 article"
+ },
+ {
+  "query": "\"Dynamic Pupil Cues\" human-robot interaction Zhang 2026",
+  "source": "web_search",
+  "date": "2026-12-16T20:08Z",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "no DS101 article"
+ },
+ {
+  "query": "10.1057/s41599-026-06613-5 abstract/authors",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:08Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "DS401 paper: fNIRS, CCNU corresponding authors"
+ },
+ {
+  "query": "No Red Romance for Robots red attraction effect humanlike robots",
+  "source": "OpenAlex",
+  "date": "2026-12-16T20:08Z",
+  "n_results_screened": 8,
+  "n_kept": 0,
+  "note": "DS400 OpenAlex record without DOI"
+ },
+ {
+  "query": "DataCite 10.5281/zenodo.5784856, 10.4121/b6706c6d..., 10.15131/shef.data.29821235",
+  "source": "DataCite API",
+  "date": "2026-12-16T20:10Z",
+  "n_results_screened": 3,
+  "n_kept": 1,
+  "note": "DS402 kept (D); ASAQ validity (4TU) and Sheffield Furhat perception data screened out (no attraction / no physiology)"
+ }
+]

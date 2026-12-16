@@ -54,3 +54,21 @@ Date: 2026-12-16 · Evidence: `data/catalog/DATASET_MASTER_REGISTRY.csv` (93 uni
 ## 6. Decision needed
 
 The title's physiological component cannot be supported for **robot-directed attraction** with existing data. See `reports/DATASET_FEASIBILITY_REPORT.md` §9 for the options: reframe, collect primary data, or request access.
+
+## 7. DATA-01B addendum (targeted recovery, 2026-12-16)
+
+The catalog now holds 134 unique candidates, 41 of them new. Tier B rose from 3 to 9; every Tier B record is verified in the data file or the full text. See `data/catalog/DATASET_FEASIBILITY_MATRIX.csv`.
+
+| Target domain | Tier B datasets | Paired modalities | Open? |
+|---|---|---|---|
+| Physical robot | DS005 NAO (n=48), DS302 bear-like companion robot mockup (n=62) | DS005: emotion + behaviour; DS302: gaze | DS005 open; DS302 on request |
+| Robot images / imagined robot | DS006 gynoid images (n=45), DS010 female robots (n=41 paired), DS002 generic robot (n=321) | gaze; implicit RT; self-reported arousal | DS002 open; DS006, DS010 on request |
+| Other artificial agents | DS300 voice assistant (n=257), DS301 VR agents (n=66), DS303 VR human avatars (n=72), DS401 AI virtual agent (n=41 fNIRS) | behaviour; **sIgA** + STAI; approach RT + distance; **fNIRS** + anxiety | all open |
+
+New integration options:
+
+- **I8 Attraction × behaviour, robots:** DS005 (open), plus DS302, DS006, and DS010 if the requests succeed. Analyses run within each study; total independent N ≤ 196 across four separate studies, not pooled.
+- **I9 Attraction × physiology, artificial agents:** DS301 (sIgA, n=66) and DS401 (fNIRS betas, n=41). These are within-study analyses only. Physiology types differ (an immune marker vs haemodynamic betas), so the two cannot be harmonized.
+- **I10 Same-lab paradigm harmonization (N06):** DS002 and DS300, both from Dubé/Szczuka-related sexual-priming paradigms with attraction items. Study-level comparison only.
+
+Robot-directed attraction paired with physiology remains **absent** (0 datasets).

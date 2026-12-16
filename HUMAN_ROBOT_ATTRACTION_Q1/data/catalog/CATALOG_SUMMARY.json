@@ -1,5 +1,5 @@
 {
- "n_candidates": 93,
+ "n_candidates": 134,
  "n_duplicates_removed": 10,
  "duplicates": [
   [
@@ -44,49 +44,59 @@
   ]
  ],
  "tiers": {
-  "B": 3,
-  "C": 9,
-  "D": 49,
-  "E": 15,
-  "X": 17
+  "B": 9,
+  "C": 14,
+  "D": 66,
+  "E": 19,
+  "X": 26
  },
  "access": {
-  "OPEN": 60,
-  "NOT_AVAILABLE": 13,
+  "OPEN": 66,
+  "ON_REQUEST": 10,
+  "NOT_AVAILABLE": 43,
   "REGISTRATION": 9,
-  "ON_REQUEST": 6,
-  "RESTRICTED": 5
+  "RESTRICTED": 6
  },
  "evidence_level": {
-  "SAMPLE_INSPECTED": 16,
-  "DOCUMENTATION_READ": 41,
-  "METADATA_ONLY": 36
+  "SAMPLE_INSPECTED": 21,
+  "DOCUMENTATION_READ": 46,
+  "METADATA_ONLY": 67
  },
  "attraction_present": {
-  "yes": 22,
-  "unclear": 9,
-  "no": 62
+  "yes": 37,
+  "unclear": 10,
+  "no": 87
  },
  "paired_same_participants": {
-  "yes": 21,
-  "unclear": 33,
-  "no": 39
+  "yes": 34,
+  "unclear": 60,
+  "no": 40
  },
  "participants_by_tier_numeric": {
   "A": 0,
-  "B": 418,
-  "C": 2258,
-  "D": 2748,
-  "E": 816,
+  "B": 1108,
+  "C": 2557,
+  "D": 3297,
+  "E": 870,
   "X": 1286
  },
- "datasets_in_window": 92,
- "inspection_quota_used_bytes": 883042254,
+ "datasets_in_window": 133,
+ "inspection_quota_used_bytes": 885433117,
  "inspection_quota_bytes": 5000000000,
  "downloads": {
-  "DOWNLOADED": 44,
+  "DOWNLOADED": 57,
   "FAILED_curl_22": 1
  },
- "search_log_entries": 213,
- "n_eligible_non_X": 76
+ "search_log_entries": 940,
+ "n_eligible_non_X": 108,
+ "tierB_by_domain": {
+  "ROBOT_DEPICTED_OR_IMAGINED": 3,
+  "PHYSICAL_ROBOT": 2,
+  "OTHER_ARTIFICIAL_AGENT": 4
+ },
+ "robot_attraction_with_physiology_paired": [],
+ "artificial_agent_attraction_with_physiology_paired": [
+  "DS301",
+  "DS401"
+ ]
 }

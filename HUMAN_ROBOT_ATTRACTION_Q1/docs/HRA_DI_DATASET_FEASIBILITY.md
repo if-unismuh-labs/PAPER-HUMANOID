@@ -29,3 +29,18 @@ P1 self-reported attraction toward a robot (documented instrument, ideally item-
 
 1. Primary data collection: validated attraction scale (e.g., IAS subscales) toward embodied robots + E4-class EDA/BVP + gaze/proximity, with timestamped per-interaction ratings, N ≥ ~100 independent participants (to be justified in a power/precision analysis).
 2. Or authorized access to unpublished robot-attraction + physiology data. None was identified in DATA-01; DS008 (GSR + preference, n=20) measures preference, not attraction.
+
+## 5. DATA-01B update
+
+| Dataset | P1 attraction | P2 channel | P3 paired | N | Use for HRA-DI |
+|---|---|---|---|---|---|
+| DS302 companion robot (on request) | ✔ BEHAVE physical attractiveness (4 items) | gaze (Tobii 50 Hz) | ✔ | 62 | Attraction vs gaze discordance on a **physical robot**, if data are obtained |
+| DS010 sex-robot images (on request) | ✔ explicit attractiveness | implicit RT | ✔ | 41 | Explicit vs implicit discordance |
+| DS301 VR agents (open) | ✔ attractiveness per agent category | sIgA (immune), STAI | ✔ | 66 | Attraction vs physiological discordance for **virtual agents**; only 2 sIgA samples (pre/post) per person |
+| DS401 AI virtual agent (open) | ~ parasocial romantic relationship scale (11 items) | fNIRS betas (42 ch × 2 conditions), anxiety | ✔ | 41 | Relationship self-report vs neural response; derived betas only |
+| DS303 VR avatars (open) | ✔ per-trial sexual attractiveness | approach RT, distance | ✔ | 72 | Trial-level attraction vs behaviour; human avatars |
+
+Verdict update:
+- HRA-DI on **robot** attraction with physiology: still **not feasible** (0 datasets).
+- HRA-DI on robot attraction with **behaviour/gaze**: **conditionally feasible**, if DS302, DS010, or DS006 are obtained. DS005 is the open baseline.
+- HRA-DI on **artificial-agent** attraction with physiology: **feasible on open data** (DS301, DS401), with small N and coarse physiology.

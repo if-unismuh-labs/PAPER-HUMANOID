@@ -1,0 +1,17 @@
+[
+ {
+  "dataset_id": "DS101",
+  "finding": "DataCite record 10.6084/m9.figshare.32769570: license CC-BY-4.0; total size 284,606,909 bytes; creator Jian Zhang; no related publication identifier; figshare slug title \"Emotional Effects of Pupil-Based Nonverbal Cues in Human-Robot Interaction: The Roles of Agent Type and Perceived Age\"; 49 participants, six 7-point social-evaluation items (content still unlisted) -> attraction remains unclear, stays D.",
+  "evidence_url": "https://api.datacite.org/dois/10.6084/m9.figshare.32769570"
+ },
+ {
+  "dataset_id": "DS002",
+  "finding": "Related same-group study DS300 (Szczuka 2022, voice assistant) uses the same sexual-priming paradigm with a 4-item sexual-attractiveness scale (alpha=.96) and a behavioral voluntary-listening measure; potential construct-harmonisation partner for N06.",
+  "evidence_url": "https://osf.io/df79m/"
+ },
+ {
+  "dataset_id": "DS206",
+  "finding": "DS301 (Diekhof 2025, OSF 7uq6r) provides participant-level human-likeness/attractiveness/eeriness ratings of virtual agents plus sIgA and STAI (n=66 included), a compatible uncanny-valley rating structure for cross-study comparison.",
+  "evidence_url": "https://osf.io/7uq6r/"
+ }
+]

@@ -6,6 +6,7 @@
 | STEP 02a — Verification of user-supplied references (V3_49) | **Completed** | 2026-12-16 | Requested directly by Muh Khaidir Nur |
 | REF-02 — Reference refinement, verification, bibliography lock (≤ 50) | **CONDITIONAL_PASS** | 2026-12-16 | Authorized by Muh Khaidir Nur (ChatGPT audit); 6 discretionary swaps await review |
 | DATA-01 — Dataset discovery & feasibility audit | **Completed — decision NO-GO for main objective; partial-scope options O1–O4** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision before DATA-02 |
+| DATA-01B — Targeted dataset recovery | **Completed — CONDITIONAL GO (partial scope); robot attraction × physiology remains NO-GO** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
@@ -46,6 +47,15 @@
 - Best robot-attraction data: DS005 (IAS + emotion + behavior, n=48), DS002 (n=321), DS021 (n=492), DS003 (n=222).
 - Inspection quota 883,042,254 / 5,000,000,000 bytes; raw data local and git-ignored; DS013 identifiable export securely deleted.
 - Reports: `reports/DATASET_FEASIBILITY_REPORT.md`, `reports/DATASET_DISCOVERY_COMPLETION_REPORT.md`; validation 16/16.
+
+## DATA-01B log — targeted recovery
+
+- 134 unique candidates (+41); tiers A 0 · B 9 · C 14 · D 66 · E 19 · X 26; 940 logged queries in total.
+- Priority checks: DS006 → B (45 analysed; eye tracking + appeal item; data on request); DS008 → D (no attraction item); DS101 → D (items unverifiable; figshare blocked); DS010 → B (41 paired explicit + implicit).
+- New verified Tier B: DS302 physical companion robot + gaze + BEHAVE physical attractiveness (n=62, on request); DS300 voice assistant (n=257, open); DS301 VR agents + sIgA + STAI (n=66, open); DS303 VR avatars + approach RT/distance (n=72, open); DS401 AI virtual agent + fNIRS (n=41, open).
+- Robot attraction × physiology: 0 datasets. Artificial-agent attraction × physiology: DS301, DS401.
+- Email drafts A–H signed by Muh Khaidir Nur (not sent); O3/O4 numbering corrected.
+- Quota 885,433,117 / 5,000,000,000 bytes. Report: `reports/DATASET_RECOVERY_REPORT.md`; validation 17/17.
 
 ## Deviations
 
