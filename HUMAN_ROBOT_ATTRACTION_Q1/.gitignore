@@ -76,3 +76,7 @@ reports/render/
 
 # Reference verification: third-party abstracts are not redistributed
 references/verification/abstracts.json
+# Local open-access full texts for screening (copyright; never commit)
+references/.fulltext/
+*.pdf
+!manuscripts/*.pdf

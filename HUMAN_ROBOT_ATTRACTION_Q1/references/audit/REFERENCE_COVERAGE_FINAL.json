@@ -1,0 +1,108 @@
+{
+ "n_active": 50,
+ "max_allowed": 50,
+ "category": {
+  "C1": {
+   "name": "Human–robot attraction and social interaction",
+   "planning_target": 12,
+   "count": 13
+  },
+  "C2": {
+   "name": "Attraction instruments and construct validity",
+   "planning_target": 4,
+   "count": 4
+  },
+  "C3": {
+   "name": "Human physiological measurement and processing",
+   "planning_target": 8,
+   "count": 7
+  },
+  "C4": {
+   "name": "Emotional and behavioral responses",
+   "planning_target": 5,
+   "count": 4
+  },
+  "C5": {
+   "name": "Discordance, reliability, and measurement error",
+   "planning_target": 9,
+   "count": 12
+  },
+  "C6": {
+   "name": "Multimodal ML and subject-independent evaluation",
+   "planning_target": 5,
+   "count": 4
+  },
+  "C7": {
+   "name": "XAI, statistical methods, and uncertainty",
+   "planning_target": 5,
+   "count": 4
+  },
+  "C8": {
+   "name": "Dataset evidence and ethical considerations",
+   "planning_target": 2,
+   "count": 2
+  }
+ },
+ "sections": {
+  "2.1": 16,
+  "2.2": 15,
+  "2.3": 12,
+  "2.4": 4,
+  "3.1": 1,
+  "3.2": 2,
+  "3.3": 12,
+  "3.4": 2,
+  "3.5": 3,
+  "3.6": 5,
+  "3.7": 3,
+  "3.8": 4,
+  "4.8": 2,
+  "5.4": 2
+ },
+ "key_sections_unsupported": [],
+ "rq": {
+  "RQ1": 26,
+  "RQ2": 6,
+  "RQ3": 17,
+  "RQ4": 9,
+  "RQ5": 10,
+  "RQ6": 8
+ },
+ "novelty": {
+  "N01": 14,
+  "N02": 17,
+  "N03": 10,
+  "N04": 8,
+  "N05": 13,
+  "N06": 5
+ },
+ "recency": {
+  "2022–2026": 43,
+  "pre-2022": 7
+ },
+ "tier": {
+  "CORE": 33,
+  "SUPPORTING": 17
+ },
+ "origin": {
+  "V3_49": 39,
+  "REF-02": 11
+ },
+ "integrity": {
+  "NO_NOTICE_FOUND": 48,
+  "CORRECTED": 1,
+  "ERRATUM": 1
+ },
+ "metadata_status": {
+  "VERIFIED": 47,
+  "VERIFIED_WITH_CORRECTIONS": 3
+ },
+ "scopus_journal_level": {
+  "JOURNAL_COVERED_IN_PUB_YEAR": 50
+ },
+ "screening_evidence": {
+  "ABSTRACT_ONLY": 23,
+  "FULL_TEXT": 24,
+  "METADATA_ONLY": 3
+ }
+}

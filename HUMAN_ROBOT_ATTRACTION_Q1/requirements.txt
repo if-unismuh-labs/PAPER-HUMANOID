@@ -2,4 +2,8 @@
 python-docx==1.1.2
 lxml>=5.0
 matplotlib>=3.8
+# REF-02 reference verification
+openpyxl>=3.1
+rispy>=0.9        # optional: RIS structure check
+bibtexparser==1.4.2  # optional: BibTeX structure check
 # System tools (not pip): LibreOffice >= 7.x (soffice), poppler-utils (pdfinfo, pdftoppm)

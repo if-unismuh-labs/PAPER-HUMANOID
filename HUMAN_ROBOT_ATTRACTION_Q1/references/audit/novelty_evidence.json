@@ -1,0 +1,1385 @@
+{
+ "N01": {
+  "closest_prior_work": [
+   {
+    "doi": "10.3390/informatics7030028",
+    "title": "Modelling User Preference for Embodied Artificial Intelligence and Appearance in Realistic Humanoid Robots",
+    "year": 2020,
+    "journal": "Informatics",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "HRI experiment with two realistic humanoid robots of contrasting appearance/personality (n=20); galvanic skin response, facial expression analysis and 'AI analytics' cross-analysed with participant testimonies; preference differed by participant age and gender.",
+    "overlap_with_candidate": "High: combines physiological (GSR), emotional (facial expression), human factors (age, gender) and robot factors (appearance, personality) to model user preference for humanoid robots. Small sample, no subject-independent ML or explanation methods reported in abstract."
+   },
+   {
+    "doi": "10.1109/cw.2019.00044",
+    "title": "Detection of Humanoid Robot Design Preferences Using EEG and Eye Tracker",
+    "year": 2019,
+    "journal": "2019 International Conference on Cyberworlds (CW)",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "EEG, eye tracking and questionnaires (n=20) used to study preference toward humanoid robot designs and the robot features attended to.",
+    "overlap_with_candidate": "Moderate-high: multimodal (neural, gaze/behavioral, self-report) assessment of preference/appeal for robot designs; robot-related feature analysis. No grouped ML generalization reported in abstract."
+   },
+   {
+    "doi": "10.1080/0144929x.2021.1876763",
+    "title": "Evaluating users’ preference for the appearance of humanoid robots via event-related potentials and spectral perturbations",
+    "year": 2021,
+    "journal": "Behaviour & Information Technology",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "EEG ERPs/time-frequency during preference categorisation of humanoid robot appearances; preferred appearances elicited enhanced N1, P2, LPP and theta power.",
+    "overlap_with_candidate": "Moderate: physiological (neural) correlates of preference for robot appearance; single modality, no behavioral/human-factor integration."
+   },
+   {
+    "doi": "10.3389/fpsyg.2019.00693",
+    "title": "There’s More to Humanity Than Meets the Eye: Differences in Gaze Behavior Toward Women and Gynoid Robots",
+    "year": 2019,
+    "journal": "Frontiers in Psychology",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": true,
+    "what_it_does": "Eye-tracking study of gaze toward women vs human-like and machine-like gynoid robots in heterosexual men, homosexual men and heterosexual women.",
+    "overlap_with_candidate": "Moderate: behavioral (gaze) responses to sexualized robots with participant sex/orientation and robot human-likeness as factors; no physiological or self-report integration in an ML model."
+   },
+   {
+    "doi": "10.1126/scirobotics.aec1762",
+    "title": "Multilevel dynamics of the brain, hormones, mind, and behavior in social human-robot interaction",
+    "year": 2026,
+    "journal": "Science Robotics",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": true,
+    "what_it_does": "Face-to-face HRI with humanoid robot measuring fNIRS, salivary oxytocin, self-reported trust and behavioral influence under robot error/expressiveness manipulations.",
+    "overlap_with_candidate": "Moderate-high for the 'multilevel/multimodal' framing (brain-hormone-mind-behavior with robot factors), but target construct is trust, not attraction."
+   },
+   {
+    "doi": "10.3389/fnins.2022.830820",
+    "title": "Is Mate Preference Recognizable Based on Electroencephalogram Signals? Machine Learning Applied to Initial Romantic Attraction",
+    "year": 2022,
+    "journal": "Frontiers in Neuroscience",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Random-forest classification of self-reported initial romantic attraction from EEG power/asymmetry features while viewing potential partners (human faces) on a simulated dating platform; reported 85.2% accuracy with 10-fold CV.",
+    "overlap_with_candidate": "High for the computational approach (ML prediction of attraction from physiology) but with human, not robot, targets; abstract reports 10-fold CV without stating subject-independent splitting."
+   }
+  ],
+  "existing_methods_findings": "Multimodal measurement of preference/appeal toward humanoid robots already exists (GSR + facial expression + demographics + robot appearance/personality; EEG + eye tracking + questionnaires; EEG ERPs; gaze to gynoid robots). Multilevel neural-hormonal-self-report-behavior HRI frameworks exist for trust. ML prediction of romantic attraction from EEG exists for human targets, and wearable movement/physiological synchrony predicts attraction in human dating. No retrieved work integrated paired physiological, emotional, behavioral, human- and robot-related factors for robot-directed attraction in a grouped subject-independent ML + mixed-effects framework.",
+  "overlap_assessment": "Substantial conceptual overlap: 'multidimensional' measurement of robot preference is not new, and the closest works combine 3-4 of the 5 factor families. The candidate's distinctiveness rests on (a) attraction (not preference/trust) as target, (b) joint modelling of all factor families, (c) subject-independent grouped validation and mixed-effects inference at scale. Prior works are small (n≈20) and largely descriptive.",
+  "remaining_gap": "Cautiously: a rigorously validated, subject-independent model of robot-directed attraction jointly using physiological, emotional, behavioral, human- and robot-level predictors was not found in the searched sources. Whether this gap can be filled by secondary analysis depends on existence of datasets that pair attraction ratings with those signals (AFFECT-HRI, for example, is labelled with affect/mood rather than attraction per its abstract).",
+  "contradicting_evidence": "No direct contradiction found. Indirect caution: human-target attraction work reports that overt behavioral signals (smiles, gaze, mimicry) were not associated with attraction whereas physiological synchrony was (10.1038/s41562-021-01197-3), suggesting some behavioral channels may add little.",
+  "suggested_state": "PARTIALLY_SUPPORTED",
+  "justification": "Multimodal robot-preference studies pre-empt the generic 'multidimensional' claim; novelty must be framed narrowly (attraction construct, all five factor families, subject-independent validation), and is contingent on available paired datasets."
+ },
+ "N02": {
+  "closest_prior_work": [
+   {
+    "doi": "10.3390/mti1010003",
+    "title": "Not Only the Lonely—How Men Explicitly and Implicitly Evaluate the Attractiveness of Sex Robots in Comparison to the Attractiveness of Women, and Personal Characteristics Influencing This Evaluation",
+    "year": 2017,
+    "journal": "Multimodal Technologies and Interaction",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Online survey (n=229) and affective priming experiment (n=41): men rated women more attractive than sex robots explicitly, but this difference was absent with implicit measures; negative attitude toward robots predicted attractiveness evaluation.",
+    "overlap_with_candidate": "Very high: directly documents explicit-implicit dissociation in evaluated attractiveness of (sex) robots. Implicit channel is reaction-time priming, not physiology."
+   },
+   {
+    "doi": "10.1093/cercor/bhae011",
+    "title": "Separable amygdala activation patterns in the evaluations of robots",
+    "year": 2024,
+    "journal": "Cerebral Cortex",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": true,
+    "what_it_does": "fMRI with supra- vs subthreshold humanoid robot stimuli: participants self-reported positive attitudes but held negative implicit attitudes; subthreshold robots activated left amygdala, associated with negative implicit attitudes.",
+    "overlap_with_candidate": "High: self-report vs implicit/neural dissociation toward humanoid robots (attitude, not attraction)."
+   },
+   {
+    "doi": "10.1145/2702123.2702415",
+    "title": "Too Much Humanness for Human-Robot Interaction",
+    "year": 2015,
+    "journal": "Proceedings of the 33rd Annual ACM Conference on Human Factors in Computing Systems",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Paradigm combining subjective ratings with behavioral and physiological responding to robots of varying human-likeness; highly humanlike robots rated uncanny and avoided.",
+    "overlap_with_candidate": "Moderate-high: multi-channel (subjective, behavioral, physiological) responses to robots; abstract reports convergence rather than discordance."
+   },
+   {
+    "doi": "10.3390/bs16030349",
+    "title": "Human-like, Animal-like, or Object-like? The Impact of LLM-Based Virtual Doctor Avatar Design on User Emotion, Physiology, and Experience",
+    "year": 2026,
+    "journal": "Behavioral Sciences",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Within-subjects study (n=42) of LLM virtual-doctor avatars (animal-, human-, object-like) with self-reported affect, UX ratings, HRV and eye tracking; affect ratings did not differ across avatars while physiological data diverged.",
+    "overlap_with_candidate": "High (virtual agent domain): explicit self-report vs autonomic dissociation in responses to artificial agent appearance."
+   },
+   {
+    "doi": "10.1007/s12369-024-01112-6",
+    "title": "Torn Between Love and Hate: Mouse Tracking Ambivalent Attitudes Towards Robots",
+    "year": 2024,
+    "journal": "International Journal of Social Robotics",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": true,
+    "what_it_does": "Four experiments (N=411) on explicit and implicit (mouse-tracking, response time) ambivalence toward robot stimuli; behavioral ambivalence indicators were inconsistent.",
+    "overlap_with_candidate": "Moderate: explicit-vs-implicit/behavioral divergence toward robots; construct is ambivalence."
+   },
+   {
+    "doi": "10.1007/s10508-009-9556-9",
+    "title": "Agreement of Self-Reported and Genital Measures of Sexual Arousal in Men and Women: A Meta-Analysis",
+    "year": 2010,
+    "journal": "Archives of Sexual Behavior",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Meta-analysis of 132 studies of agreement between self-reported and genital sexual arousal; r=.66 men vs r=.26 women; moderators: stimulus variability and timing of self-report.",
+    "overlap_with_candidate": "Very high conceptually: the subjective-physiological (dis)concordance construct for sexual/attraction-related responses is long established outside HRI."
+   }
+  ],
+  "existing_methods_findings": "Subjective-physiological discordance is a mature construct in sexual-concordance research (meta-analysis, multilevel within-subject concordance, time-course analyses) and in interoception (discordance between actual and perceived physiology; 10.1016/j.cpr.2024.102382). In robot/AI research, explicit-implicit dissociations are documented for attitudes (amygdala, IAT, mouse tracking) and, crucially, for robot attractiveness via affective priming (10.3390/mti1010003). Self-report vs autonomic divergence was reported for virtual-agent appearance (10.3390/bs16030349). A conceptual paper (10.1002/ajhb.70201) argues that 'biodivergence' between biological and self-report measures of sexual attraction is common and theoretically meaningful.",
+  "overlap_assessment": "The broad claim 'self-report and implicit responses to robot attractiveness can diverge' is pre-empted (Szczuka & Krämer 2017). What remains is the specific triad of self-reported attraction vs physiological vs behavioral channels for robots, quantified at the individual/trial level.",
+  "remaining_gap": "No retrieved study quantified discordance between self-reported attraction and autonomic/physiological plus behavioral responses toward robots at the individual or trial level. Gap is narrow and must be framed as an extension of sexual-concordance and explicit-implicit dissociation research to the HRI attraction domain.",
+  "contradicting_evidence": "Partial: Strait et al. (10.1145/2702123.2702415) report convergence of subjective, behavioral and physiological responses (uncanny ratings plus avoidance). Emotion coherence studies (10.1111/psyp.14359) find experience-physiology coherence is weak/inconsistent even in general, implying discordance may be the default rather than a robot-specific phenomenon, which weakens any robot-specificity claim.",
+  "suggested_state": "PARTIALLY_SUPPORTED",
+  "justification": "Discordance in robot attractiveness is already shown for explicit vs implicit measures and the discordance construct is established in sexual concordance; novelty survives only for the physiological/behavioral triad in HRI and requires explicit citation of these precedents."
+ },
+ "N03": {
+  "closest_prior_work": [
+   {
+    "doi": "10.1080/02643290701290146",
+    "title": "Comparison of a single case to a control or normative sample in neuropsychology: Development of a Bayesian approach",
+    "year": 2007,
+    "journal": "Cognitive Neuropsychology",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Bayesian method for comparing an individual's standardized score difference with a control sample; incorporates error in estimating SDs and gives a credible interval for the abnormality of the difference.",
+    "overlap_with_candidate": "Very high methodologically: an uncertainty-aware, standardized discrepancy index between two measures for an individual."
+   },
+   {
+    "doi": "10.1016/j.csda.2016.01.014",
+    "title": "On point estimation of the abnormality of a Mahalanobis index",
+    "year": 2016,
+    "journal": "Computational Statistics & Data Analysis",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Examines estimators of the abnormality of a Mahalanobis distance between an individual's score profile and a control mean profile; plug-in estimators biased in small samples.",
+    "overlap_with_candidate": "High: covariance-adjusted multivariate discrepancy with attention to estimation bias - directly relevant to combining physiological/emotional/behavioral channels."
+   },
+   {
+    "doi": "10.1016/j.biopsycho.2015.12.003",
+    "title": "Discrepancies between dimensions of interoception in autism: Implications for emotion and anxiety",
+    "year": 2016,
+    "journal": "Biological Psychology",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Computes an 'interoceptive trait prediction error' as the divergence between objective interoceptive accuracy and self-reported interoceptive sensibility; it correlated with emotion-related deficits in autism.",
+    "overlap_with_candidate": "High: an existing named subjective-objective discrepancy index of bodily signals."
+   },
+   {
+    "doi": "10.1037/pas0000480",
+    "title": "Latent difference score modeling: A flexible approach for studying informant discrepancies.",
+    "year": 2018,
+    "journal": "Psychological Assessment",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Latent Difference Score modeling for informant discrepancies, compared with observed difference scores and polynomial regression.",
+    "overlap_with_candidate": "High: latent (measurement-error-corrected) discrepancy modelling."
+   },
+   {
+    "doi": "10.1177/109442810143005",
+    "title": "Ten Difference Score Myths",
+    "year": 2001,
+    "journal": "Organizational Research Methods",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Reviews ten myths about difference scores and polynomial regression in studies of fit, similarity and agreement.",
+    "overlap_with_candidate": "High: documents known problems with discrepancy indices that HRA-DI must avoid."
+   },
+   {
+    "doi": "10.2307/2532051",
+    "title": "A Concordance Correlation Coefficient to Evaluate Reproducibility",
+    "year": 1989,
+    "journal": "Biometrics",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Introduces the concordance correlation coefficient as a reproducibility/agreement index.",
+    "overlap_with_candidate": "Moderate: standard agreement index with inference via Fisher z."
+   }
+  ],
+  "existing_methods_findings": "Every component named for HRA-DI has established precedents: reliability of difference scores, residual/polynomial alternatives, latent difference scores, Mahalanobis-based multivariate discrepancy with abnormality estimation, Bayesian credible intervals on individual discrepancies, concordance/agreement indices and mixed-model agreement with random raters (10.1515/ijb-2023-0037), and a named subjective-objective discrepancy index in interoception (trait prediction error). The reliability paradox (10.3758/s13428-017-0935-1) and generalizability-theory reliability for psychophysiology (10.1016/j.ijpsycho.2026.113321) bear directly on whether individual discrepancy scores are interpretable.",
+  "overlap_assessment": "An index described as 'reliability-, covariance- and uncertainty-adjusted discrepancy' is, in generic form, already available (e.g., Crawford-Garthwaite Bayesian standardized difference; Mahalanobis abnormality; latent difference scores). Without a defined formula the candidate cannot be distinguished from these.",
+  "remaining_gap": "Possible but unproven: a domain-specific index that (i) aligns heterogeneous channels in time, (ii) handles multiple physiological/behavioral channels with different reliabilities within a multilevel structure, and (iii) propagates uncertainty to individual HRA-DI values, validated against external criteria. Novelty would lie in the integration and validation, not the concept.",
+  "contradicting_evidence": "Methodological warnings: difference scores conflate components and can have low reliability (10.1177/109442810143005, 10.1111/j.1745-3984.2009.01067.x); robust group effects can coexist with unreliable individual differences (10.3758/s13428-017-0935-1). These do not refute HRA-DI but indicate that a naive discrepancy formula would be methodologically weak.",
+  "suggested_state": "REQUIRES_REDESIGN",
+  "justification": "Formula undefined and all named ingredients have mature precedents; the candidate must be re-specified (e.g., as a latent/Bayesian multilevel discrepancy with covariance and reliability terms) and benchmarked against Crawford-type, Mahalanobis, LDS and polynomial-regression alternatives before any novelty claim."
+ },
+ "N04": {
+  "closest_prior_work": [
+   {
+    "doi": "10.1038/s42256-019-0138-9",
+    "title": "From local explanations to global understanding with explainable AI for trees",
+    "year": 2020,
+    "journal": "Nature Machine Intelligence",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "TreeSHAP: polynomial-time Shapley explanations for tree models, local interaction-effect explanations, and global structure from combined local explanations; used to identify subgroups in medical data.",
+    "overlap_with_candidate": "High methodologically: provides exactly the SHAP interaction and heterogeneity tooling the candidate proposes."
+   },
+   {
+    "doi": "10.1145/2487575.2487579",
+    "title": "Accurate intelligible models with pairwise interactions",
+    "year": 2013,
+    "journal": "Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "GA2M (basis of EBM): generalized additive models with selected pairwise interactions, intelligible via visualisation.",
+    "overlap_with_candidate": "High methodologically: EBM pairwise interaction terms are the standard way to expose cross-modal interactions."
+   },
+   {
+    "doi": "10.1016/j.isci.2026.115780",
+    "title": "A causal AI and explainable optimization framework for social robot design",
+    "year": 2026,
+    "journal": "iScience",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Framework for home companion robot design combining causal double ML, fuzzy QFD, optimization and SHAP to quantify parameter contributions to user requirements.",
+    "overlap_with_candidate": "Moderate: SHAP/causal ML applied to user responses to social robots (design demands, not attraction or physiology)."
+   },
+   {
+    "doi": "10.1126/scirobotics.aao6760",
+    "title": "Personalized machine learning for robot perception of affect and engagement in autism therapy",
+    "year": 2018,
+    "journal": "Science Robotics",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Personalized machine learning for robot perception of children's affect and engagement in autism therapy.",
+    "overlap_with_candidate": "Moderate: models inter-individual heterogeneity in affective responses during HRI via personalization."
+   },
+   {
+    "doi": "10.1016/j.chbah.2024.100041",
+    "title": "Domain-general and -specific individual difference predictors of an uncanny valley and uncanniness effects",
+    "year": 2024,
+    "journal": "Computers in Human Behavior: Artificial Humans",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Tests individual-difference predictors (coulrophobia, disgust sensitivity, neuroticism-anxiety, deviancy aversion, need for structure) of uncanniness across stimulus types incl. androids.",
+    "overlap_with_candidate": "Moderate: heterogeneity of responses to humanlike artificial agents driven by person-level traits."
+   },
+   {
+    "doi": "10.1007/s10508-016-0774-7",
+    "title": "Investigating Female Sexual Concordance: Do Sexual Excitation and Sexual Inhibition Moderate the Agreement of Genital and Subjective Sexual Arousal in Women?",
+    "year": 2016,
+    "journal": "Archives of Sexual Behavior",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Multilevel (HLM) analysis of within-subject subjective-genital arousal concordance; sexual inhibition sub-factors predicted concordance.",
+    "overlap_with_candidate": "Moderate: person-level moderators of cross-modal concordance (heterogeneity of coherence)."
+   }
+  ],
+  "existing_methods_findings": "SHAP interaction values and EBM/GA2M pairwise terms are standard. SHAP has been applied to social-robot design requirements. Heterogeneity in affective/uncanny responses is addressed via personalized ML and individual-difference predictors; heterogeneity in cross-modal concordance via multilevel moderators. Meta-analytic evidence shows substantial within-category heterogeneity in autonomic emotion responses (10.1037/bul0000128).",
+  "overlap_assessment": "Methods are off-the-shelf; the domain application (explained heterogeneity and cross-modal interactions in robot-directed attraction) was not found. Explanation outputs (SHAP/EBM) are associational and model-dependent, so 'heterogeneity' claims require subgroup/random-effect corroboration.",
+  "remaining_gap": "Application of interaction-aware explanations to cross-modal (physiological x emotional x behavioral x human x robot factor) attraction models in HRI appears absent from retrieved literature; contribution is applied rather than methodological.",
+  "contradicting_evidence": "None found directly. Caveat: heterogeneity in ANS patterns within emotion categories (10.1037/bul0000128) implies explanations may be unstable across samples/datasets.",
+  "suggested_state": "PARTIALLY_SUPPORTED",
+  "justification": "Domain gap plausible, but no methodological novelty; must be framed as an applied explanatory analysis with stability checks (e.g., across folds/datasets) and agreement with mixed-effects interaction terms."
+ },
+ "N05": {
+  "closest_prior_work": [
+   {
+    "doi": "10.1037/bul0000128",
+    "title": "Emotion fingerprints or emotion populations? A meta-analytic investigation of autonomic features of emotion categories.",
+    "year": 2018,
+    "journal": "Psychological Bulletin",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Meta-analysis of 202 studies: ANS effect-size patterns did not clearly distinguish emotion categories; substantial within-category heterogeneity.",
+    "overlap_with_candidate": "High (contradicting): suggests peripheral physiology may not discriminate attraction from arousal/anxiety/stress."
+   },
+   {
+    "doi": "10.1016/j.biopsycho.2010.03.010",
+    "title": "Autonomic nervous system activity in emotion: A review",
+    "year": 2010,
+    "journal": "Biological Psychology",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Review of 134 studies concluding considerable ANS response specificity when considering emotion subtypes.",
+    "overlap_with_candidate": "High (supporting counterpoint): some autonomic specificity may exist with careful construct definition."
+   },
+   {
+    "doi": "10.1007/s10508-021-02137-y",
+    "title": "Measurement of Sexual Interests with Pupillary Responses: A Meta-Analysis",
+    "year": 2021,
+    "journal": "Archives of Sexual Behavior",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Meta-analysis of pupillary responses as index of sexual interest: clear category-consistent discrimination only for heterosexual and gay men; small/non-significant for heterosexual women.",
+    "overlap_with_candidate": "High: specificity of a candidate 'attraction' physiological marker is limited and group-dependent."
+   },
+   {
+    "doi": "10.1016/j.biopsycho.2020.107989",
+    "title": "Making eye contact with a robot: Psychophysiological responses to eye contact with a human and with a humanoid robot",
+    "year": 2021,
+    "journal": "Biological Psychology",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Eye contact with humanoid robot (NAO) vs human elicited greater SCR (arousal), zygomatic and heart deceleration (attention) responses.",
+    "overlap_with_candidate": "High: shows robot-related autonomic responses reflect generic arousal/attention, a key confound for attraction-specific inference."
+   },
+   {
+    "doi": "10.3390/s23135954",
+    "title": "Touching a Mechanical Body: The Role of Anthropomorphic Framing in Physiological Arousal When Touching a Robot",
+    "year": 2023,
+    "journal": "Sensors",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Touching robot body parts: less accessible parts, anatomical naming and male gender framing increased physiological arousal.",
+    "overlap_with_candidate": "Moderate-high: robot-related arousal driven by framing/novelty/social norms rather than attraction per se."
+   },
+   {
+    "doi": "10.1080/00224499.2022.2142190",
+    "title": "Hot for Robots! Sexual Arousal Increases Willingness to Have Sex with Robots",
+    "year": 2022,
+    "journal": "The Journal of Sex Research",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": true,
+    "what_it_does": "Online study (n=321): induced state sexual arousal increased willingness to have sex with a robot.",
+    "overlap_with_candidate": "Moderate: arousal state influences robot-directed sexual/attraction judgments, motivating discrimination between arousal and attraction."
+   }
+  ],
+  "existing_methods_findings": "No retrieved HRI study explicitly tested discriminant validity of attraction versus arousal, anxiety, stress, novelty and engagement. Affective computing routinely classifies arousal, valence and liking from physiology (DEAP, 10.1109/t-affc.2011.15) but treats these as separate labels rather than a discriminant-validity test. Emotion-specificity literature is split (Kreibig 2010 vs Siegel et al. 2018). Pupil-based sexual-interest specificity is limited outside men.",
+  "overlap_assessment": "Low direct overlap (gap appears real), but strong theoretical/empirical reasons to expect weak specificity of peripheral signals for attraction. Feasibility depends on datasets containing concurrent measures of the competing constructs.",
+  "remaining_gap": "An explicit attraction-vs-competing-construct discriminant analysis in HRI (e.g., incremental validity, partial associations, multi-construct MTMM-style comparison) was not found; this is a plausible gap if appropriate measures exist.",
+  "contradicting_evidence": "Yes (indirect): Siegel et al. 2018 meta-analysis finds ANS patterns do not clearly distinguish emotion categories; pupil sexual-interest meta-analysis finds weak specificity in heterosexual women; robot eye-contact and touch studies show generic arousal/attention responses. These predict that attraction-specific physiological discrimination may fail.",
+  "suggested_state": "DATASET_DEPENDENT",
+  "justification": "Novelty plausible, but the contribution is only testable if source datasets measure arousal, anxiety, stress, novelty and engagement alongside attraction; contradicting meta-analytic evidence means a null/negative result must be reportable."
+ },
+ "N06": {
+  "closest_prior_work": [
+   {
+    "doi": "10.52202/085713-5228",
+    "title": "FEEL: Quantifying Heterogeneity in Physiological Signals for Generalizable Emotion Recognition",
+    "year": 2025,
+    "journal": "Advances in Neural Information Processing Systems 38",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "FEEL: benchmark of EDA/PPG emotion recognition across 19 public datasets with within- and cross-dataset evaluation across settings, devices and labeling strategies.",
+    "overlap_with_candidate": "High: large-scale cross-dataset generalization of physiological affect models, including label-type heterogeneity (self-report vs expert vs stimulus labels)."
+   },
+   {
+    "doi": "10.1016/j.smhl.2026.100693",
+    "title": "Machine learning-based automatic stress detection: Performance and generalization across datasets",
+    "year": 2026,
+    "journal": "Smart Health",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Cross-dataset stress detection on four public smartwatch datasets; cross-dataset tests showed significant degradation (avg F1 drop -21% for DL); transfer learning mitigated it.",
+    "overlap_with_candidate": "High: documents generalization failure across studies for physiological ML."
+   },
+   {
+    "doi": "10.3390/s23041807",
+    "title": "Cross Dataset Analysis for Generalizability of HRV-Based Stress Detection Models",
+    "year": 2023,
+    "journal": "Sensors",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "HRV-based stress models evaluated with leave-one-subject-out within dataset and cross-dataset validation (train on one dataset, test on another).",
+    "overlap_with_candidate": "High: cross-study validation design for physiological ML."
+   },
+   {
+    "doi": "10.1037/a0015914",
+    "title": "Integrative data analysis: The simultaneous analysis of multiple data sets.",
+    "year": 2009,
+    "journal": "Psychological Methods",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Defines integrative data analysis (IDA): pooled analysis of multiple raw data sets, its advantages and challenges.",
+    "overlap_with_candidate": "High: framework for construct harmonization across studies."
+   },
+   {
+    "doi": "10.1080/00273171.2014.889594",
+    "title": "A Moderated Nonlinear Factor Model for the Development of Commensurate Measures in Integrative Data Analysis",
+    "year": 2014,
+    "journal": "Multivariate Behavioral Research",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Moderated nonlinear factor analysis for commensurate scores across studies with different items/response options.",
+    "overlap_with_candidate": "High: established psychometric harmonization method for cross-study constructs."
+   },
+   {
+    "doi": "10.3389/frobt.2022.838116",
+    "title": "Crisis Ahead? Why Human-Robot Interaction User Studies May Have Replicability Problems and Directions for Improvement",
+    "year": 2022,
+    "journal": "Frontiers in Robotics and AI",
+    "evidence_level": "ABSTRACT_ONLY",
+    "crossref_verified": true,
+    "in_existing_bibliography": false,
+    "what_it_does": "Argues HRI user studies may have replicability problems and proposes directions for improvement.",
+    "overlap_with_candidate": "Moderate: motivates cross-study generalization in HRI."
+   }
+  ],
+  "existing_methods_findings": "Cross-dataset/leave-one-dataset-out evaluation is established in physiological affect and stress recognition (FEEL, HRV cross-dataset, smartwatch stress) and repeatedly shows performance drops. Construct harmonization across studies is well developed in IDA/MNLFA. HRI replicability concerns are documented. No retrieved work applied construct-harmonized leave-one-study-out validation to attraction toward robots.",
+  "overlap_assessment": "Methodology is not novel; domain application is. Construct-aware harmonization (rather than naive label pooling) is supported by IDA/MNLFA precedents and should be cited as such.",
+  "remaining_gap": "Leave-one-study-out generalization for robot-directed attraction with harmonized constructs appears absent; requires at least two or three datasets with commensurable attraction measures and overlapping signals.",
+  "contradicting_evidence": "Indirect: cross-dataset studies consistently report substantial performance degradation (e.g., 10.1016/j.smhl.2026.100693), so a negative generalization result is likely and should be pre-specified as informative.",
+  "suggested_state": "DATASET_DEPENDENT",
+  "justification": "Methods are established; contribution exists only if multiple harmonizable HRI attraction datasets are available."
+ },
+ "HRA_DI_methods": [
+  {
+   "method_family": "difference-score reliability",
+   "representative_works": [
+    {
+     "doi": "10.1111/j.1745-3984.2009.01067.x",
+     "title": "The Reliability of Difference Scores in Populations and Samples",
+     "year": 2009,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1177/109442810143005",
+     "title": "Ten Difference Score Myths",
+     "year": 2001,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1016/j.biopsycho.2015.12.003",
+     "title": "Discrepancies between dimensions of interoception in autism: Implications for emotion and anxiety",
+     "year": 2016,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Closed-form reliability of difference scores (as a function of component reliabilities and their intercorrelation) and its sampling behaviour; catalogues pitfalls of difference scores; provides a precedent subjective-objective discrepancy index (interoceptive trait prediction error).",
+   "what_it_does_not_solve_for_HRA_DI": "Assumes two commensurate scales; does not handle multiple heterogeneous channels (EDA, HR, gaze, facial affect), within-person repeated trials, temporal lags, or individual-level uncertainty intervals."
+  },
+  {
+   "method_family": "residualized discrepancy",
+   "representative_works": [
+    {
+     "doi": "10.1177/001316449105100401",
+     "title": "Comparing the Reliability of Difference Scores and Residuals in Analysis of Covariance",
+     "year": 1991,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1177/014920639402000311",
+     "title": "Regression Analysis as an Alternative to Difference Scores",
+     "year": 1994,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.5334/pb.1246",
+     "title": "Beyond Difference Scores: Unlocking Insights with Polynomial Regression in Studies on the Effects of Implicit-Explicit Congruency",
+     "year": 2024,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1177/1094428115588570",
+     "title": "Multilevel Latent Polynomial Regression for Modeling (In)Congruence Across Organizational Groups",
+     "year": 2015,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Residual scores and polynomial regression/response-surface analysis avoid confounding of discrepancy with component levels; multilevel latent polynomial regression extends congruence testing to nested data; applied to implicit-explicit congruence.",
+   "what_it_does_not_solve_for_HRA_DI": "Treats congruence as a predictor structure rather than producing an individual index with uncertainty; residual reliability problems persist; direction of regression (physiology on self-report or vice versa) is arbitrary for attraction."
+  },
+  {
+   "method_family": "within-person coherence",
+   "representative_works": [
+    {
+     "doi": "10.1037/1528-3542.5.2.175",
+     "title": "The Tie That Binds? Coherence Among Emotion Experience, Behavior, and Physiology.",
+     "year": 2005,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1037/emo0000579",
+     "title": "Coherence between subjective experience and physiology in emotion: Individual differences and implications for well-being.",
+     "year": 2020,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1007/s10508-016-0774-7",
+     "title": "Investigating Female Sexual Concordance: Do Sexual Excitation and Sexual Inhibition Moderate the Agreement of Genital and Subjective Sexual Arousal in Women?",
+     "year": 2016,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.3389/fpsyg.2017.00456",
+     "title": "Repeated Measures Correlation",
+     "year": 2017,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1111/psyp.14359",
+     "title": "Testing emotional response coherence assumptions: Comparing emotional versus non‐emotional states",
+     "year": 2023,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1037/emo0001249",
+     "title": "Altered emotional mind–body coherence in older adults.",
+     "year": 2024,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1037/met0000481",
+     "title": "How within-person effects shape between-person differences: A multilevel structural equation modeling perspective.",
+     "year": 2023,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Within-individual cross-correlations and multilevel random slopes quantify experience-physiology-behavior coupling, separate within- from between-person associations, and relate coherence to person-level moderators and outcomes.",
+   "what_it_does_not_solve_for_HRA_DI": "Coherence is a covariation (slope/correlation) measure, not a level discrepancy; needs dense continuous ratings, which secondary HRI datasets with single post-trial attraction ratings may lack; random-slope estimates are shrunken and unreliable with few trials."
+  },
+  {
+   "method_family": "multivariate agreement",
+   "representative_works": [
+    {
+     "doi": "10.2307/2532051",
+     "title": "A Concordance Correlation Coefficient to Evaluate Reproducibility",
+     "year": 1989,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1093/bja/aem214",
+     "title": "I. Using the Bland–Altman method to measure agreement with repeated measures",
+     "year": 2007,
+     "evidence_level": "METADATA_ONLY"
+    },
+    {
+     "doi": "10.1515/ijb-2023-0037",
+     "title": "Statistical models for assessing agreement for quantitative data with heterogeneous random raters and replicate measurements",
+     "year": 2024,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1007/s10508-009-9556-9",
+     "title": "Agreement of Self-Reported and Genital Measures of Sexual Arousal in Men and Women: A Meta-Analysis",
+     "year": 2010,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Agreement (CCC, Bland-Altman limits of agreement with repeated measures, mixed models with random raters and replicates) and meta-analytic subjective-physiological agreement.",
+   "what_it_does_not_solve_for_HRA_DI": "Requires measurements of the same quantity on a common scale; self-reported attraction and EDA/gaze are different constructs, so agreement indices are not directly meaningful without a latent or standardized common metric."
+  },
+  {
+   "method_family": "latent difference modelling",
+   "representative_works": [
+    {
+     "doi": "10.1037/pas0000480",
+     "title": "Latent difference score modeling: A flexible approach for studying informant discrepancies.",
+     "year": 2018,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1080/15374416.2022.2158843",
+     "title": "Introduction to the Special Issue. A Dozen Years of Demonstrating That Informant Discrepancies are More Than Measurement Error: Toward Guidelines for Integrating Data from Multi-Informant Assessments of Youth Mental Health",
+     "year": 2023,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1177/1094428115588570",
+     "title": "Multilevel Latent Polynomial Regression for Modeling (In)Congruence Across Organizational Groups",
+     "year": 2015,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Latent difference scores remove measurement error from discrepancies and model predictors/outcomes of discrepancies; informant-discrepancy literature argues discrepancies carry meaningful signal beyond error.",
+   "what_it_does_not_solve_for_HRA_DI": "Requires multiple indicators per construct and measurement invariance across channels; not designed for time-series physiological inputs or for combining with ML predictions."
+  },
+  {
+   "method_family": "measurement error",
+   "representative_works": [
+    {
+     "doi": "10.3758/s13428-017-0935-1",
+     "title": "The reliability paradox: Why robust cognitive tasks do not produce reliable individual differences",
+     "year": 2017,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1016/j.ijpsycho.2026.113321",
+     "title": "Beyond classical metrics: Generalizability theory across psychophysiological modalities",
+     "year": 2026,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Shows that robust group effects can coexist with unreliable individual differences; generalizability theory decomposes psychophysiological variance across trials/tasks/sessions to estimate reliability.",
+   "what_it_does_not_solve_for_HRA_DI": "Provides reliability estimates but not a discrepancy index; HRA-DI must import these reliability estimates per channel and per dataset."
+  },
+  {
+   "method_family": "covariance-adjusted distance",
+   "representative_works": [
+    {
+     "doi": "10.1016/j.csda.2016.01.014",
+     "title": "On point estimation of the abnormality of a Mahalanobis index",
+     "year": 2016,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1016/j.jesp.2017.09.011",
+     "title": "Detecting multivariate outliers: Use a robust variant of the Mahalanobis distance",
+     "year": 2018,
+     "evidence_level": "METADATA_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Mahalanobis distance of an individual profile from a reference with estimators of its abnormality (bias-aware in small samples); robust Mahalanobis variants for outlier detection.",
+   "what_it_does_not_solve_for_HRA_DI": "Distance is unsigned and non-directional (does not say whether physiology exceeds or falls short of self-report); reference distribution choice (population vs within-person) is open; does not address temporal alignment."
+  },
+  {
+   "method_family": "reliability-adjusted measurement",
+   "representative_works": [
+    {
+     "doi": "10.1016/j.ijpsycho.2026.113321",
+     "title": "Beyond classical metrics: Generalizability theory across psychophysiological modalities",
+     "year": 2026,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1111/j.1745-3984.2009.01067.x",
+     "title": "The Reliability of Difference Scores in Populations and Samples",
+     "year": 2009,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1080/00273171.2014.889594",
+     "title": "A Moderated Nonlinear Factor Model for the Development of Commensurate Measures in Integrative Data Analysis",
+     "year": 2014,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Reliability estimation for psychophysiological measures (G-theory) and commensurate scoring across studies (MNLFA) that can feed reliability/invariance-adjusted scores into a discrepancy.",
+   "what_it_does_not_solve_for_HRA_DI": "No integrated procedure for reliability-weighting multiple channels in a single subjective-physiological-behavioral discrepancy."
+  },
+  {
+   "method_family": "uncertainty estimation",
+   "representative_works": [
+    {
+     "doi": "10.1080/02643290701290146",
+     "title": "Comparison of a single case to a control or normative sample in neuropsychology: Development of a Bayesian approach",
+     "year": 2007,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1016/s0028-3932(01)00224-x",
+     "title": "Investigation of the single case in neuropsychology: confidence limits on the abnormality of test scores and test score differences",
+     "year": 2002,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1017/nlp.2024.48",
+     "title": "Reliable uncertainty estimation in emotion recognition in conversation using conformal prediction framework",
+     "year": 2024,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1093/nc/niae011",
+     "title": "Arousal coherence, uncertainty, and well-being: an active inference account",
+     "year": 2024,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Bayesian and frequentist interval estimates on the abnormality of an individual's standardized score difference; conformal prediction for calibrated emotion-recognition outputs; a theoretical account linking arousal coherence to uncertainty representation.",
+   "what_it_does_not_solve_for_HRA_DI": "Crawford-type methods assume a single case vs normative sample with two tests; conformal methods address prediction sets, not discrepancy between measured channels; the active-inference account is conceptual."
+  },
+  {
+   "method_family": "temporal alignment",
+   "representative_works": [
+    {
+     "doi": "10.1016/j.biopsycho.2017.09.006",
+     "title": "Examining the time course of genital and subjective sexual responses in women and men with concurrent plethysmography and thermography",
+     "year": 2017,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1017/psy.2025.10040",
+     "title": "Enhancing Empathic Accuracy: Penalized Functional Alignment Method to Correct Temporal Misalignment in Real-Time Emotional Perception",
+     "year": 2025,
+     "evidence_level": "ABSTRACT_ONLY"
+    },
+    {
+     "doi": "10.1016/j.patrec.2014.11.007",
+     "title": "Prediction of asynchronous dimensional emotion ratings from audiovisual and physiological data",
+     "year": 2015,
+     "evidence_level": "METADATA_ONLY"
+    },
+    {
+     "doi": "10.1037/1528-3542.5.2.175",
+     "title": "The Tie That Binds? Coherence Among Emotion Experience, Behavior, and Physiology.",
+     "year": 2005,
+     "evidence_level": "ABSTRACT_ONLY"
+    }
+   ],
+   "what_it_already_solves": "Time-lagged correlations and multilevel time-course models of subjective vs genital arousal; functional alignment to correct non-fixed lags between continuous rating sequences; prediction of asynchronous continuous emotion ratings from physiology.",
+   "what_it_does_not_solve_for_HRA_DI": "Requires continuous or dense ratings; many HRI datasets provide only post-trial/post-session questionnaires, making alignment infeasible and forcing window-level aggregation."
+  }
+ ],
+ "search_log": [
+  {
+   "query": "physiological signals predict liking of robot machine learning",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "electrodermal activity heart rate attraction humanoid robot",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "uncanny valley physiological response android skin conductance",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "explicit implicit attitudes robots dissociation",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "SHAP explainable machine learning human-robot interaction user perception prediction",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "sexual arousal concordance subjective genital meta-analysis",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "concordance between genital and subjective sexual arousal women men",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "subjective physiological concordance sexual arousal multilevel within-person",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "interoceptive accuracy discrepancy trait prediction error",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "response coherence emotion experience physiology multilevel",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "eye tracking pupil attractiveness robot face",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "EEG preference humanoid robot appearance",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "physiological measures human-robot interaction systematic review",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "predicting user engagement robot physiological machine learning",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "likeability robot prediction multimodal machine learning",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "attraction to virtual agents avatar physiological arousal",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "self-report physiological mismatch robot anxiety",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "implicit association test robots explicit attitudes discrepancy",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "sex robots attitudes physiological",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "romantic attraction robot love human-robot intimacy survey predictors",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "android appearance preference galvanic skin response",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "robot acceptance machine learning prediction individual differences",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "reliability of difference scores",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "polynomial regression alternative to difference scores congruence",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "latent change score discrepancy measurement error structural equation",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "Bland-Altman agreement repeated measures",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "Mahalanobis distance multivariate discrepancy measurement profile",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "multilevel model within-person coupling experience physiology random slopes",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "dynamic time warping physiological self-report temporal alignment continuous ratings",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "cross-dataset generalization physiological emotion recognition",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "leave-one-dataset-out stress detection wearable generalizability",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "cross-corpus affect recognition electrodermal heterogeneous datasets harmonization",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "autonomic nervous system activity in emotion review",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "discriminating stress from physical activity arousal physiological signals",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "distinguishing sexual arousal from general arousal physiological specificity",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "physiological synchrony attraction blind date",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "pupil dilation sexual orientation attraction",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "affective state estimation human-robot interaction physiological signals",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "chatbot uncanny valley psychophysiology electromyography",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "neural mechanisms accepting rejecting artificial social partners uncanny valley",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "explainable machine learning trust robot prediction feature importance",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "interpretable machine learning predict attitudes toward robots survey",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 8
+  },
+  {
+   "query": "(robot OR android) AND (SHAP OR \"explainable machine learning\") AND (perception OR acceptance OR emotion)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "(robot OR android) AND (\"skin conductance\" OR \"electrodermal\") AND (liking OR attractiveness OR likeability)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "(humanoid OR android) AND (\"eye tracking\" OR pupil) AND (attractiveness OR preference)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "\"sexual concordance\" AND (multilevel OR \"within-subject\" OR \"within-person\")",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 5
+  },
+  {
+   "query": "\"explicit\" AND \"implicit\" AND (robot OR android) AND (attractiveness OR liking) AND physiological",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "machine learning predict human attraction to robots",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "robot attractiveness physiological self-report discrepancy",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "human-robot interaction multimodal dataset physiological self-report questionnaire",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "explainable boosting machine human-robot interaction",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "SHAP robot anthropomorphism perception prediction",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "human attraction robot explainable machine learning",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "The tie that binds coherence among emotion experience behavior physiology",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "repeated measures correlation rmcorr",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "concordance correlation coefficient evaluate reproducibility",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "reliability paradox cognitive tasks individual differences",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "interoceptive trait prediction error autism discrepancy",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "informant discrepancies polynomial regression latent",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "measuring sexual concordance methodological review statistical approaches",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "ten difference score myths",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "how we ought to measure change or should we",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "integrative data analysis pooling multiple studies harmonization",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "accurate intelligible models pairwise interactions",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "from local explanations to global understanding explainable AI trees",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "conformal prediction emotion recognition uncertainty physiological",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "self-reported emotion labels mismatch physiological signals affective computing ground truth",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "regression analysis as an alternative to difference scores",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "too much humanness aversive responding highly humanlike robots",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "functional near infrared spectroscopy responses humans robots human-like robots",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "understanding the uncanny atypical features category ambiguity aversion humanlike robots",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "replication crisis human-robot interaction generalizability studies",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "human-robot interaction meta-analysis anthropomorphism effects",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "predicting likability humanlike robot faces machine learning",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "ABOT database anthropomorphic robot appearance",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "romantic attraction speed dating machine learning prediction physiological",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "heart rate variability attraction face first impressions prediction",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "individual differences predictors liking humanlike robots age gender personality",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "social robot design causal AI explainable optimization",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "overall concordance correlation coefficient multiple raters multivariate",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "integrative data analysis simultaneous analysis of multiple data sets Curran Hussong",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "generalizability theory reliability psychophysiological measures electrodermal heart rate",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "Bayesian hierarchical model emotion response coherence uncertainty",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "time-lagged association subjective arousal electrodermal continuous rating lag",
+   "source": "OpenAlex",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "SHAP explainable machine learning social robot user perception",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "machine learning physiological signals likeability robot",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "uncanny valley skin conductance heart rate android",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "self-report physiological dissociation human-robot interaction",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 0
+  },
+  {
+   "query": "android robot attractiveness eye tracking gaze",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "(robot OR android OR \"virtual agent\") AND (\"machine learning\" OR classifier) AND (physiological OR electrodermal OR EEG) AND (liking OR likability OR preference OR attraction OR acceptance)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "(robot OR android) AND \"uncanny valley\" AND (physiological OR \"skin conductance\" OR EEG OR pupil OR \"heart rate\")",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "\"sexual concordance\" AND (index OR \"difference score\" OR \"concordance score\")",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "(robot) AND (SHAP OR \"Shapley\") AND (user OR participant)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "AUTH:\"Crawford JR\" AND Mahalanobis",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 5
+  },
+  {
+   "query": "AUTH:\"Crawford JR\" AND (Bayesian) AND (discrepancy OR \"standardized difference\")",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 0
+  },
+  {
+   "query": "\"pupil dilation\" AND \"sexual interest\" AND (arousal OR non-specific)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "\"interoceptive trait prediction error\"",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "Crawford Garthwaite Bayesian standardized difference test single case dissociation",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "Koelstra DEAP database emotion analysis physiological signals",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "Point and interval estimates of the abnormality of Mahalanobis distance profile",
+   "source": "Crossref",
+   "date": "2026-12-16",
+   "n_screened": 10
+  },
+  {
+   "query": "(robot OR android OR humanoid) AND (discordance OR discrepancy OR incongruence OR dissociation) AND (physiological OR electrodermal OR \"heart rate\") AND (\"self-report\" OR \"self-reported\")",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 12
+  },
+  {
+   "query": "(robot OR android OR gynoid) AND (attraction OR attractiveness) AND (\"heart rate\" OR electrodermal OR pupil OR EEG)",
+   "source": "Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 0
+  },
+  {
+   "query": "robot[tiab] AND (attraction[tiab] OR attractiveness[tiab]) AND (physiological[tiab] OR \"skin conductance\"[tiab] OR pupil[tiab])",
+   "source": "PubMed",
+   "date": "2026-12-16",
+   "n_screened": 0
+  },
+  {
+   "query": "\"concordance\"[tiab] AND \"subjective\"[tiab] AND \"physiological\"[tiab] AND index[tiab]",
+   "source": "PubMed",
+   "date": "2026-12-16",
+   "n_screened": 6
+  },
+  {
+   "query": "DOI verification lookups for all cited works (title match checked against search-hit titles)",
+   "source": "Crossref /works/{doi}",
+   "date": "2026-12-16",
+   "n_screened": 93
+  },
+  {
+   "query": "Abstract retrieval by DOI (fallback when Crossref lacked abstract)",
+   "source": "OpenAlex /works/doi + Europe PMC",
+   "date": "2026-12-16",
+   "n_screened": 93,
+   "note": "OpenAlex daily free budget was exhausted mid-session; later searches used Crossref, Europe PMC and PubMed."
+  }
+ ]
+}

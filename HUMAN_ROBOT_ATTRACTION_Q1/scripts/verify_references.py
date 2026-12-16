@@ -54,7 +54,7 @@ def parse_ris(path: Path) -> list[dict]:
                 cur[tag] = val
     for i, r in enumerate(recs, 1):
         n1 = r.get("N1", "")
-        m = re.match(r"^(R\d+)", n1)
+        m = re.match(r"^(R\d+|N-[A-Z0-9]+)", n1)
         r["ID"] = m.group(1) if m else f"R{i:02d}"
     return recs
 
@@ -90,7 +90,7 @@ def norm(s: str | None) -> str:
 
 
 def sim(a, b) -> float:
-    return difflib.SequenceMatcher(None, norm(a), norm(b)).ratio()
+    return difflib.SequenceMatcher(None, norm(a), norm(b), autojunk=False).ratio()
 
 
 def family(au: str) -> str:
@@ -193,6 +193,19 @@ def check(rec: dict) -> dict:
         out["OA_source_type"] = src.get("type")
         if oa.get("is_retracted"):
             issues.append("OpenAlex flags retracted")
+        oa_sim = sim(rec.get("TI"), oa.get("title") or oa.get("display_name") or "")
+        out["OA_title_similarity"] = round(oa_sim, 3)
+        out["OA_year"] = oa.get("publication_year")
+        auths = oa.get("authorships") or []
+        oa_first = ((auths[0].get("author") or {}).get("display_name", "") if auths else "")
+        out["OA_first_author"] = oa_first
+        if oa_sim < 0.85:
+            issues.append(f"OpenAlex title differs (sim={oa_sim:.2f})")
+        if oa.get("publication_year") and str(oa["publication_year"]) not in {rec.get("PY", "")[:4], str(out.get("CR_year")),
+                                                                               str(out.get("CR_year_online"))}:
+            issues.append(f"OpenAlex year {oa['publication_year']} differs")
+        if oa_first and rec["AU"] and family(rec["AU"][0]) not in norm(oa_first):
+            issues.append(f"OpenAlex first author '{oa_first}' differs")
         out["_abstract"] = abstract_from_openalex(oa)
     else:
         out["OA_found"] = False

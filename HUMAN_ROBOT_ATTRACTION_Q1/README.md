@@ -38,6 +38,14 @@ python scripts/verify_references.py ../HUMAN_ROBOT_REFERENCES_V3_49.ris
 python scripts/build_reference_audit.py ../HUMAN_ROBOT_REFERENCES_V3_49.ris --relevance references/relevance_assessment_v3_49.csv
 ```
 
+Final bibliography (≤ 50, REF-02):
+
+```bash
+python scripts/build_final_bibliography.py
+python scripts/verify_scopus_coverage.py references/final/HUMAN_ROBOT_REFERENCES_FINAL.ris
+python scripts/build_screening_matrices.py
+```
+
 System tools for rendering: LibreOffice (`soffice`) and poppler-utils (`pdfinfo`, `pdftoppm`).
 Rendering uses Liberation Serif when Times New Roman is not installed (metric-compatible); final Word compatibility must be confirmed in Microsoft Word.
 

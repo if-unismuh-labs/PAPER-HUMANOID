@@ -48,7 +48,7 @@ Prohibited: cross-study participant joining; synthetic ground truth; arousal-as-
 
 ## 7. Reporting standards
 
-- IEEE numbered citations; ≤2 adjacent citations in prose.
+- IEEE numbered citations; ≤2 adjacent citations in prose; at most 50 references in total, drawn from the locked bibliography.
 - Every reported number traceable to a logged run (`experiments/`, `results/`, `logs/`).
 - Equations consistent with implementation (`docs/EQUATION_REGISTRY.md`).
 - Limitations of discordance interpretation stated explicitly.

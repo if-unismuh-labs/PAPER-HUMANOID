@@ -4,6 +4,7 @@
 |---|---|---|---|
 | STEP 01 — Paper Outline Development | **Completed — awaiting scientific review** | 2026-12-16 | Pending review (ChatGPT) and approval (Muh Khaidir Nur) |
 | STEP 02a — Verification of user-supplied references (V3_49) | **Completed** | 2026-12-16 | Requested directly by Muh Khaidir Nur |
+| REF-02 — Reference refinement, verification, bibliography lock (≤ 50) | **CONDITIONAL_PASS** | 2026-12-16 | Authorized by Muh Khaidir Nur (ChatGPT audit); 6 discretionary swaps await review |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
@@ -24,6 +25,17 @@
 - Gaps: C2 instruments (−3), C3 physiology (−2), C6 multimodal ML (−2), C8 datasets/ethics (−2); Section 3.4 has no references; Section 3.6 has one.
 - Scopus EID and quartile remain pending (no Scopus access).
 - Report: `reports/REFERENCE_VERIFICATION_V3_49.md`.
+
+## REF-02 log — bibliography lock
+
+- Active bibliography: 50 entries (39 retained from V3_49 + 11 new); 4 mandatory and 6 discretionary exclusions archived in `references/audit/REFERENCE_EXCLUSION_REGISTRY.csv`.
+- Metadata re-verified (Crossref + OpenAlex): 47 VERIFIED, 3 VERIFIED_WITH_CORRECTIONS, 0 FAIL; integrity: 0 retractions, 1 CORRECTED (R06), 1 ERRATUM (R40); no separate notice entries needed.
+- Scopus Source List (Nov 2026): 50/50 journals covered in publication year; article-level EID and SJR/CiteScore quartiles PENDING (no access).
+- Screening: 24 FULL_TEXT, 23 ABSTRACT_ONLY, 3 METADATA_ONLY. R08 (AFFECT-HRI) has no attraction/liking measure.
+- Sections 3.4: 0 → 2 references; 3.6: 1 → 5.
+- Novelty: N01, N02, N04 PARTIALLY_SUPPORTED; N03 REQUIRES_REDESIGN; N05, N06 DATASET_DEPENDENT.
+- Validation: 22/22 bibliography checks; outline rebuilt with ≤ 50 reference policy, 61/61 checks.
+- Report: `reports/REFERENCE_FINAL_VERIFICATION_REPORT.md`.
 
 ## Deviations
 

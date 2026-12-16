@@ -66,9 +66,16 @@ Planned subsections: 25 (= maximum allowed).
 - **Explainability:** SHAP/EBM global and interaction attributions, interpreted as associations, not causes.
 - **Discordance (N02/N03):** reference response distribution conditional on self-report; directional and multivariate discordance with reliability and uncertainty adjustment — formulation **provisional** (see `docs/EQUATION_REGISTRY.md`).
 
+## 6a. Bibliography policy (REF-02)
+
+- Hard maximum of **50 references**, including separately cited correction/erratum notices; IEEE numbering by first citation.
+- Locked bibliography: `references/final/HUMAN_ROBOT_REFERENCES_FINAL.ris` (built by `scripts/build_final_bibliography.py`).
+- Planning allocation: C1 12 · C2 4 · C3 8 · C4 5 · C5 9 · C6 5 · C7 5 · C8 2 (flexible).
+- Novelty status after REF-02: see `docs/NOVELTY_REASSESSMENT_MATRIX.md`; HRA-DI requirements: `docs/HRA_DI_METHODOLOGICAL_REQUIREMENTS.md`.
+
 ## 7. Feasibility gate (critical)
 
-The title and N02/N03 require **paired** data: self-reported attraction (validated construct) and at least one physiological/emotional/behavioral modality measured **on the same participants under compatible conditions**. If STEP 02 finds no such public or authorized dataset, a **title and methodology feasibility issue** must be raised to the Research Lead before drafting Results-dependent sections.
+The title and N02/N03 require **paired** data: self-reported attraction (validated construct) and at least one physiological/emotional/behavioral modality measured **on the same participants under compatible conditions**. REF-02 full-text audit: AFFECT-HRI (R08) contains no attraction or liking measure. If STEP 02 finds no such public or authorized dataset, a **title and methodology feasibility issue** must be raised to the Research Lead before drafting Results-dependent sections.
 
 ## 8. Stage roadmap
 

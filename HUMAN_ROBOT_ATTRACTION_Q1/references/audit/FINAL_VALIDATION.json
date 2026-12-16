@@ -1,0 +1,116 @@
+{
+ "passed": 22,
+ "total": 22,
+ "checks": [
+  {
+   "check": "Active bibliography ≤ 50",
+   "passed": true,
+   "detail": "50"
+  },
+  {
+   "check": "RIS TY count == ER count",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Counts agree (RIS/BibTeX/CSV/crosswalk/JSON/config)",
+   "passed": true,
+   "detail": "ris=50 bib=50 csv=50 cw=50 cfg=50"
+  },
+  {
+   "check": "DOIs unique after normalization",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Mandatory exclusions absent from active RIS",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Exclusion registered: 10.1016/j.robot.2024.104687",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Exclusion registered: 10.3389/frobt.2024.1403679",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Exclusion registered: 10.1371/journal.pone.0301541",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Exclusion registered: 10.1038/s41467-022-31384-3",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "All records Crossref-verified (no FAIL)",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "No retracted/withdrawn records",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Every record has authors, title, year, journal, DOI",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "UTF-8 with diacritics preserved",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Recent literature is primary (≥ 80% from 2022–2026)",
+   "passed": true,
+   "detail": "{'2022–2026': 43, 'pre-2022': 7}"
+  },
+  {
+   "check": "Sections 3.4 and 3.6 supported by ≥ 2 references each",
+   "passed": true,
+   "detail": "3.4=2, 3.6=5"
+  },
+  {
+   "check": "No key section unsupported",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Every active reference has relevance text and ≥1 section",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "New references documented in candidate pool",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Every active reference has a screening row with evidence level",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Scopus fields never claim article-level indexing",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Previous 49-record baseline preserved",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Original user RIS preserved",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

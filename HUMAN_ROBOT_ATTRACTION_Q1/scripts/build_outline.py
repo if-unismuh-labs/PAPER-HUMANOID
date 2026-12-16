@@ -416,15 +416,16 @@ CONCLUSION = {
 }
 
 REF_PLAN = [
-    ("Human–robot attraction, liking, and social interaction", "10–14"),
-    ("Attraction and interpersonal-appeal measurement instruments", "5–8"),
-    ("Physiological measurement in HRI and affective computing", "8–12"),
-    ("Emotion and behavioral responses to robots", "6–10"),
-    ("Response coherence, discordance, and measurement error", "6–10"),
-    ("Multimodal machine learning and subject-independent evaluation", "6–10"),
-    ("Explainable AI and statistical methods", "5–8"),
-    ("Datasets and ethics of physiological data", "4–8"),
+    ("C1 Human–robot attraction and social interaction", 12),
+    ("C2 Attraction instruments and construct validity", 4),
+    ("C3 Human physiological measurement and processing", 8),
+    ("C4 Emotional and behavioral responses", 5),
+    ("C5 Discordance, reliability, and measurement error", 9),
+    ("C6 Multimodal ML and subject-independent evaluation", 5),
+    ("C7 XAI, statistical methods, and uncertainty", 5),
+    ("C8 Dataset evidence and ethical considerations", 2),
 ]
+REF_MAX = 50
 
 # --------------------------------------------------------------------------------------
 # Conceptual figures (no data)
@@ -828,17 +829,19 @@ def build() -> Path:
               "specification; release archived with a persistent identifier at acceptance.", label="Outline")
 
     heading(doc, "REFERENCES", 1)
-    note(doc, "IEEE numbered style; at most two adjacent citations in prose; approximately 50–80 candidate "
-              "references to be screened in STEP 02, prioritizing Scopus-indexed journal articles from the latest "
-              "five years. Every entry must have verified metadata (authors, title, venue, year, DOI) from "
-              "authoritative sources. No bibliography is listed at STEP 01; the categories below are descriptive "
-              "placeholders only.", label="Policy")
+    note(doc, f"IEEE numbered style; at most two adjacent citations in prose; a hard maximum of {REF_MAX} "
+              "references, including any correction or erratum notices cited separately, prioritizing Scopus-indexed "
+              "journal articles from the latest five years. Every entry must have verified metadata (authors, title, "
+              "venue, year, DOI) from authoritative sources. The verified bibliography is maintained outside this "
+              "outline (references/final/HUMAN_ROBOT_REFERENCES_FINAL.ris); IEEE numbers are assigned by order of "
+              "first citation during drafting. The category targets below are flexible planning allocations.",
+         label="Policy")
     counters["tab"] += 1
-    caption(doc, "Outline Table", counters["tab"], "Planned reference categories (descriptive placeholders; no citations)")
-    lo = sum(int(n.split("–")[0]) for _, n in REF_PLAN)
-    hi = sum(int(n.split("–")[1]) for _, n in REF_PLAN)
-    table(doc, ["Reference category (placeholder)", "Target count"],
-          REF_PLAN + [("Total candidate pool", f"{lo}–{hi}")], [12.0, 3.9])
+    caption(doc, "Outline Table", counters["tab"], "Reference category planning allocation (no citations listed)")
+    total = sum(n for _, n in REF_PLAN)
+    assert total == REF_MAX, total
+    table(doc, ["Reference category", "Planning target"],
+          [(c, str(n)) for c, n in REF_PLAN] + [("Total (hard maximum)", str(REF_MAX))], [12.0, 3.9])
 
     OUT_DOCX.parent.mkdir(parents=True, exist_ok=True)
     doc.save(OUT_DOCX)

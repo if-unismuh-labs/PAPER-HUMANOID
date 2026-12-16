@@ -1,0 +1,189 @@
+﻿purpose,query,source,retrieval_date,n_results_screened,n_candidates_kept,notes
+REF-02 §8 replacement discovery (priorities A–E),electrodermal activity preprocessing guidelines,OpenAlex,2026-12-16,25,0,total hits reported by API: 1222; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),heart rate variability publication guidelines psychophysiology,OpenAlex,2026-12-16,25,0,total hits reported by API: 3611; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),publication guidelines heart rate variability psychophysiology,Crossref,2026-12-16,20,1,total hits reported by API: 714633; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1111/psyp.14604
+REF-02 §8 replacement discovery (priorities A–E),heart rate variability reporting recommendations,Crossref,2026-12-16,20,1,total hits reported by API: 693750; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1007/s00424-026-03210-y
+REF-02 §8 replacement discovery (priorities A–E),electrodermal activity methodology measurement review,Crossref,2026-12-16,20,2,total hits reported by API: 3104315; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1088/1361-6579/ac5007; 10.1088/1361-6579/ae7bae
+REF-02 §8 replacement discovery (priorities A–E),electrodermal activity artifact detection signal quality,Crossref,2026-12-16,20,0,total hits reported by API: 1874772; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),NeuroKit2 python toolbox neurophysiological signal processing,Crossref,2026-12-16,20,1,total hits reported by API: 385910; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.3758/s13428-020-01516-y
+REF-02 §8 replacement discovery (priorities A–E),Publication guidelines for human heart rate and heart rate variability studies Part 2,Crossref,2026-12-16,20,1,total hits reported by API: 556111; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1111/psyp.14604
+REF-02 §8 replacement discovery (priorities A–E),electrodermal activity guidelines recommendations psychophysiology skin conductance analysis,Crossref,2026-12-16,20,0,total hits reported by API: 3386537; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),skin conductance response scoring reliability preprocessing pipeline,Crossref,2026-12-16,20,0,total hits reported by API: 735691; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),heart rate variability artefact correction beat detection reliability,Crossref,2026-12-16,20,0,total hits reported by API: 1464997; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),baseline correction physiological response psychophysiology reactivity,Crossref,2026-12-16,20,1,total hits reported by API: 778518; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1111/psyp.14058
+REF-02 §8 replacement discovery (priorities A–E),coherence between subjective experience and physiology emotion individual differences,Crossref,2026-12-16,20,1,total hits reported by API: 1639378; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1037/emo0000579
+REF-02 §8 replacement discovery (priorities A–E),emotion response coherence within-person multilevel,Crossref,2026-12-16,20,1,total hits reported by API: 739585; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1016/j.biopsycho.2021.108074
+REF-02 §8 replacement discovery (priorities A–E),concordance subjective physiological stress response,Crossref,2026-12-16,20,0,total hits reported by API: 927280; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),response surface analysis congruence hypotheses multilevel,Crossref,2026-12-16,20,2,total hits reported by API: 3498882; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1037/met0000199; 10.1037/met0000743
+REF-02 §8 replacement discovery (priorities A–E),emotion response coherence subjective physiological within-person,OpenAlex,2026-12-16,25,3,total hits reported by API: 8669; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1037/emo0000579; 10.1111/psyp.14262; 10.1111/psyp.70224
+REF-02 §8 replacement discovery (priorities A–E),Mahalanobis distance multivariate discrepancy psychological measurement,Crossref,2026-12-16,20,0,total hits reported by API: 524363; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),profile similarity agreement index multivariate psychological,Crossref,2026-12-16,20,0,total hits reported by API: 615827; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),self-report physiological discordance emotion measurement,Crossref,2026-12-16,20,0,total hits reported by API: 1459710; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),cross-modal agreement self-report physiological arousal correspondence,Crossref,2026-12-16,20,1,total hits reported by API: 1677516; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1111/psyp.70224
+REF-02 §8 replacement discovery (priorities A–E),concordance subjective physiological arousal multilevel model correspondence,OpenAlex,2026-12-16,25,2,total hits reported by API: 42; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1111/psyp.14262; 10.1177/17540739251335577
+REF-02 §8 replacement discovery (priorities A–E),reliability of difference scores,Crossref,2026-12-16,20,1,total hits reported by API: 182691; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1111/psyp.13762
+REF-02 §8 replacement discovery (priorities A–E),residualized change versus difference scores,Crossref,2026-12-16,20,1,total hits reported by API: 640158; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1111/psyp.13762
+REF-02 §8 replacement discovery (priorities A–E),latent difference score discrepancy structural equation modeling,Crossref,2026-12-16,20,1,total hits reported by API: 959355; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.3389/fpsyg.2025.1499076
+REF-02 §8 replacement discovery (priorities A–E),correction for attenuation measurement error disattenuation reliability,Crossref,2026-12-16,20,0,total hits reported by API: 576946; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),discrepancy scores measurement error self-other agreement latent,Crossref,2026-12-16,20,0,total hits reported by API: 932698; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),reliability paradox robust cognitive tasks individual differences,Crossref,2026-12-16,20,0,total hits reported by API: 719053; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),hierarchical model measurement error individual differences experimental tasks reliability attenuation,Crossref,2026-12-16,20,0,total hits reported by API: 77989; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),latent congruence model discrepancy,Crossref,2026-12-16,20,0,total hits reported by API: 1250664; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),difference score reliability correlated components psychometric,Crossref,2026-12-16,20,2,total hits reported by API: 365396; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1111/psyp.13762; 10.3102/1076998620986948
+REF-02 §8 replacement discovery (priorities A–E),reliability of difference scores measurement error,OpenAlex,2026-12-16,25,0,total hits reported by API: 527637; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),difference scores discrepancy measures validity measurement error latent variable,OpenAlex,2026-12-16,25,1,total hits reported by API: 31578; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1037/pas0000480
+REF-02 §8 replacement discovery (priorities A–E),subject-independent emotion recognition physiological signals,Crossref,2026-12-16,20,0,total hits reported by API: 418038; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),leave-one-subject-out cross-validation physiological stress detection,Crossref,2026-12-16,20,1,total hits reported by API: 2065154; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.3758/s13428-024-02588-w
+REF-02 §8 replacement discovery (priorities A–E),cross-subject generalization multimodal physiological affect recognition,Crossref,2026-12-16,20,1,total hits reported by API: 823299; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.1016/j.jer.2026.04.016
+REF-02 §8 replacement discovery (priorities A–E),generalizable machine learning stress wearable systematic review,Crossref,2026-12-16,20,1,total hits reported by API: 4049344; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.1016/j.ijmedinf.2023.105026
+REF-02 §8 replacement discovery (priorities A–E),machine learning validation limited sample size cross-validation bias,Crossref,2026-12-16,20,1,total hits reported by API: 2159856; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.1371/journal.pone.0224365
+REF-02 §8 replacement discovery (priorities A–E),stress detection wearable physiological signals leave-one-subject-out generalization,OpenAlex,2026-12-16,25,3,total hits reported by API: 1414; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.1016/j.jer.2026.04.016; 10.3390/s23041807; 10.3390/s26206425
+REF-02 §8 replacement discovery (priorities A–E),subject-wise record-wise cross-validation data leakage wearable,Crossref,2026-12-16,20,0,total hits reported by API: 1566388; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),explainable machine learning SHAP physiological signals emotion subject-independent,Crossref,2026-12-16,20,0,total hits reported by API: 1588813; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),multimodal fusion physiological signals affective computing review,Crossref,2026-12-16,20,1,total hits reported by API: 2901655; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.1109/taffc.2022.3176135
+REF-02 §8 replacement discovery (priorities A–E),leave-one-subject-out emotion recognition electrodermal heart rate multimodal,OpenAlex,2026-12-16,25,0,total hits reported by API: 745; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),human robot attraction physiological,Crossref,2026-12-16,20,0,total hits reported by API: 931899; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),sex robot attractiveness eye tracking,Crossref,2026-12-16,20,1,total hits reported by API: 372672; filters: 2018+ (journal-article/article where supported); kept for priority E: 10.1080/0144929x.2026.2660221
+REF-02 §8 replacement discovery (priorities A–E),robot touch physiological arousal skin conductance,Crossref,2026-12-16,20,0,total hits reported by API: 316221; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),virtual agent attractiveness physiological response,Crossref,2026-12-16,20,0,total hits reported by API: 754279; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),attraction toward robots physiological arousal,OpenAlex,2026-12-16,25,0,total hits reported by API: 520; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),"""leave-one-subject-out"" AND (electrodermal OR ""heart rate"") AND (emotion OR stress)",EuropePMC,2026-12-16,25,0,total hits reported by API: 512; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),electrodermal[ti] AND (guideline*[ti] OR recommendation*[ti] OR methodolog*[ti] OR review[ti] OR toolbox[ti] OR artifact*[ti] OR quality[ti]),PubMed,2026-12-16,20,3,total hits reported by API: 25; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1016/j.cmpb.2023.107859; 10.1088/1361-6579/ac5007; 10.1088/1361-6579/ae7bae
+REF-02 §8 replacement discovery (priorities A–E),"""heart rate variability""[ti] AND (guideline*[ti] OR recommendation*[ti] OR standard*[ti] OR checklist[ti] OR tutorial[ti] OR primer[ti])",PubMed,2026-12-16,20,2,total hits reported by API: 37; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1111/psyp.14604; 10.1152/ajpheart.00041.2026
+REF-02 §8 replacement discovery (priorities A–E),(coherence[tiab] OR concordance[tiab]) AND (subjective[tiab]) AND (physiolog*[tiab]) AND emotion*[tiab] AND (within-person[tiab] OR multilevel[tiab] OR individual differences[tiab]),PubMed,2026-12-16,6,2,total hits reported by API: 6; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1016/j.biopsycho.2021.108074; 10.1037/emo0000579
+REF-02 §8 replacement discovery (priorities A–E),"TITLE:(""electrodermal"" OR ""skin conductance"") AND TITLE:(""open-source"" OR ""toolbox"" OR ""python"" OR ""pipeline"" OR ""guidelines"" OR ""recommendations"" OR ""standard"")",EuropePMC,2026-12-16,4,0,total hits reported by API: 4; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),"TITLE:(""electrodermal"" OR ""skin conductance"") AND TITLE:(""reliability"" OR ""test-retest"" OR ""signal quality"")",EuropePMC,2026-12-16,1,0,total hits reported by API: 1; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),test-retest reliability heart rate variability electrodermal activity laboratory,Crossref,2026-12-16,20,0,total hits reported by API: 1481042; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),psychophysiological measurement reliability heart rate skin conductance reactivity,Crossref,2026-12-16,20,0,total hits reported by API: 988710; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),electrodermal activity decomposition tonic phasic method comparison,Crossref,2026-12-16,20,0,total hits reported by API: 1548857; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),multiverse analysis skin conductance quantification,OpenAlex,2026-12-16,25,1,total hits reported by API: 275; filters: 2018+ (journal-article/article where supported); kept for priority A: 10.1111/psyp.14058
+REF-02 §8 replacement discovery (priorities A–E),coupling between subjective experience and physiological responses emotion multilevel,OpenAlex,2026-12-16,25,2,total hits reported by API: 925; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1037/emo0000579; 10.1177/17540739251335577
+REF-02 §8 replacement discovery (priorities A–E),concordance between emotion components experience expression physiology,OpenAlex,2026-12-16,25,2,total hits reported by API: 1988; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.1037/emo0000579; 10.1177/17540739251335577
+REF-02 §8 replacement discovery (priorities A–E),difference scores alternatives polynomial regression discrepancy,Crossref,2026-12-16,20,1,total hits reported by API: 194160; filters: 2018+ (journal-article/article where supported); kept for priority B: 10.5334/pb.1246
+REF-02 §8 replacement discovery (priorities A–E),"(discordance[tiab] OR desynchrony[tiab] OR dissociation[tiab]) AND (self-report*[tiab] OR subjective[tiab]) AND (electrodermal[tiab] OR ""heart rate""[tiab] OR ""skin conductance""[tiab]) AND emotion*[tiab] AND method*[tiab]",PubMed,2026-12-16,11,0,total hits reported by API: 11; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),disattenuated correlation measurement error correction psychological research,OpenAlex,2026-12-16,25,3,total hits reported by API: 206; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1080/10705511.2024.2398759; 10.1177/01466216261440511; 10.3758/s13428-024-02568-0
+REF-02 §8 replacement discovery (priorities A–E),latent difference score informant discrepancies structural equation,OpenAlex,2026-12-16,25,2,total hits reported by API: 2005; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1037/pas0000480; 10.3389/fpsyg.2025.1499076
+REF-02 §8 replacement discovery (priorities A–E),informant discrepancies measurement validity framework,Crossref,2026-12-16,20,2,total hits reported by API: 629325; filters: 2018+ (journal-article/article where supported); kept for priority C: 10.1037/pas0000480; 10.1080/15374416.2022.2158843
+REF-02 §8 replacement discovery (priorities A–E),"(""leave-one-subject-out""[tiab] OR ""subject-independent""[tiab] OR ""cross-subject""[tiab] OR ""leave-one-participant-out""[tiab]) AND (electrodermal[tiab] OR ""skin conductance""[tiab] OR ""galvanic skin""[tiab]) AND (""heart rate""[tiab] OR ECG[tiab] OR PPG[tiab] OR ""blood volume pulse""[tiab])",PubMed,2026-12-16,20,0,total hits reported by API: 39; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),personalized versus generalized models physiological affect recognition small dataset,OpenAlex,2026-12-16,25,2,total hits reported by API: 10820; filters: 2018+ (journal-article/article where supported); kept for priority D: 10.2196/52171; 10.3390/s23041807
+REF-02 §8 replacement discovery (priorities A–E),gaze behavior toward women and gynoid robots attractiveness,Crossref,2026-12-16,20,1,total hits reported by API: 990799; filters: 2018+ (journal-article/article where supported); kept for priority E: 10.3389/fpsyg.2019.00693
+REF-02 §8 replacement discovery (priorities A–E),sexual arousal robot physiological response humanoid,Crossref,2026-12-16,20,0,total hits reported by API: 732841; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),romantic attraction virtual agent heart rate eye tracking,Crossref,2026-12-16,20,0,total hits reported by API: 907213; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),robot attractiveness eye tracking physiological,Crossref,2026-12-16,20,1,total hits reported by API: 339716; filters: 2018+ (journal-article/article where supported); kept for priority E: 10.1080/0144929x.2026.2660221
+REF-02 §8 replacement discovery (priorities A–E),"(TITLE:robot* OR TITLE:android OR TITLE:""virtual agent"" OR TITLE:avatar) AND (ABSTRACT:attraction OR ABSTRACT:attractiveness) AND (ABSTRACT:""skin conductance"" OR ABSTRACT:electrodermal OR ABSTRACT:""heart rate"" OR ABSTRACT:""eye-tracking"" OR ABSTRACT:""eye tracking"")",EuropePMC,2026-12-16,3,0,total hits reported by API: 3; filters: 2018+ (journal-article/article where supported)
+REF-02 §8 replacement discovery (priorities A–E),robot attractiveness eye tracking physiological,OpenAlex,2026-12-16,0,0,HTTP 429 (OpenAlex anonymous daily budget exhausted); query re-run on Crossref and Europe PMC
+REF-02 §8 replacement discovery (priorities A–E),per-DOI verification of 63 shortlisted DOIs (https://api.crossref.org/works/{doi}),Crossref,2026-12-16,63,34,all 63 returned HTTP 200; final pool titles matched search-result/OpenAlex titles (similarity>0.9); OpenAlex batch DOI filter used for cited_by/OA status/abstracts
+REF-02 §8 replacement discovery (priorities A–E),DOI-based abstract retrieval for records lacking OpenAlex abstracts,EuropePMC,2026-12-16,14,0,"abstracts recovered for 9 DOIs; 5 without abstract anywhere were dropped (bspc.2022.103483, annals.2022.103460, psyneuen.2025.107326, ish.2025.10.001, biopsycho.2024.108806)"
+REF-02 §8 replacement discovery (priorities A–E),DOI-based abstract retrieval fallback (esearch [doi] + efetch),PubMed,2026-12-16,5,0,no abstracts returned for the 5 remaining DOIs
+REF-02 §15 adversarial novelty search,physiological signals predict liking of robot machine learning,OpenAlex,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,electrodermal activity heart rate attraction humanoid robot,OpenAlex,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,uncanny valley physiological response android skin conductance,OpenAlex,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,explicit implicit attitudes robots dissociation,OpenAlex,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,SHAP explainable machine learning human-robot interaction user perception prediction,OpenAlex,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,sexual arousal concordance subjective genital meta-analysis,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,concordance between genital and subjective sexual arousal women men,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,subjective physiological concordance sexual arousal multilevel within-person,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,interoceptive accuracy discrepancy trait prediction error,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,response coherence emotion experience physiology multilevel,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,eye tracking pupil attractiveness robot face,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,EEG preference humanoid robot appearance,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,physiological measures human-robot interaction systematic review,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,predicting user engagement robot physiological machine learning,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,likeability robot prediction multimodal machine learning,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,attraction to virtual agents avatar physiological arousal,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,self-report physiological mismatch robot anxiety,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,implicit association test robots explicit attitudes discrepancy,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,sex robots attitudes physiological,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,romantic attraction robot love human-robot intimacy survey predictors,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,android appearance preference galvanic skin response,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,robot acceptance machine learning prediction individual differences,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,reliability of difference scores,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,polynomial regression alternative to difference scores congruence,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,latent change score discrepancy measurement error structural equation,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,Bland-Altman agreement repeated measures,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,Mahalanobis distance multivariate discrepancy measurement profile,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,multilevel model within-person coupling experience physiology random slopes,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,dynamic time warping physiological self-report temporal alignment continuous ratings,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,cross-dataset generalization physiological emotion recognition,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,leave-one-dataset-out stress detection wearable generalizability,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,cross-corpus affect recognition electrodermal heterogeneous datasets harmonization,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,autonomic nervous system activity in emotion review,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,discriminating stress from physical activity arousal physiological signals,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,distinguishing sexual arousal from general arousal physiological specificity,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,physiological synchrony attraction blind date,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,pupil dilation sexual orientation attraction,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,affective state estimation human-robot interaction physiological signals,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,chatbot uncanny valley psychophysiology electromyography,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,neural mechanisms accepting rejecting artificial social partners uncanny valley,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,explainable machine learning trust robot prediction feature importance,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,interpretable machine learning predict attitudes toward robots survey,OpenAlex,2026-12-16,8,,
+REF-02 §15 adversarial novelty search,"(robot OR android) AND (SHAP OR ""explainable machine learning"") AND (perception OR acceptance OR emotion)",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"(robot OR android) AND (""skin conductance"" OR ""electrodermal"") AND (liking OR attractiveness OR likeability)",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"(humanoid OR android) AND (""eye tracking"" OR pupil) AND (attractiveness OR preference)",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"""sexual concordance"" AND (multilevel OR ""within-subject"" OR ""within-person"")",Europe PMC,2026-12-16,5,,
+REF-02 §15 adversarial novelty search,"""explicit"" AND ""implicit"" AND (robot OR android) AND (attractiveness OR liking) AND physiological",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,machine learning predict human attraction to robots,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,robot attractiveness physiological self-report discrepancy,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,human-robot interaction multimodal dataset physiological self-report questionnaire,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,explainable boosting machine human-robot interaction,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,SHAP robot anthropomorphism perception prediction,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,human attraction robot explainable machine learning,OpenAlex,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,The tie that binds coherence among emotion experience behavior physiology,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,repeated measures correlation rmcorr,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,concordance correlation coefficient evaluate reproducibility,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,reliability paradox cognitive tasks individual differences,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,interoceptive trait prediction error autism discrepancy,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,informant discrepancies polynomial regression latent,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,measuring sexual concordance methodological review statistical approaches,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,ten difference score myths,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,how we ought to measure change or should we,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,integrative data analysis pooling multiple studies harmonization,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,accurate intelligible models pairwise interactions,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,from local explanations to global understanding explainable AI trees,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,conformal prediction emotion recognition uncertainty physiological,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,self-reported emotion labels mismatch physiological signals affective computing ground truth,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,regression analysis as an alternative to difference scores,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,too much humanness aversive responding highly humanlike robots,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,functional near infrared spectroscopy responses humans robots human-like robots,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,understanding the uncanny atypical features category ambiguity aversion humanlike robots,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,replication crisis human-robot interaction generalizability studies,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,human-robot interaction meta-analysis anthropomorphism effects,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,predicting likability humanlike robot faces machine learning,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,ABOT database anthropomorphic robot appearance,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,romantic attraction speed dating machine learning prediction physiological,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,heart rate variability attraction face first impressions prediction,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,individual differences predictors liking humanlike robots age gender personality,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,social robot design causal AI explainable optimization,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,overall concordance correlation coefficient multiple raters multivariate,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,integrative data analysis simultaneous analysis of multiple data sets Curran Hussong,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,generalizability theory reliability psychophysiological measures electrodermal heart rate,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,Bayesian hierarchical model emotion response coherence uncertainty,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,time-lagged association subjective arousal electrodermal continuous rating lag,OpenAlex,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,SHAP explainable machine learning social robot user perception,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,machine learning physiological signals likeability robot,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,uncanny valley skin conductance heart rate android,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,self-report physiological dissociation human-robot interaction,Crossref,2026-12-16,0,,
+REF-02 §15 adversarial novelty search,android robot attractiveness eye tracking gaze,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,"(robot OR android OR ""virtual agent"") AND (""machine learning"" OR classifier) AND (physiological OR electrodermal OR EEG) AND (liking OR likability OR preference OR attraction OR acceptance)",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"(robot OR android) AND ""uncanny valley"" AND (physiological OR ""skin conductance"" OR EEG OR pupil OR ""heart rate"")",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"""sexual concordance"" AND (index OR ""difference score"" OR ""concordance score"")",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"(robot) AND (SHAP OR ""Shapley"") AND (user OR participant)",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"AUTH:""Crawford JR"" AND Mahalanobis",Europe PMC,2026-12-16,5,,
+REF-02 §15 adversarial novelty search,"AUTH:""Crawford JR"" AND (Bayesian) AND (discrepancy OR ""standardized difference"")",Europe PMC,2026-12-16,0,,
+REF-02 §15 adversarial novelty search,"""pupil dilation"" AND ""sexual interest"" AND (arousal OR non-specific)",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"""interoceptive trait prediction error""",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,Crawford Garthwaite Bayesian standardized difference test single case dissociation,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,Koelstra DEAP database emotion analysis physiological signals,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,Point and interval estimates of the abnormality of Mahalanobis distance profile,Crossref,2026-12-16,10,,
+REF-02 §15 adversarial novelty search,"(robot OR android OR humanoid) AND (discordance OR discrepancy OR incongruence OR dissociation) AND (physiological OR electrodermal OR ""heart rate"") AND (""self-report"" OR ""self-reported"")",Europe PMC,2026-12-16,12,,
+REF-02 §15 adversarial novelty search,"(robot OR android OR gynoid) AND (attraction OR attractiveness) AND (""heart rate"" OR electrodermal OR pupil OR EEG)",Europe PMC,2026-12-16,0,,
+REF-02 §15 adversarial novelty search,"robot[tiab] AND (attraction[tiab] OR attractiveness[tiab]) AND (physiological[tiab] OR ""skin conductance""[tiab] OR pupil[tiab])",PubMed,2026-12-16,0,,
+REF-02 §15 adversarial novelty search,"""concordance""[tiab] AND ""subjective""[tiab] AND ""physiological""[tiab] AND index[tiab]",PubMed,2026-12-16,6,,
+REF-02 §15 adversarial novelty search,DOI verification lookups for all cited works (title match checked against search-hit titles),Crossref /works/{doi},2026-12-16,93,,
+REF-02 §15 adversarial novelty search,Abstract retrieval by DOI (fallback when Crossref lacked abstract),OpenAlex /works/doi + Europe PMC,2026-12-16,93,,
+REF-02 §6 recent-equivalent check for R28/R29/R44,eye tracking gaze sexualized robot gynoid android attraction,"OpenAlex (type:article, from 2022-01-01)",2026-12-16,8,0,R29: 10.1145/3555812 selected; 10.1027/2151-2604/a000486 selected for C2
+REF-02 §6 recent-equivalent check for R28/R29/R44,meta-analysis anthropomorphism human-robot interaction,"OpenAlex (type:article, from 2022-01-01)",2026-12-16,8,2,R29: 10.1145/3555812 selected; 10.1027/2151-2604/a000486 selected for C2
+REF-02 §6 recent-equivalent check for R28/R29/R44,robot-initiated touch evaluation behavior experiment humanoid,"OpenAlex (type:article, from 2022-01-01)",2026-12-16,8,0,R29: 10.1145/3555812 selected; 10.1027/2151-2604/a000486 selected for C2
+REF-02 §10 Scopus coverage,Scopus Source List Nov 2026 (ext_list_Nov_2026.xlsx),Elsevier (public download),2026-12-16,49442,,sha256 93a7d14baef77dbeb2abcf86039754b60f7fe89dbfb38f7bbaa0a4618e82e712
+REF-02 §10 SJR quartile,scimagojr.com journalsearch / journalrank export,SCImago,2026-12-16,0,,HTTP 403 (Cloudflare challenge) — not bypassed
+REF-02 §7 correction notices,Corrigendum titles for R06 and R40,Crossref API; web search index,2026-12-16,2,,Publisher pages HTTP 403; notice text partially retrieved via search snippets
