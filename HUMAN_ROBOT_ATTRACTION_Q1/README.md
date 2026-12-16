@@ -31,6 +31,13 @@ python scripts/build_outline.py
 python scripts/validate_outline.py      # optional: --no-render
 ```
 
+Reference verification (Crossref + OpenAlex):
+
+```bash
+python scripts/verify_references.py ../HUMAN_ROBOT_REFERENCES_V3_49.ris
+python scripts/build_reference_audit.py ../HUMAN_ROBOT_REFERENCES_V3_49.ris --relevance references/relevance_assessment_v3_49.csv
+```
+
 System tools for rendering: LibreOffice (`soffice`) and poppler-utils (`pdfinfo`, `pdftoppm`).
 Rendering uses Liberation Serif when Times New Roman is not installed (metric-compatible); final Word compatibility must be confirmed in Microsoft Word.
 

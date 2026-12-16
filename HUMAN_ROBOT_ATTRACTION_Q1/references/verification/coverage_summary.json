@@ -1,0 +1,101 @@
+{
+ "n_records": 49,
+ "metadata_status": {
+  "VERIFIED": 26,
+  "VERIFIED_WITH_CORRECTIONS": 23
+ },
+ "tier": {
+  "CORE": 23,
+  "SUPPORTING": 22,
+  "PERIPHERAL": 4
+ },
+ "decision": {
+  "INCLUDE": 43,
+  "OPTIONAL": 6
+ },
+ "recency": {
+  "IN_WINDOW": 46,
+  "OUTSIDE_WINDOW": 3
+ },
+ "category_coverage": {
+  "C1": {
+   "name": "Human–robot attraction, liking, and social interaction",
+   "count": 15,
+   "target": "10–14",
+   "gap_to_min": 0
+  },
+  "C2": {
+   "name": "Attraction and interpersonal-appeal measurement instruments",
+   "count": 2,
+   "target": "5–8",
+   "gap_to_min": 3
+  },
+  "C3": {
+   "name": "Physiological measurement in HRI and affective computing",
+   "count": 6,
+   "target": "8–12",
+   "gap_to_min": 2
+  },
+  "C4": {
+   "name": "Emotion and behavioral responses to robots",
+   "count": 6,
+   "target": "6–10",
+   "gap_to_min": 0
+  },
+  "C5": {
+   "name": "Response coherence, discordance, and measurement error",
+   "count": 8,
+   "target": "6–10",
+   "gap_to_min": 0
+  },
+  "C6": {
+   "name": "Multimodal machine learning and subject-independent evaluation",
+   "count": 4,
+   "target": "6–10",
+   "gap_to_min": 2
+  },
+  "C7": {
+   "name": "Explainable AI and statistical methods",
+   "count": 6,
+   "target": "5–8",
+   "gap_to_min": 0
+  },
+  "C8": {
+   "name": "Datasets and ethics of physiological data",
+   "count": 2,
+   "target": "4–8",
+   "gap_to_min": 2
+  }
+ },
+ "section_coverage": {
+  "2.1": 16,
+  "2.2": 15,
+  "2.3": 8,
+  "2.4": 3,
+  "3.1": 1,
+  "3.2": 1,
+  "3.3": 9,
+  "3.5": 3,
+  "3.6": 1,
+  "3.7": 3,
+  "3.8": 4,
+  "4.8": 3,
+  "5.4": 2
+ },
+ "rq_coverage": {
+  "RQ1": 27,
+  "RQ2": 4,
+  "RQ3": 13,
+  "RQ4": 6,
+  "RQ5": 12,
+  "RQ6": 7
+ },
+ "novelty_coverage": {
+  "N01": 11,
+  "N02": 11,
+  "N03": 6,
+  "N04": 10,
+  "N05": 7,
+  "N06": 3
+ }
+}

@@ -1,0 +1,50 @@
+ID,primary_category,sections,RQ,novelty,tier,evidence_type,relevance_note,limitation
+R01,C1,2.1;2.2;5.4,RQ1;RQ3,N02;N05,CORE,Experiment (state sexual arousal manipulation),Shows that state arousal shifts self-reported willingness for erotic engagement with robots; anchors the arousal-versus-attraction confound,Sexual-attraction construct; willingness is not attraction; sensitive topic
+R02,C1,2.1,RQ1,N01,SUPPORTING,Survey,Acceptance of robots as intimate companions; context for romantic/intimate attraction,Measures acceptance rather than attraction
+R03,C2,2.1;3.3,RQ1,N01;N05,CORE,Scale validation (two studies),Validated Robot Intimacy Receptivity Scale; candidate instrument for the construct dictionary (T04),Receptivity is an attitude construct; check whether item-level data exist
+R04,C1,2.1;3.3,RQ1;RQ5,N01;N04,CORE,Six experiments,Applies interpersonal attraction theory (similarity vs complementarity) to robots; loneliness as a human-related moderator,Attitudinal outcomes only; no physiological measures
+R05,C1,2.1,RQ1;RQ5,N04,SUPPORTING,Survey (n=447),Socio-demographic and dispositional predictors of willingness for intimate AI relationships; physical robot vs virtual agent,Cross-sectional self-report
+R06,C1,2.1,RQ1;RQ5,N04,SUPPORTING,Survey,Individual differences in sexual and platonic robot relationships,A correction notice exists (10.1177/02654075241246043); cite together with the correction
+R07,C1,2.1;2.2,RQ1,N01,CORE,Lab experiment,Disclosure–liking effects in HRI; liking as an attraction-related outcome,Liking is closer to social attraction than to romantic attraction
+R08,C8,2.2;3.2,RQ1;RQ2;RQ3,N01;N02,CORE,Public dataset (Scientific Data),AFFECT-HRI: physiological data in HRI with anthropomorphic service robots; primary dataset candidate for the feasibility gate,Labels are affective states; presence of an attraction label must be audited in STEP 02 dataset screening
+R09,C3,2.2;2.3,RQ1;RQ3,N02,CORE,Multilevel experiment,Integrates brain; hormone; subjective; and behavioral levels in social HRI; direct precedent for cross-level response analysis,Outcome is trust rather than attraction
+R10,C3,2.2,RQ1,N01,CORE,Field study (physiology + behavior + questionnaire),Oxytocin associated with affiliative relationships with companion robots; combines three modalities,Owners vs non-owners design is observational; affiliation is not attraction
+R11,C3,2.2,RQ1;RQ5,N05,SUPPORTING,Experiment,Physiological arousal moderates the effect of robot touch on psychophysiology; supports the arousal confound,No attraction measure
+R12,C3,2.2,RQ1,—,PERIPHERAL,Computational model,Robot-side neuroendocrine bonding model,No human physiological measurement; consider dropping
+R13,C4,2.2,RQ1,—,PERIPHERAL,Perspective (prosthetics),Affective touch in HRI user experience,Prosthesis context; weak fit to attraction
+R14,C4,2.2,RQ1,N01,SUPPORTING,Experiment,Active social touch and robot expressiveness on attitudes and behaviour,Attitudes and behaviour rather than attraction
+R15,C5,2.3,RQ3;RQ4,N02;N03,CORE,Review,Discordance between actual and perceived physiological change; theoretical anchor for interoceptive discordance,Clinical-psychology framing; no robot context
+R16,C5,2.3,RQ3,N02,CORE,Experiment,Tests emotional response coherence assumptions across emotional and non-emotional states,Film paradigm; no robots
+R17,C5,2.3,RQ3;RQ5,N02;N04,CORE,Experiment,Mind–body coherence differs with age; supports heterogeneity in coherence,Older-adult sample; no robots
+R18,C5,2.3,RQ3,N02,CORE,Experiment,Dissociation between trust attitude and trust behaviour toward robots; HRI precedent for subjective–behavioral discordance,Trust rather than attraction
+R19,C1,2.1;3.3,RQ1,N05,SUPPORTING,Conceptual,Multidimensional conceptualization of anthropomorphism (competing/adjacent construct),RIS lists one author; Crossref lists two (author list corrected)
+R20,C1,2.1;3.3,RQ1,N05,SUPPORTING,Online experiment,Acceptance of personal assistance robots; supports distinguishing acceptance from attraction,Scenario-based
+R21,C2,3.3,RQ1,N05,SUPPORTING,Scale development,Validated anthropomorphism scale (SSRA) for competing-construct measurement,Service-marketing context
+R22,C1,2.1,RQ1,—,SUPPORTING,Systematic review,Humanlike service robots; gendered design features,Service context; lower priority if space is limited
+R23,C1,2.1,RQ1;RQ5,N04,SUPPORTING,Meta-analysis,Robot personality and human acceptance,Acceptance rather than attraction
+R24,C6,2.4;3.8,RQ6,N06,CORE,Survey of ML literature,Taxonomy of data leakage; justifies leakage controls (participant-disjoint folds),—
+R25,C6,3.5,RQ2;RQ6,—,SUPPORTING,Methodology,Sample-size determination for prediction models; supports effective-N reasoning,Clinical-trial framing
+R26,C7,3.8;4.8,RQ4;RQ6,N03,SUPPORTING,Methodology,Effective sample size as individual prediction uncertainty; relevant to participant-level HRA-DI uncertainty,Clinical prediction framing
+R27,C3,2.2,RQ1,—,SUPPORTING,Review,Oxytocin release with touch and closeness; physiological background,Review; no robot data
+R28,C4,2.2,RQ1;RQ3,N01,SUPPORTING,Eye-tracking experiment,Gaze toward women vs gynoid robots; behavioral indicator of sexual-attraction processing,Published 2019 (outside the five-year window); heterosexual male sample
+R29,C1,2.1,RQ1,N04,CORE,Meta-analysis,Effectiveness of anthropomorphism in HRI; heterogeneity of design effects,Published 2021 (outside the five-year window); justified as a high-impact meta-analysis
+R30,C1,2.1;3.1,RQ1,N01,CORE,Theory,Theory of affective bonding with social robots; candidate theoretical basis for the conceptual framework (F02),Theoretical; not empirical
+R31,C1,2.1,RQ1;RQ5,N04,SUPPORTING,2x2 experiment (n=64),Robot and human personality effects on intimacy and self-disclosure,Small sample
+R32,C4,2.2;3.3,RQ1;RQ3,N05,CORE,Systematic review,Engagement definition and automatic assessment; engagement is a competing construct; notes self-report timing discrepancy,—
+R33,C1,2.1;3.3,RQ5;RQ6,N06,SUPPORTING,Review,Cultural modulation of anthropomorphism; relevant to cross-study harmonization,—
+R34,C6,3.5,RQ2,—,PERIPHERAL,Benchmark (200 datasets),Tree-based vs other algorithms on tabular data,Generic benchmark; weak justification for model choice; replace or use cautiously
+R35,C6,2.4;3.5,RQ2,N01,CORE,Survey,Principles and challenges of multimodal ML (fusion; alignment),Crossref title contains an HTML entity only
+R36,C7,2.4;3.7,RQ5,N04,CORE,Theory,Failings of Shapley values; supports cautious; associational interpretation of attributions,—
+R37,C7,3.7,RQ5,—,PERIPHERAL,Method,G-DeepSHAP for series of models,Relevant only if deep or chained models are used
+R38,C7,3.7,RQ5,N04,SUPPORTING,Review,Overview of Shapley-value attribution methods,Verify journal indexing (Autonomous Intelligent Systems) with priority
+R39,C8,5.4,RQ3,N02,SUPPORTING,Philosophical analysis,Self-deception in human–sex-robot intimacy; ethics and the gap between reported and internal states,Normative; not empirical
+R40,C1,2.1,RQ5,N04,SUPPORTING,Experiments,Social connectedness shapes anthropomorphism–dehumanization link (human-related moderator),An erratum exists (10.1016/j.techfore.2024.123804); cite together with the erratum
+R41,C3,2.2;2.3,RQ3,N02,CORE,fMRI experiment,Separable amygdala patterns for controlled vs automatic robot evaluations; explicit–implicit dissociation,Neuroimaging modality unlikely in candidate datasets
+R42,C5,2.3,RQ3,N02,CORE,Experiments (mouse tracking),Explicit vs implicit ambivalence toward robots; behavioral–self-report divergence,Ambivalence rather than attraction
+R43,C4,2.2,RQ1,N01,SUPPORTING,Eye-tracking experiment,Robot gaze aversion effects on human behaviour and attitudes,—
+R44,C4,2.2,RQ1,—,SUPPORTING,Experiment,Behavioral and evaluative consequences of robot touch,Published 2021 (outside the five-year window); optional
+R45,C5,3.3,RQ6,N06,CORE,Tutorial,Measurement invariance (CFA; alignment) for cross-study harmonization,—
+R46,C5,3.3,RQ4,N03,CORE,Simulation,Omega reliability under misspecification; supports E06 and reliability-aware weighting,—
+R47,C5,2.3;3.6,RQ3;RQ4,N02;N03,CORE,Methodology,Mixed-effects agreement models (limits of agreement); methodological baseline for discordance quantification,Developed for method-comparison; adaptation must be justified
+R48,C7,3.8;4.8,RQ4;RQ6,N03,CORE,Tutorial,Conformal prediction for distribution-free uncertainty in psychology,—
+R49,C7,3.8;4.8,RQ4;RQ6,N03,SUPPORTING,Review,Predictive uncertainty estimation with ML,—
