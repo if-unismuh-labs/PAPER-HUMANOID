@@ -1,0 +1,104 @@
+﻿dataset_id,name,proposed_tier,year_published,collection_period,in_window_2017_2026
+DS002,Hot for Robots! (state sexual arousal and willingness to engage erotically with robots),B,2022,not reported,yes
+DS005,Persuasive power of robot touch (NAO; Hoffmann & Kraemer 2021) - S1 Dataset,B,2021,not reported,yes
+DS006,Gaze behaviour toward women vs gynoid robots (Szczuka & Kraemer 2019),B,2019,not reported,yes
+DS003,Technically in Love (individual differences and sexual/platonic relationships with robots),C,2024,not reported,yes
+DS010,Explicit and implicit attractiveness of sex robots vs women (Szczuka & Kraemer 2017),C,2017,not reported,yes
+DS012,Robot Intimacy Receptivity Scale (RIRS) validation (Balazadeh & Kajonius 2025),C,2025,not reported,yes
+DS020,RIRS Arabic-speaking validation dataset (OSF 9qnct),C,2026,not reported,yes
+DS021,"Sex robots and personality (Dube et al., CHB 2022; OSF x3pna)",C,2022,not reported,yes
+DS025,Self-disclosure to a robot and liking/social attraction (Mou et al. 2023),C,2023,not reported,yes
+DS126,Becoming Human: anthropomorphism and authenticity influence romantic attractiveness of chat agents (supplement),C,2025,not reported,yes
+DS215,Lonely Hearts & Artificial Minds: survey on relationships with AI companions vs AI assistants (openICPSR),C,2025,2024-11-21..2024-12-21,yes
+DS216,Romantic relationships between humans and chatbots: romantic fantasy and relationship intensity (Ebner & Szczuka 2026),C,2026,not reported,yes
+DS001,AFFECT-HRI: physiological data for affective computing in HRI with anthropomorphic service robots,D,2024,not reported in readme (folder snapshot anonymized 2023-10-23),yes
+DS004,"Dynamics of human-robot trust attitude and behaviour (anthropomorphism x failure type), Exp. 1-2",D,2023,not reported,yes
+DS007,Amygdala activation in controlled vs automatic evaluations of humanoid robots (fMRI),D,2024,not reported,yes
+DS008,User preference for realistic humanoid robots (GSR + facial expression analysis; Strathearn & Ma 2020),D,2020,not reported,yes
+DS011,Mouse tracking ambivalent attitudes towards robots (Stapels & Eyssel 2024; 4 experiments),D,2024,not reported,yes
+DS013,"Breathing plush robot touch and human heart rate under fear elicitation (Witkower et al., Emotion 2026)",D,2026,not reported (OSF node created 2023-06-19),yes
+DS014,MultiPhysio-HRC (multimodal physiological signals in industrial HRC),D,2026,not reported,yes
+DS015,SenseCobot / SenseCobotFusion (stress and workload during cobot programming),D,2024,not reported,yes
+DS016,HRI-SENSE (social and emotional responses to TIAGo robot behaviour),D,2024,not reported,yes
+DS017,MHHRI - Multimodal Human-Human-Robot Interactions dataset (personality and engagement),D,2017,not reported,yes
+DS019,Oxytocin and affiliative relationships with LOVOT companion robots (Imamura et al. 2023),D,2023,not reported,yes
+DS022,Active social touch and robot expressiveness (Mini robot touch game; Gamboa-Montero et al. 2025),D,2025,not reported,yes
+DS024,Robotic gaze aversion and human views (Pepper; Koller et al. 2023),D,2023,not reported,yes
+DS028,fNIRS neural correlates of human vs robot faces/voices and uncanniness (Frontiers 2022),D,2022,not reported,yes
+DS100,"Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",D,2026,not reported,yes
+DS101,Dynamic Pupil Cues in Human-Robot Interaction: agent embodiment and appearance on social evaluation and observers' pupil responses,D,2026,not reported,yes
+DS105,EEG Study of the Uncanny Valley Phenomenon - BIDS Dataset (ITU Brain Lab),D,2025,not reported,yes
+DS106,Investigating the Uncanny Valley Through Temporal Dynamics of Neural Responses to Virtual Characters (EEG),D,2023,not reported,yes
+DS107,"Wheeled Humanoid Robot Form Kansei Design - EEG-informed affective adjustment (ratings, eye-tracking AOI, ERP)",D,2026,not reported,yes
+DS108,OpenNeuro ds001740 - Brain activity during reciprocal social interaction with conversational robot control (Convers),D,2019,not reported,yes
+DS109,"Anchored in Appearance: Facial EMG responses to robots (Study 1 h8kd9, Study 2 7scbx)",D,2026,not reported,yes
+DS110,Human-likeness and Robots - sympathy/threat ratings and facial EMG (The Robots are Coming!),D,2018,not reported,yes
+DS112,Community Embedded Robotics: Multimodal Dataset on Perceived Safety during Indoor Mobile Robot Encounters,D,2024,not reported,yes
+DS113,RITHM: Robotic Inductive Tasks to monitor Human Mental state,D,2026,not reported,yes
+DS114,Physio-HRC 1.0: Multimodal dataset on cognitive load and trust across HRC scenarios,D,2026,not reported,yes
+DS115,CoStress: Multimodal dataset for stress detection in collaborative physical HRI,D,2026,not reported,yes
+DS116,"Impact of robotic kinematic variables on user experience: performance, physiological response and user perception (assembly)",D,2024,not reported,yes
+DS117,"HRI with unimodal and multimodal interfaces: performance, physiological response and user perception (disassembly)",D,2025,not reported,yes
+DS118,Cognitive Fatigue Assessment Using Physiological Sensors during HRI for Activities of Daily Living,D,2024,not reported,yes
+DS119,"Human vs robot assistance on cognitive load in younger and older adults (salivary cortisol, NASA-TLX, TMT)",D,2026,not reported,yes
+DS120,"Effects of robot errors in HRC: error type and system acknowledgement (HRV, questionnaires, performance)",D,2026,not reported,yes
+DS121,Benchmark EEG data set for trust assessment in interactions with social robots (EZ-robot),D,2024,not reported,yes
+DS122,GAZELOAD: multimodal eye-tracking dataset for mental workload in industrial HRC,D,2025,not reported,yes
+DS123,"Group-based PARO robot intervention: cognitive function, autonomic nervous system (HRV) and well-being in older adults with mild dementia",D,2023,not reported,yes
+DS125,PInSoRo dataset - anonymized version (child-child and child-robot free play),D,2018,not reported,yes
+DS129,"PE-HRI: productive engagement in robot-mediated collaborative learning (JUSThink, QTrobot)",D,2021,not reported,yes
+DS130,REFLEX: multimodal human reactions to robotic failures and explanations,D,2025,not reported,yes
+DS131,Implicit signals in adaptive user-aware HRI (Pepper cafeteria) multimodal dataset,D,2025,not reported,yes
+DS132,"Adaptive children-robot interaction for education (NAO, R-CASTLE multimodal readings)",D,2024,not reported,yes
+DS134,Psychophysiological responses to eye contact with a humanoid robot: impact of perceived intentionality (data),D,2022,not reported,yes
+DS135,"Territorial intrusiveness in mixed reality: humanoid avatar vs abstract sphere (GSR, HRV, gaze aversion, retreat)",D,2026,not reported,yes
+DS136,Brain-IHM: EEG of human-human vs human-machine (virtual agent) conversation perception,D,2023,not reported,yes
+DS138,DREAM dataset: behavioural data from robot-enhanced therapy for children with ASD,D,2020,not reported,yes
+DS140,Robot descriptions and distraction on human-robot proxemics in VR (TUM) - data,D,2025,not reported,yes
+DS141,"Social robots' facial expressions and consumer preferences (eye tracking, trust, purchase preference)",D,2026,not reported,yes
+DS142,Raw HRV & EDA for 'When questionnaires hide a difference: replay speed in XR robot programming',D,2026,not reported,yes
+DS205,Uncanny Valley Effect: Electrophysiological Measures - EEG data (Yamaguchi),D,2025,"2023 (behavioural file dates, INSPECTED s01: 2023-05-02)",yes
+DS206,"Uncanny Valley Effect: explicit and implicit measures (affective priming, SC-IAT) of robot faces (Yamaguchi et al., IJHCS 2025)",D,2025,not reported,yes
+DS218,Uncanny but not confusing: multisite mouse-tracking study of 182 robot/human faces (Mathur et al.),D,2020,not reported,yes
+DS009,"EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",E,2022,not reported,yes
+DS023,"Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",E,2023,not reported,yes
+DS111,Uncanny valley and hierarchy of facial features along human-likeness continua: eye-tracking (avatar-human morphs),E,2020,not reported,yes
+DS137,Are You Human? Perceptions and evaluations of virtual vs human Instagram influencers (EEG + behavioural),E,2022,not reported,yes
+DS139,"Controlling Social Stress in Virtual Reality Environments (virtual character dialogues; HR, SUD)",E,2019,not reported,yes
+DS203,"Five Minutes to Love: self-disclosure, attraction and skin-conductance synchrony in real speed-dating events (NL/US/CN)",E,2026,"2022-03..2022-11 (survey StartDate range, INSPECTED)",yes
+DS207,"Social and nonsocial synchrony are interrelated and romantically attractive (Cohen, Abargil, Ahissar & Atzil 2024) - speed-dating EDA synchrony",E,2024,not reported,yes
+DS208,Visual attention to faces during attractiveness and formidability judgements (eye tracking; Patkova et al. 2025),E,2025,not reported,yes
+DS209,Beauty in the eyes and the hand of the beholder: eye- and mouse-tracking responses to facial attractiveness (Faust et al. 2019),E,2019,not reported,yes
+DS210,Physiological synchrony is associated with attraction in a blind date setting (Prochazkova et al. 2021) - DataverseNL,E,2021,not reported,yes
+DS211,Bio-behavioral synchrony as a potential mechanism for mate selection (Zeevi et al. 2022) - speed-date EDA + motion,E,2022,not reported,yes
+DS212,"MatchNMingle (Mingle part on 4TU.ResearchData; speed dates + cocktail party, wearables)",E,2021,not reported,yes
+DS217,Mathur & Reichling robot-face mechano-humanness and likability norms (89 faces; aggregate file redistributed in Yamaguchi OSF),E,2016,not reported,no
+DS219,ABOT (Anthropomorphic roBOT) Database - 251 real-world robots with human-likeness scores,E,2018,not reported,yes
+DS220,Replication data: No evidence that facial attractiveness enhances gaze cueing (gaze-contingent eye tracking; Roth & Terburg),E,2026,not reported,yes
+DS026,Lonely human and dominant robot: similarity vs complementary attraction (Yu & Fan 2024; six studies),X,2024,not reported,yes
+DS027,Intimacy with socially interactive AI: preferences for physical robots vs virtual agents by relationship type (Liang & Ollier-Malaterre 2026),X,2026,not reported,yes
+DS124,UE-HRI: user engagement in spontaneous HRI with Pepper,X,2017,not reported,yes
+DS127,Ostracism at the workplace: need-threat and efforts to enhance attractiveness to human and robot coworkers,X,2025,not reported,yes
+DS128,Artificial is the new sexy? Speaker's character in VR environments on attractiveness (McCroskey & McCain) - preregistration,X,2023,not reported,yes
+DS133,"Robots in pain: victim gender and humanness on emotional, evaluative and physiological responses (HRV, SCR, EMG, EEG)",X,2026,not reported,yes
+DS204,Lonely young adults' perception of interactive technologies with varying human-likeness (NAO vs Alexa lab experiment),X,2024,not reported,yes
+DS221,"Eurobarometer 87.1 (2017): attitudes towards digitisation, automation, robots and AI",X,2021,2017-03-18..2017-03-27,yes
+DS222,Eurobarometer 92.3 (2019): artificial intelligence module,X,2020,2019-11-14..2019-12-13,yes
+DS223,Columbia Speed Dating Experiment (Fisman & Iyengar; Kaggle 'annavictoria/speed-dating-experiment'; GitHub datasets/speed-dating mirror; 2026 figshare reanalysis package),X,2026,2002..2004,yes
+DS224,Graz Speed-Dating Study: ability perception and the appeal of abilities (PsychArchives),X,2022,not reported,yes
+DS225,Problematic AI companion use and psychological distress: two-wave longitudinal survey (Zenodo),X,2026,not reported,yes
+DS226,Could sex robots threaten livelihoods? Survey of sex workers (Durham),X,2019,not reported,yes
+DS227,Replika / AI-companion app-review and community-sentiment datasets (Zenodo 21976057; figshare 33158888; AI Companion Picker 20044310),X,2026,not reported,yes
+DS228,"Friends, lovers or nothing: perceptions of sex robots and platonic love robots (Nordmo et al. 2020)",X,2020,not reported,yes
+DS229,"Otakuism and the appeal of sex robots (Appel, Marker & Mara 2019)",X,2019,not reported,yes
+DS230,Moral psychology of sex robots: pathogen disgust and condemnation (Koverola et al.; OSF),X,2018,not reported,yes
+YEAR_2017,3 datasets published in 2017,C:1; D:1; X:1,2017,,yes
+YEAR_2018,4 datasets published in 2018,D:2; E:1; X:1,2018,,yes
+YEAR_2019,6 datasets published in 2019,B:1; D:1; E:2; X:2,2019,,yes
+YEAR_2020,6 datasets published in 2020,D:3; E:1; X:2,2020,,yes
+YEAR_2021,5 datasets published in 2021,B:1; D:1; E:2; X:1,2021,,yes
+YEAR_2022,8 datasets published in 2022,B:1; C:1; D:2; E:3; X:1,2022,,yes
+YEAR_2023,9 datasets published in 2023,C:1; D:6; E:1; X:1,2023,,yes
+YEAR_2024,14 datasets published in 2024,C:1; D:10; E:1; X:2,2024,,yes
+YEAR_2025,14 datasets published in 2025,C:3; D:9; E:1; X:1,2025,,yes
+YEAR_2026,23 datasets published in 2026,C:2; D:14; E:2; X:5,2026,,yes

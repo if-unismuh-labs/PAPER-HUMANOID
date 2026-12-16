@@ -1,0 +1,778 @@
+[
+ {
+  "query": "human-robot interaction physiological",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 45,
+  "n_kept": 9,
+  "note": "total hits=45; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot electrodermal",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 19,
+  "n_kept": 2,
+  "note": "total hits=19; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot EEG dataset",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 3,
+  "note": "total hits=88; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "human-robot interaction eye tracking",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 38,
+  "n_kept": 4,
+  "note": "total hits=38; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total hits=1; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "android uncanny valley",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "uncanny valley",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 3,
+  "note": "total hits=57; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "social robot heart rate",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 13,
+  "n_kept": 2,
+  "note": "total hits=13; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "social robot skin conductance",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "human-robot engagement dataset",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 18,
+  "n_kept": 2,
+  "note": "total hits=18; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "Godspeed questionnaire",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total hits=9; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "negative attitudes towards robots",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 0,
+  "note": "total hits=9; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "virtual agent physiological",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 16,
+  "n_kept": 1,
+  "note": "total hits=16; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "android robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 18,
+  "n_kept": 0,
+  "note": "total hits=18; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "Pepper robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 26,
+  "n_kept": 1,
+  "note": "total hits=26; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "NAO robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 2,
+  "note": "total hits=55; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "Furhat",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 13,
+  "n_kept": 0,
+  "note": "total hits=13; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "iCub",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": "total hits=69; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "social touch robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 27,
+  "n_kept": 0,
+  "note": "total hits=27; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot gaze dataset",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 4,
+  "note": "total hits=80; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "child-robot interaction",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 44,
+  "n_kept": 2,
+  "note": "total hits=44; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "interpersonal attraction robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "social attraction robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total hits=5; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "sex robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 34,
+  "n_kept": 0,
+  "note": "total hits=34; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "romantic robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot face eye tracking",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 1,
+  "note": "total hits=14; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "pupil robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 24,
+  "n_kept": 2,
+  "note": "total hits=24; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "fNIRS robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 1,
+  "note": "total hits=14; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "proxemics robot",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 44,
+  "n_kept": 1,
+  "note": "total hits=44; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot oxytocin",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot cortisol",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "anthropomorphism physiological",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 1,
+  "note": "total hits=1; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "virtual human attractiveness",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 12,
+  "n_kept": 1,
+  "note": "total hits=12; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "embodied conversational agent physiological",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "humanoid robot EEG",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 14,
+  "n_kept": 2,
+  "note": "total hits=14; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 8,
+  "n_kept": 3,
+  "note": "total hits=8; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "robot attraction physiological",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "uncanny valley skin conductance",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "robot eye tracking",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 32,
+  "n_kept": 0,
+  "note": "total hits=32; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "human-robot interaction heart rate",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 9,
+  "n_kept": 1,
+  "note": "total hits=9; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "android robot physiological",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "interpersonal attraction robot",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "virtual agent attractiveness",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "social attraction robot",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "McCroskey robot",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 1,
+  "note": "total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "physical attractiveness robot",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "sex robot",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total hits=25; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "uncanny valley eye tracking",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 1,
+  "note": "total hits=3; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "uncanny valley EEG",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "total hits=6; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "uncanny valley EMG",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 1,
+  "note": "total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "uncanny valley pupil",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "robot facial electromyography",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 6,
+  "n_kept": 3,
+  "note": "total hits=6; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "android physiological",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total hits=4; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "social robot skin conductance",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 1,
+  "note": "total hits=3; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "attractiveness virtual human",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 12,
+  "n_kept": 0,
+  "note": "total hits=12; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "romantic chatbot attraction",
+  "source": "OSF SHARE index-card-search (all types)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually"
+ },
+ {
+  "query": "\"robot\" AND attractiveness",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total hits=2"
+ },
+ {
+  "query": "\"robot\" AND physiological",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 1,
+  "note": "total hits=5"
+ },
+ {
+  "query": "\"robot\" AND (EEG OR \"skin conductance\" OR \"heart rate\")",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 2,
+  "note": "total hits=4"
+ },
+ {
+  "query": "\"human-robot interaction\"",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16",
+  "n_results_screened": 32,
+  "n_kept": 1,
+  "note": "total hits=32"
+ },
+ {
+  "query": "\"uncanny valley\"",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 1,
+  "note": "total hits=3"
+ },
+ {
+  "query": "\"social robot\" AND (gaze OR \"eye tracking\")",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0"
+ },
+ {
+  "query": "(robot OR android OR humanoid) AND (attractiveness OR \"social attraction\" OR \"physical attraction\" OR \"interpersonal attraction\") AND (\"skin conductance\" OR electrodermal OR \"heart rate\" OR EEG OR \"eye tracking\" OR pupil OR fNIRS OR physiological)",
+  "source": "OpenAlex works title_and_abstract.search boolean (from 2017)",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 0,
+  "note": "total hits=120"
+ },
+ {
+  "query": "(robot OR android) AND \"attraction\" AND (\"eye-tracking\" OR gaze OR proxemics OR distance) AND participants",
+  "source": "OpenAlex works title_and_abstract.search boolean (from 2017)",
+  "date": "2026-12-16",
+  "n_results_screened": 4,
+  "n_kept": 0,
+  "note": "total hits=4"
+ },
+ {
+  "query": "gynoid robots gaze",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "Szczuka",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 21,
+  "n_kept": 0,
+  "note": "total hits=21; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "Freeplay Sandbox PInSoRo",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 1,
+  "note": "total hits=5; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "attractiveness AND (robot OR android OR humanoid OR chatbot OR avatar)",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total hits=3; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "attraction AND (robot OR android OR humanoid) AND (participants OR questionnaire)",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "(\"sex robot\" OR \"sex robots\" OR \"sexbot\" OR \"sex doll\")",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total hits=5; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "(robot OR android) AND (\"skin conductance\" OR electrodermal OR EDA OR GSR)",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 50,
+  "n_kept": 5,
+  "note": "total hits=69; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "(robot OR android) AND (pupil OR pupillometry OR \"eye tracking\" OR \"eye-tracking\") AND (face OR faces OR gaze)",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 49,
+  "n_kept": 5,
+  "note": "total hits=49; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "(\"virtual human\" OR \"virtual agent\" OR \"embodied agent\") AND (physiological OR EDA OR \"heart rate\" OR EEG)",
+  "source": "DataCite API",
+  "date": "2026-12-16",
+  "n_results_screened": 17,
+  "n_kept": 4,
+  "note": "total hits=17; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening"
+ },
+ {
+  "query": "robot physiological (various q= forms with type=dataset)",
+  "source": "Zenodo API via web_fetch",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP 400 with type=/resource_type.type= parameters; plain q= works but returns full records (impractical); Zenodo coverage obtained via DataCite"
+ },
+ {
+  "query": "robot AND (attractiveness OR attraction) AND (physiological OR \"eye tracking\" OR EEG) &f=resource_type:dataset",
+  "source": "Zenodo API via web_fetch",
+  "date": "2026-12-16",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "filter ignored; irrelevant results (preprint, reports)"
+ },
+ {
+  "query": "/api/records/{id}/files for 20942415,18385846,19040257,24245472,12754929,14864612,7948049,18895458,14590226,24710741,3248670,19352269,17121106,4633092; /api/records/24935687 and 14859412",
+  "source": "Zenodo API via web_fetch (file listings)",
+  "date": "2026-12-16",
+  "n_results_screened": 16,
+  "n_kept": 16,
+  "note": "24935687/files returned 403 (restricted record); 14859413 restricted with no files"
+ },
+ {
+  "query": "robot attractiveness / robot physiological / uncanny valley / android robot / social robot EEG / virtual agent attractiveness / humanoid robot pupil (11 queries)",
+  "source": "Figshare API v2 articles/search",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP 403 Forbidden from this machine (also GET /v2/articles); not bypassed; figshare coverage via DataCite"
+ },
+ {
+  "query": "figshare landing pages 8033582 and 32769570",
+  "source": "Figshare website via web_fetch",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP 403; records assessed from DataCite metadata and the linked paper"
+ },
+ {
+  "query": "keywords: robot, android, humanoid, uncanny, avatar, virtual agent (advancedSearch publicOnly)",
+  "source": "OpenNeuro GraphQL",
+  "date": "2026-12-16",
+  "n_results_screened": 167,
+  "n_kept": 1,
+  "note": "search(q:) returned null; advancedSearch keywords used; kept ds001740; file tree inspected via snapshot(files tree)"
+ },
+ {
+  "query": "node/registration metadata + osfstorage listing: nzs5v a4de3 nejzu q7vhs takb4 wc5gj gfmhc r8ymb eqx7w 7scbx h8kd9 eu9p7 4kfr9 ng2xz 5nz2h qcxny pf3j7",
+  "source": "OSF API v2",
+  "date": "2026-12-16",
+  "n_results_screened": 17,
+  "n_kept": 8,
+  "note": "q7vhs, wc5gj, ng2xz, 4kfr9 have no files; takb4 only stimuli/figures; r8ymb (trust+attention codebook+raw) and 5nz2h (UV EEG components) not converted to records for time"
+ },
+ {
+  "query": "UE-HRI dataset user engagement Pepper robot download license",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "ADASP landing page + licence PDF"
+ },
+ {
+  "query": "OpenNeuro dataset humanoid robot EEG OR fMRI OR fNIRS social interaction android",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "only exoskeleton avatar dataset"
+ },
+ {
+  "query": "dataset robot attractiveness rating physiological eye tracking open data humanoid robot faces",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "returned Kansei dataset already found"
+ },
+ {
+  "query": "Szczuka Kramer gaze behavior women gynoid robots eye tracking attractiveness Frontiers data availability OSF",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "Frontiers paper + figshare Data Sheet 1"
+ },
+ {
+  "query": "PInSoRo dataset child-child child-robot free play sandbox access download",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "anonymised Zenodo version; full video version withdrawn"
+ },
+ {
+  "query": "\"Dynamic Pupil Cues\" human-robot interaction ... six items",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "item wording not found"
+ },
+ {
+  "query": "IEEE DataPort dataset human-robot interaction physiological signals EDA ECG social robot emotion",
+  "source": "Web search (IEEE DataPort)",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "only non-robot affect datasets surfaced; IEEE DataPort item DS118 found via DataCite; DataPort downloads require login"
+ },
+ {
+  "query": "Kaggle dataset human robot interaction physiological OR attractiveness OR uncanny valley robot faces ratings",
+  "source": "Web search (Kaggle)",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "no Kaggle HRI physiological/attraction dataset surfaced"
+ },
+ {
+  "query": "open dataset android robot Geminoid OR Erica physiological skin conductance",
+  "source": "Web search",
+  "date": "2026-12-16",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "no android/Geminoid physiological dataset found"
+ },
+ {
+  "query": "PhysioNet robot / human-robot",
+  "source": "PhysioNet (via DataCite/web search)",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "no PhysioNet HRI database identified in DataCite or web results"
+ },
+ {
+  "query": "human-robot interaction dataset physiological",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105"
+ },
+ {
+  "query": "HRI dataset EEG robot",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105"
+ },
+ {
+  "query": "uncanny valley dataset",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16",
+  "n_results_screened": 24,
+  "n_kept": 0,
+  "note": "total=24; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105"
+ },
+ {
+  "query": "social robot engagement dataset",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105"
+ },
+ {
+  "query": "human robot interaction eye tracking dataset",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105"
+ },
+ {
+  "query": "seed exclusion",
+  "source": "scope rule",
+  "date": "2026-12-16",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "AFFECT-HRI, OSF htzny, OSF rv8xg, MultiPhysio-HRC, SenseCobot (incl. SenseCobotFusion), HRI-SENSE, MHHRI seen in results but not re-audited (other agent)."
+ }
+]

@@ -1,0 +1,3555 @@
+[
+ {
+  "dataset_id": "DS100",
+  "name": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.20942415",
+  "landing_url": "https://zenodo.org/records/20942415",
+  "download_files": [
+   {
+    "name": "Dataset-Multimodal-HRI.zip",
+    "url": "https://zenodo.org/api/records/20942415/files/Dataset-Multimodal-HRI.zip/content",
+    "size_bytes": 323510795,
+    "md5": "f1299b7759c686df0f02c1f8051fcafb"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 50,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "1 visit; parts: before, after congruent robot, after erroneous robot",
+  "n_observations": "50 participants (M100-M149) fNIRS; oxytocin for 40; behaviour for 46 (4 excluded); separate validation study N=24 (do not pool)",
+  "n_features": "16 fNIRS optodes (HbO/HbR) + 4 ROI averages; oxytocin pg/ml x3 timepoints; eye-contact time, talking time; compliance/influence; state & trait questionnaires",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "fNIRS (16 optodes, 730/850 nm)",
+    "sampling_rate_hz": "",
+    "device": "fNIR COBI Studio"
+   },
+   {
+    "signal": "salivary oxytocin (ELISA)",
+    "sampling_rate_hz": "",
+    "device": "ELISA"
+   }
+  ],
+  "emotional": [
+   "STAI-6 state anxiety",
+   "STAXI-S state anger",
+   "PANAS (trait)",
+   "Rapport Questionnaire",
+   "MDMT trust"
+  ],
+  "behavioral": [
+   "eye-contact duration with robot",
+   "talking time",
+   "compliance / influence (agree, change)"
+  ],
+  "individual": [
+   "IRI",
+   "NEO-FFI",
+   "STAI-T",
+   "STAXI-T",
+   "Cambridge Friendship Questionnaire"
+  ],
+  "robot": [
+   "social robot, expressiveness Animated vs Stationary (between)",
+   "performance Congruent vs Erroneous (within)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "zip of .nir/.oxy/.mrk text, xlsx, sav, R/SPSS scripts",
+  "total_size_bytes": 323510795,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Rich multi-level design (brain, hormone, behaviour, self-report) on same participants; behaviour coded from video; exclusions documented.",
+  "leakage_risks": "Repeated parts within participant: use participant-grouped CV.",
+  "cross_dataset_compatibility": "Trust (MDMT), rapport, anxiety constructs; no attraction.",
+  "storage_compute": "~324 MB zip; light.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.20942415",
+   "https://zenodo.org/api/records/20942415/files"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Rapport and trust are not attraction.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Strong comparator for N02 prototyping (self-report rapport/trust vs fNIRS/oxytocin/gaze)."
+ },
+ {
+  "dataset_id": "DS101",
+  "name": "Dynamic Pupil Cues in Human-Robot Interaction: agent embodiment and appearance on social evaluation and observers' pupil responses",
+  "repository": "Figshare",
+  "dataset_doi": "10.6084/m9.figshare.32769570",
+  "landing_url": "https://figshare.com/articles/dataset/32769570",
+  "download_files": [
+   {
+    "name": "(file list not retrieved; Figshare API/website returned HTTP 403 from this machine)",
+    "url": "",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 49,
+  "n_participants_basis": "METADATA",
+  "n_sessions": 1,
+  "n_observations": "49 participants x 12 videos (2 pupil state x 2 embodiment x 3 appearance), within-subject",
+  "n_features": "6 social-evaluation items (7-point) + baseline-corrected pupil diameter",
+  "attraction": {
+   "present": "unclear",
+   "types": [],
+   "instrument": "six social-evaluation items, content not listed in metadata",
+   "item_level": "unclear",
+   "construct_validity": "unknown until item wording is read"
+  },
+  "physiological": [
+   {
+    "signal": "pupil diameter (observer)",
+    "sampling_rate_hz": "",
+    "device": "Tobii Pro Nano"
+   }
+  ],
+  "emotional": [
+   "social evaluation ratings (7-point)"
+  ],
+  "behavioral": [
+   "eye tracking (Tobii Pro Nano)"
+  ],
+  "individual": [],
+  "robot": [
+   "humanoid robot vs human agent videos; child / adult male / adult female appearance; dynamic vs static pupil"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not verified",
+  "total_size_bytes": 568953058,
+  "version": "v4",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Metadata reports subjective and pupil responses dissociate (discordance-relevant).",
+  "leakage_risks": "Within-subject repeated stimuli.",
+  "cross_dataset_compatibility": "Eye-tracking/pupil comparator.",
+  "storage_compute": "~569 MB (likely includes stimulus videos).",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.6084/m9.figshare.32769570.v4",
+   "https://api.datacite.org/dois/10.6084/m9.figshare.32769570.v1"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Pupil + subjective ratings on same participants; attraction presence unclear (items not listed). Upgrade to B only if an item explicitly rates attractiveness.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Discordance between social evaluation and pupil response reported in metadata; attraction unverified."
+  },
+  "exclusion_reason": "",
+  "notes": "Priority for item-level check via browser (figshare blocked here)."
+ },
+ {
+  "dataset_id": "DS102",
+  "name": "Szczuka & Kramer 2019 - Gaze behavior toward women and gynoid robots (Frontiers Data Sheet 1)",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://figshare.com/articles/dataset/Data_Sheet_1_There_s_More_to_Humanity_Than_Meets_the_Eye_Differences_in_Gaze_Behavior_Toward_Women_and_Gynoid_Robots_ZIP/8033582/1",
+  "download_files": [
+   {
+    "name": "Data_Sheet_1.ZIP",
+    "url": "https://figshare.com/articles/dataset/8033582/1",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.3389/fpsyg.2019.00693",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": 45,
+  "n_participants_basis": "PAPER",
+  "n_sessions": 1,
+  "n_observations": "45 participants (15 heterosexual men, 12 homosexual men, 18 heterosexual women) x 6 relevant stimuli (women, human-like gynoid, machine-like gynoid) among 21 pictures",
+  "n_features": "AOI dwell times (chest, pelvic regions etc.), appearance-appeal rating, NARS, anthropomorphism tendency",
+  "attraction": {
+   "present": "unclear",
+   "types": [
+    "physical",
+    "attractiveness"
+   ],
+   "instrument": "single item 'I find the appearance of the [woman][robot] to be appealing' (5-point); authors analyse it as physical-attractiveness evaluation",
+   "item_level": "unclear",
+   "construct_validity": "Single non-validated item worded as 'appealing', not 'attractive'; borderline under the construct rule."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "eye tracking dwell time per AOI (SMI RED 500, 250 Hz)"
+  ],
+  "individual": [
+   "gender",
+   "sexual orientation",
+   "NARS",
+   "individual tendency to anthropomorphize"
+  ],
+  "robot": [
+   "human-like gynoid robot images",
+   "machine-like gynoid robot images",
+   "women (human comparator)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "ZIP supplement (contents not verified)",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0 (Frontiers supplement; to verify)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Small N; still images only; sexualised stimulus context; supplement contents (raw vs aggregated) unverified.",
+  "leakage_risks": "Repeated stimuli within participant.",
+  "cross_dataset_compatibility": "Eye-tracking + appearance rating; robot images not interactive.",
+  "storage_compute": "small (supplement).",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.00693/full"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Provisional B: appearance-appeal (physical attractiveness) rating + eye tracking on same participants (paper methods). Downgrade to D if the item is judged not to be attraction, or to X if the supplement lacks participant-level data.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Only physical-appearance dimension; single item; N=45."
+  },
+  "exclusion_reason": "",
+  "notes": "Figshare blocked (403) from this machine; supplement not opened. Paper says data analysis details are in Supplementary Data Sheet 1."
+ },
+ {
+  "dataset_id": "DS103",
+  "name": "Lonely young adults' perception of interactive technologies with varying human-likeness (NAO vs Alexa)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/nzs5v/",
+  "download_files": [
+   {
+    "name": "MA-Study_Dataset_20240311.sav",
+    "url": "https://osf.io/download/6aw3h/",
+    "size_bytes": 27443,
+    "md5": ""
+   },
+   {
+    "name": "MA-Study_Questionnaire_EN.pdf",
+    "url": "https://osf.io/download/k8xp6/",
+    "size_bytes": 323257,
+    "md5": ""
+   },
+   {
+    "name": "MA-Study_Script_EN.pdf",
+    "url": "https://osf.io/download/rmk5p/",
+    "size_bytes": 149720,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 101,
+  "n_participants_basis": "METADATA",
+  "n_sessions": 1,
+  "n_observations": "101 participants, 2x2 between (robot NAO vs voice assistant; human-like vs machine-like communication)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Project text mentions 'social attractiveness', but questionnaire uses Burgoon & Walther (1990) Evaluation subscale (liking/desirability/enjoyment) and sociability/competence",
+   "item_level": true,
+   "construct_validity": "Evaluation/liking, not an attraction scale under the construct rule."
+  },
+  "physiological": [],
+  "emotional": [
+   "state loneliness",
+   "evaluation (liking/enjoyment)",
+   "psychological safety"
+  ],
+  "behavioral": [],
+  "individual": [
+   "UCLA loneliness",
+   "SELSA social loneliness",
+   "technical affinity",
+   "rejection sensitivity"
+  ],
+  "robot": [
+   "NAO vs Alexa; human-like vs machine-like communication style"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "SPSS .sav + PDFs",
+  "total_size_bytes": 500420,
+  "version": "",
+  "license": "none stated on OSF node",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/nodes/nzs5v/",
+   "https://osf.io/download/k8xp6/"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Questionnaire-only; no physiological/behavioural data; no explicit attraction instrument after reading the questionnaire.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Not eligible."
+  },
+  "exclusion_reason": "No attraction instrument (liking only) and no physiological/behavioural modality.",
+  "notes": "Questionnaire PDF downloaded as codebook (323,257 B) via dataset_download.py."
+ },
+ {
+  "dataset_id": "DS104",
+  "name": "Uncanny Valley Effect: Electrophysiological Measures - EEG data (robot faces)",
+  "repository": "Dataverse",
+  "dataset_doi": "10.7910/DVN/ZTCWPG",
+  "landing_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZTCWPG",
+  "download_files": [
+   {
+    "name": "153 files (EEG + per-participant behavioural csv); see Dataverse file list",
+    "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZTCWPG",
+    "size_bytes": 56039519893,
+    "md5": ""
+   },
+   {
+    "name": "README_analysis.txt (OSF pf3j7)",
+    "url": "https://osf.io/download/n3b82/",
+    "size_bytes": 2744,
+    "md5": ""
+   },
+   {
+    "name": "data_for_polyreg.csv (OSF pf3j7)",
+    "url": "https://osf.io/download/m72qc/",
+    "size_bytes": 958383,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1080/10447318.2026.2621278",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 38,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "38 participants x robot-face images in viewing, likability and humanness blocks (9 blocks)",
+  "n_features": "EEG (ERP/band power); per-trial likability and humanness ratings + RT; normative humanness/likability",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "likability and humanness slider ratings",
+   "item_level": true,
+   "construct_validity": "Likability is not attraction (construct rule)."
+  },
+  "physiological": [
+   {
+    "signal": "EEG",
+    "sampling_rate_hz": "",
+    "device": "not reported in metadata"
+   }
+  ],
+  "emotional": [
+   "likability rating per face"
+  ],
+  "behavioral": [
+   "rating RT"
+  ],
+  "individual": [
+   "gender",
+   "age"
+  ],
+  "robot": [
+   "robot face images varying in human-likeness (stimuli on OSF pf3j7)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": false,
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "EEG raw files + csv",
+  "total_size_bytes": 56039519893,
+  "version": "1.1",
+  "license": "CC-BY-NC-ND-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Trial-level ratings paired with EEG on same participants; good for likability-vs-EEG discordance.",
+  "leakage_risks": "Repeated faces across participants; group by participant and stimulus.",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "~56 GB raw EEG.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.7910/dvn/ztcwpg",
+   "https://osf.io/pf3j7/",
+   "https://osf.io/download/n3b82/"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "README downloaded (2,744 B)."
+ },
+ {
+  "dataset_id": "DS105",
+  "name": "EEG Study of the Uncanny Valley Phenomenon - BIDS Dataset (ITU Brain Lab)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.14864612",
+  "landing_url": "https://zenodo.org/records/14864612",
+  "download_files": [
+   {
+    "name": "uv_dataset.zip",
+    "url": "https://zenodo.org/api/records/14864612/files/uv_dataset.zip/content",
+    "size_bytes": 824167009,
+    "md5": "ad0745eaea6f7101ebdef7c323594742"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG (BIDS)",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "virtual/artificial faces along human-likeness (inferred from title; verify)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "BIDS zip",
+  "total_size_bytes": 824167009,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.14864612",
+   "https://github.com/itubrainlab/uncanny-valley-eeg-study-full-analysis"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Description empty; contents unverified.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Analysis scripts in GitHub itubrainlab/uncanny-valley-eeg-study-full-analysis."
+ },
+ {
+  "dataset_id": "DS106",
+  "name": "Investigating the Uncanny Valley Through Temporal Dynamics of Neural Responses to Virtual Characters (EEG)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.7948049",
+  "landing_url": "https://zenodo.org/records/7948049",
+  "download_files": [
+   {
+    "name": "Raw.zip",
+    "url": "https://zenodo.org/api/records/7948049/files/Raw.zip/content",
+    "size_bytes": 456478456,
+    "md5": "98d31918d19478af3434503d3df249fa"
+   },
+   {
+    "name": "Scratch.zip",
+    "url": "https://zenodo.org/api/records/7948049/files/Scratch.zip/content",
+    "size_bytes": 770479474,
+    "md5": "30a38a1fd64b4d32307c13ff5680399f"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2023,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "virtual characters (IEEE CoG 2023)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "zip",
+  "total_size_bytes": 1226957930,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.7948049",
+   "https://github.com/itubrainlab/uncanny-face-eeg"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Virtual-character (not robot) stimuli; possibly overlaps DS105 lab; do not join participants."
+ },
+ {
+  "dataset_id": "DS107",
+  "name": "Wheeled Humanoid Robot Form Kansei Design - EEG-informed affective adjustment (ratings, eye-tracking AOI, ERP)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.24710741",
+  "landing_url": "https://zenodo.org/records/24710741",
+  "download_files": [
+   {
+    "name": "Research_Data_20261130.zip",
+    "url": "https://zenodo.org/api/records/24710741/files/Research_Data_20261130.zip/content",
+    "size_bytes": 136058,
+    "md5": "bbb0c2c8dd6e73e6e05cb8b727f33bee"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "Kansei ratings 38 participants x 63 robot samples; design evaluation 33; eye-tracking 23 valid (345 trials); ERP 12 (2,268 values); overlap between subsets not reported",
+  "n_features": "5 Kansei dimensions (Friendly, Human-like, Minimal, Refined, Stable); AOI metrics; P200/P300/N400 amplitudes",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG ERP amplitudes (extracted)",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "Kansei ratings (Friendly etc.)"
+  ],
+  "behavioral": [
+   "eye-tracking AOI metrics"
+  ],
+  "individual": [],
+  "robot": [
+   "63 wheeled humanoid robot form samples (images)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "6 xlsx in zip",
+  "total_size_bytes": 136058,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Aggregated features only (no continuous EEG/gaze).",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.24710741",
+   "https://doi.org/10.6084/m9.figshare.35157043"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Aesthetic/Kansei ratings are not attraction.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Mirror on figshare 10.6084/m9.figshare.35157043."
+ },
+ {
+  "dataset_id": "DS108",
+  "name": "OpenNeuro ds001740 - Brain activity during reciprocal social interaction with conversational robot control (Convers)",
+  "repository": "OpenNeuro",
+  "dataset_doi": "10.18112/openneuro.ds001740.v2.2.0",
+  "landing_url": "https://openneuro.org/datasets/ds001740/versions/2.2.0",
+  "download_files": [
+   {
+    "name": "BIDS dataset (1,187 files): func bold + recording-cardiac/respiratory physio.tsv.gz + events.tsv; sourcedata EyeLink .edf, PULS/RESP logs, conversation .avi/.wav",
+    "url": "https://openneuro.org/datasets/ds001740/versions/2.2.0",
+    "size_bytes": 24953593282,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1098/rstb.2018.0033",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": 25,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "4 fMRI runs per participant",
+  "n_observations": "25 participants (+2 pilots) x 4 runs x conversations with human vs robot",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "fMRI BOLD",
+    "sampling_rate_hz": "",
+    "device": "3T MRI"
+   },
+   {
+    "signal": "cardiac pulse (PPG)",
+    "sampling_rate_hz": "",
+    "device": "scanner physio"
+   },
+   {
+    "signal": "respiration",
+    "sampling_rate_hz": "",
+    "device": "scanner physio"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "EyeLink eye tracking (.edf in sourcedata)",
+   "conversation audio/video (raw media)"
+  ],
+  "individual": [
+   "sex",
+   "age"
+  ],
+  "robot": [
+   "conversational robot (retro-projected face) vs human interlocutor"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "BIDS (NIfTI, TSV, EDF, AVI/WAV)",
+  "total_size_bytes": 24953593282,
+  "version": "2.2.0",
+  "license": "CC0 (OpenNeuro default; License field empty in dataset_description.json)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Physio and eye tracking present on same participants; no post-interaction attraction ratings found in BIDS metadata.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "~25 GB; physio/eye-tracking subset small.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://openneuro.org/crn/graphql (dataset ds001740 snapshot 2.2.0 file tree)"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Year 2019 inside window. Raw audio/video present: do not download. participants.tsv/participants.json (<1 KB) read from OpenNeuro S3 to stdout, not stored."
+ },
+ {
+  "dataset_id": "DS109",
+  "name": "Anchored in Appearance: Facial EMG responses to robots (Study 1 h8kd9, Study 2 7scbx)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/7scbx/",
+  "download_files": [
+   {
+    "name": "OSF storage 7scbx (86 items, mostly robot images/videos; data/ folder listed empty)",
+    "url": "https://osf.io/7scbx/files/osfstorage",
+    "size_bytes": 411680643,
+    "md5": ""
+   },
+   {
+    "name": "OSF storage h8kd9 (36 items; Analysis csv summaries; Data/ folder listed empty)",
+    "url": "https://osf.io/h8kd9/files/osfstorage",
+    "size_bytes": 36401928,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "facial EMG corrugator & zygomaticus",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "valence and arousal ratings after each stimulus",
+   "uncanniness ratings (Study 2)"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "android / humanoid / machine-like; friendly vs scary designed affect (Study 1)",
+   "24 robots across human-likeness, still + social/neutral videos (Study 2)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "csv summaries, docx, images, videos",
+  "total_size_bytes": 448082571,
+  "version": "",
+  "license": "CC-BY-4.0 (7scbx); none stated (h8kd9)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Participant-level data not visible in public listing on 2026-12-16 (data folders empty); only model summaries.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/nodes/7scbx/",
+   "https://api.osf.io/v2/nodes/h8kd9/",
+   "https://osf.io/download/qymzx/"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Data availability partial (summaries only).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Manuscript in preparation; README downloaded (1,628 B)."
+ },
+ {
+  "dataset_id": "DS110",
+  "name": "Human-likeness and Robots - sympathy/threat ratings and facial EMG (The Robots are Coming!)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/eu9p7/",
+  "download_files": [
+   {
+    "name": "Study 2 Data Files/EMG Data .xlsx",
+    "url": "https://osf.io/download/73vsd/",
+    "size_bytes": 1446483,
+    "md5": ""
+   },
+   {
+    "name": "Study 2 Data Files/Ratings Data.sav",
+    "url": "https://osf.io/download/axztw/",
+    "size_bytes": 38108,
+    "md5": ""
+   },
+   {
+    "name": "Study 1 Data File/Study one data.sav",
+    "url": "https://osf.io/download/uvxjh/",
+    "size_bytes": 34738,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2018,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "facial EMG (empathic responses)",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "sympathy for robot",
+   "perceived threat"
+  ],
+  "behavioral": [],
+  "individual": [
+   "robot attitudes questionnaire",
+   "demographics"
+  ],
+  "robot": [
+   "robot images varying in human-likeness depicted in sad scenarios"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "xlsx, sav, docs, mp3 stimuli",
+  "total_size_bytes": 18276015,
+  "version": "",
+  "license": "none stated (child 4kfr9: CC-BY-4.0)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/nodes/eu9p7/"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Study 1 (online) and Study 2 (lab EMG) are different samples."
+ },
+ {
+  "dataset_id": "DS111",
+  "name": "Uncanny valley and hierarchy of facial features along human-likeness continua: eye-tracking (avatar-human morphs)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/eqx7w/",
+  "download_files": [
+   {
+    "name": "Raw valid datafIles.zip",
+    "url": "https://osf.io/download/5hcn9/",
+    "size_bytes": 14661329,
+    "md5": ""
+   },
+   {
+    "name": "UncannyValley_ParticipantsData.xlsx",
+    "url": "https://osf.io/download/c586w/",
+    "size_bytes": 895517,
+    "md5": ""
+   },
+   {
+    "name": "UncannyValley_StatsReady.xlsx",
+    "url": "https://osf.io/download/jfmcr/",
+    "size_bytes": 170341,
+    "md5": ""
+   },
+   {
+    "name": "DataFiles read-me.txt",
+    "url": "https://osf.io/download/7qstm/",
+    "size_bytes": 2240,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2020,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "raw pupil diameter (arbitrary units)",
+    "sampling_rate_hz": "",
+    "device": "eye tracker (not named in read-me)"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "gaze position per trial",
+   "AOI dwell (eyes/nose/mouth)",
+   "categorisation response & RT"
+  ],
+  "individual": [
+   "age",
+   "gender",
+   "BAI",
+   "BDI"
+  ],
+  "robot": [
+   "avatar-human face morphs (no robot)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "MATLAB .mat per participant, xlsx",
+  "total_size_bytes": 26672170,
+  "version": "",
+  "license": "none stated",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/nodes/eqx7w/",
+   "https://osf.io/download/7qstm/"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Contextual comparator: uncanny-valley eye tracking on virtual faces, no robot and no attraction label.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Comparator for gaze/pupil processing of human-likeness."
+  },
+  "exclusion_reason": "",
+  "notes": "Read-me downloaded (2,240 B)."
+ },
+ {
+  "dataset_id": "DS112",
+  "name": "Community Embedded Robotics: Multimodal Dataset on Perceived Safety during Indoor Mobile Robot Encounters",
+  "repository": "Dataverse",
+  "dataset_doi": "10.18738/T8/FT9VYS",
+  "landing_url": "https://dataverse.tdl.org/dataset.xhtml?persistentId=doi:10.18738/T8/FT9VYS",
+  "download_files": [
+   {
+    "name": "264 files (XDF synchronized sensor files, HRV/EDA features, Data-Dictionary.pdf, focus-group results)",
+    "url": "https://dataverse.tdl.org/dataset.xhtml?persistentId=doi:10.18738/T8/FT9VYS",
+    "size_bytes": 9299291051,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1109/RO-MAN60168.2024.10731445",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 24,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EDA",
+    "sampling_rate_hz": "",
+    "device": "wearable"
+   },
+   {
+    "signal": "ECG",
+    "sampling_rate_hz": "",
+    "device": "wearable"
+   },
+   {
+    "signal": "PPG",
+    "sampling_rate_hz": "",
+    "device": "wearable"
+   },
+   {
+    "signal": "SCG",
+    "sampling_rate_hz": "",
+    "device": "wearable"
+   }
+  ],
+  "emotional": [
+   "perceived safety / comfort questionnaires"
+  ],
+  "behavioral": [
+   "robot pose (proximity derivable)",
+   "microphone"
+  ],
+  "individual": [],
+  "robot": [
+   "two mobile robots, varied encounter conditions"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "XDF, csv, pdf",
+  "total_size_bytes": 9299291051,
+  "version": "2.1",
+  "license": "CC0-1.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.18738/t8/ft9vys"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Microphone audio in XDF: avoid raw audio."
+ },
+ {
+  "dataset_id": "DS113",
+  "name": "RITHM: Robotic Inductive Tasks to monitor Human Mental state",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.18385846",
+  "landing_url": "https://zenodo.org/records/18385846",
+  "download_files": [
+   {
+    "name": "RITHM.zip",
+    "url": "https://zenodo.org/api/records/18385846/files/RITHM.zip/content",
+    "size_bytes": 18289401648,
+    "md5": "3a7f257908f5c7cc0b3710ba3b22593f"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 30,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "2 sessions x 2 tasks",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG",
+    "sampling_rate_hz": "",
+    "device": "LSL"
+   },
+   {
+    "signal": "ECG",
+    "sampling_rate_hz": "",
+    "device": "LSL"
+   },
+   {
+    "signal": "EDA",
+    "sampling_rate_hz": "",
+    "device": "LSL"
+   },
+   {
+    "signal": "PPG",
+    "sampling_rate_hz": "",
+    "device": "LSL"
+   }
+  ],
+  "emotional": [
+   "subjective mental effort ratings"
+  ],
+  "behavioral": [
+   "response times",
+   "accuracy"
+  ],
+  "individual": [],
+  "robot": [
+   "robot interaction tasks"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "BIDS (EDF, TSV)",
+  "total_size_bytes": 18289401648,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.18385846"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Also on NEMAR (10.82901/nemar.nm001412)."
+ },
+ {
+  "dataset_id": "DS114",
+  "name": "Physio-HRC 1.0: Multimodal dataset on cognitive load and trust across HRC scenarios",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.19040257",
+  "landing_url": "https://zenodo.org/records/19040257",
+  "download_files": [
+   {
+    "name": "PhysioHRC_1.0.zip",
+    "url": "https://zenodo.org/api/records/19040257/files/PhysioHRC_1.0.zip/content",
+    "size_bytes": 45732484,
+    "md5": "edeec6ca02e06e3e2a05dd636f443ff7"
+   }
+  ],
+  "linked_publication_doi": "10.1109/IROS60139.2025.11245894",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 112,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "112 participants across 4-5 experiments (sub-sample sizes listed in metadata)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "GSR",
+    "sampling_rate_hz": 128,
+    "device": "Shimmer3 GSR+"
+   },
+   {
+    "signal": "PPG",
+    "sampling_rate_hz": 128,
+    "device": "Shimmer3 GSR+"
+   },
+   {
+    "signal": "facial thermal ROIs",
+    "sampling_rate_hz": "",
+    "device": "Optris PI 640i"
+   }
+  ],
+  "emotional": [
+   "NASA-TLX",
+   "Trust Perception Scale-HRI"
+  ],
+  "behavioral": [
+   "eye-blink (MediaPipe ~10 Hz)",
+   "task performance"
+  ],
+  "individual": [],
+  "robot": [
+   "UR5 on Husky",
+   "Franka Panda teleoperation",
+   "Unitree Go2 (simulated)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "zip (README, json metadata)",
+  "total_size_bytes": 45732484,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.19040257"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Teleoperation (not social) HRI; check overlap of participants across experiments before pooling."
+ },
+ {
+  "dataset_id": "DS115",
+  "name": "CoStress: Multimodal dataset for stress detection in collaborative physical HRI",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.24935687",
+  "landing_url": "https://zenodo.org/records/24935687",
+  "download_files": [
+   {
+    "name": "files restricted (not listed)",
+    "url": "",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 20,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "heart rate",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   },
+   {
+    "signal": "respiration",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   },
+   {
+    "signal": "GSR",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "SUDS stress",
+   "NASA-TLX"
+  ],
+  "behavioral": [
+   "end-effector kinematics",
+   "interaction forces"
+  ],
+  "individual": [],
+  "robot": [
+   "end-effector rehabilitation-type robot; stiffness/assistance levels"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0 (metadata)",
+  "access": "RESTRICTED",
+  "access_contact": "Zenodo 'Request access' button on record",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://zenodo.org/api/records/24935687"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Access restricted.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Concept DOI 10.5281/zenodo.20523404."
+ },
+ {
+  "dataset_id": "DS116",
+  "name": "Impact of robotic kinematic variables on user experience: performance, physiological response and user perception (assembly)",
+  "repository": "Mendeley",
+  "dataset_doi": "10.17632/yskpsxc9sk.1",
+  "landing_url": "https://data.mendeley.com/datasets/yskpsxc9sk/1",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 20,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "2 conditions (Slow/Fast) counterbalanced",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG-derived indices (valence, workload, engagement...)",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   },
+   {
+    "signal": "GSR/EDA-derived activation/impact",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "UEQ-S pragmatic/hedonic quality",
+   "reliability, controllability, usefulness"
+  ],
+  "behavioral": [
+   "task time",
+   "errors"
+  ],
+  "individual": [
+   "gender",
+   "age",
+   "robot experience"
+  ],
+  "robot": [
+   "KUKA LBR iiwa 14 R820, slow vs fast"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "xlsx + pdf questionnaire",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.17632/yskpsxc9sk.1"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS117",
+  "name": "HRI with unimodal and multimodal interfaces: performance, physiological response and user perception (disassembly)",
+  "repository": "University",
+  "dataset_doi": "10.48764/tcdx-wg96",
+  "landing_url": "https://hdl.handle.net/20.500.11984/6952",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "physiological response (type not in metadata)",
+    "sampling_rate_hz": "",
+    "device": ""
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "collaborative robot; visual-only vs visual+voice interface"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "(c) Mondragon Goi Eskola Politeknikoa (terms unclear)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.48764/tcdx-wg96"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Same group as DS116; licence unclear."
+ },
+ {
+  "dataset_id": "DS118",
+  "name": "Cognitive Fatigue Assessment Using Physiological Sensors during HRI for Activities of Daily Living",
+  "repository": "IEEE DataPort",
+  "dataset_doi": "10.21227/zdfm-kp95",
+  "landing_url": "https://ieee-dataport.org/documents/cognitive-fatigue-assessment-using-physiological-sensors-during-human-robot-interaction",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 16,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "up to 3 visits",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "ECG",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   },
+   {
+    "signal": "EDA",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "self-reported cognitive fatigue"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "assistive robot, meal preparation / getting ready"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "REGISTRATION",
+  "access_contact": "IEEE DataPort account login",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.21227/zdfm-kp95"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS119",
+  "name": "Human vs robot assistance on cognitive load in younger and older adults (salivary cortisol, NASA-TLX, TMT)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.18895458",
+  "landing_url": "https://zenodo.org/records/18895458",
+  "download_files": [
+   {
+    "name": "DATASETS.xlsx",
+    "url": "https://zenodo.org/api/records/18895458/files/DATASETS.xlsx/content",
+    "size_bytes": 53227,
+    "md5": "e94e5e730045ddebae2e1da5d6145fad"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "7 conditions (baseline, 3 robot, 3 human)",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "salivary cortisol (pre/post)",
+    "sampling_rate_hz": "",
+    "device": "assay"
+   }
+  ],
+  "emotional": [
+   "NASA-TLX"
+  ],
+  "behavioral": [
+   "Trail Making accuracy and completion time"
+  ],
+  "individual": [
+   "age group"
+  ],
+  "robot": [
+   "robot assistant vs human assistant"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "xlsx",
+  "total_size_bytes": 53227,
+  "version": "Version1",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.18895458"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS120",
+  "name": "Effects of robot errors in HRC: error type and system acknowledgement (HRV, questionnaires, performance)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.24245472",
+  "landing_url": "https://zenodo.org/records/24245472",
+  "download_files": [
+   {
+    "name": "HRV_Master.xlsx",
+    "url": "https://zenodo.org/api/records/24245472/files/HRV_Master.xlsx/content",
+    "size_bytes": 315289,
+    "md5": "f720c4119ad87696b2b1c4bcd2cb7b3d"
+   },
+   {
+    "name": "04_Questionnaire_Statistical_Analysis.xlsx",
+    "url": "https://zenodo.org/api/records/24245472/files/04_Questionnaire_Statistical_Analysis.xlsx/content",
+    "size_bytes": 12112,
+    "md5": "996c07ef052d5fafa63d4cdef366ed96"
+   },
+   {
+    "name": "+ python scripts (file list truncated)",
+    "url": "https://zenodo.org/api/records/24245472/files",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "HRV",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "subjective responses (questionnaire)"
+  ],
+  "behavioral": [
+   "task performance"
+  ],
+  "individual": [],
+  "robot": [
+   "collaborative robot; error type x acknowledgement; turn-taking vs synchronous"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "xlsx + py",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.24245472",
+   "https://zenodo.org/api/records/24245472/files"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS121",
+  "name": "Benchmark EEG data set for trust assessment in interactions with social robots (EZ-robot)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.12754929",
+  "landing_url": "https://zenodo.org/records/12754929",
+  "download_files": [
+   {
+    "name": "EEG data_RETRO.zip",
+    "url": "https://zenodo.org/api/records/12754929/files/EEG%20data_RETRO.zip/content",
+    "size_bytes": 148543036,
+    "md5": "239a8c0756792c32810d56a46140c876"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 21,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "21 participants; 3,651,124 samples/sensor total (~173,863 per participant) at 128 Hz",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG 14 ch",
+    "sampling_rate_hz": 128,
+    "device": "Emotiv"
+   }
+  ],
+  "emotional": [
+   "trust score per phase"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "small humanoid EZ-robot, gestural vs verbal word explanations"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "csv in zip + details.xlsx",
+  "total_size_bytes": 148543036,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.12754929"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS122",
+  "name": "GAZELOAD: multimodal eye-tracking dataset for mental workload in industrial HRC",
+  "repository": "Mendeley",
+  "dataset_doi": "10.17632/9smd7nbtwc.1",
+  "landing_url": "https://data.mendeley.com/datasets/9smd7nbtwc/1",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 26,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "26 participants; features in 250 ms windows",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "pupil diameter",
+    "sampling_rate_hz": "",
+    "device": "Meta ARIA Gen-1"
+   }
+  ],
+  "emotional": [
+   "self-reported mental workload 1-10"
+  ],
+  "behavioral": [
+   "fixations, saccades, gaze vectors, gaze transition entropy"
+  ],
+  "individual": [],
+  "robot": [
+   "UR5e and Franka Emika Panda cobots; induced faults"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "CSV per participant",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "250 ms windows: never split windows of one participant across folds.",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.17632/9smd7nbtwc.1"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS123",
+  "name": "Group-based PARO robot intervention: cognitive function, autonomic nervous system (HRV) and well-being in older adults with mild dementia",
+  "repository": "Mendeley",
+  "dataset_doi": "10.17632/ffkkktjr2c.6",
+  "landing_url": "https://data.mendeley.com/datasets/ffkkktjr2c/6",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2023,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "HRV raw data",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "GDS-SF depression",
+   "UCLA-3 loneliness",
+   "WEMWBS"
+  ],
+  "behavioral": [],
+  "individual": [
+   "MMSE cognition"
+  ],
+  "robot": [
+   "PARO seal robot vs control group"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0 (embargo ended 2023-08-20)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.17632/ffkkktjr2c.6"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Clinical older-adult population; intervention-level design."
+ },
+ {
+  "dataset_id": "DS124",
+  "name": "UE-HRI: user engagement in spontaneous HRI with Pepper",
+  "repository": "University",
+  "dataset_doi": "",
+  "landing_url": "https://adasp.telecom-paris.fr/resources/2017-05-18-ue-hri/",
+  "download_files": [],
+  "linked_publication_doi": "10.1145/3136755.3136814",
+  "year_published": 2017,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "engagement-decrease annotations",
+   "user feedback via Pepper touch screen"
+  ],
+  "individual": [],
+  "robot": [
+   "Pepper"
+  ],
+  "raw_media_only": true,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "ROS bag files (microphone array, cameras, depth, sonar, laser)",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "UE-HRI terms: non-commercial research only, no redistribution",
+  "access": "REGISTRATION",
+  "access_contact": "Registration form on ADASP page (Telecom Paris)",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://adasp.telecom-paris.fr/resources/2017-05-18-ue-hri/",
+   "https://s2a.telecom-paris.fr/rc/datasets/ue-hri/Copyright.pdf"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Responses only as raw sensor/audio/video streams plus engagement annotations; no physiology, no attraction.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Not eligible."
+  },
+  "exclusion_reason": "raw_media_only; no attraction label.",
+  "notes": "N not stated on landing page (not reported here)."
+ },
+ {
+  "dataset_id": "DS125",
+  "name": "PInSoRo dataset - anonymized version (child-child and child-robot free play)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.3248670",
+  "landing_url": "https://zenodo.org/records/3248670",
+  "download_files": [
+   {
+    "name": "pinsoro.zip",
+    "url": "https://zenodo.org/api/records/3248670/files/pinsoro.zip/content",
+    "size_bytes": 7168074647,
+    "md5": "83147a9538a25b77089d4abfe56b31c9"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2018,
+  "collection_period": "not reported",
+  "n_participants_independent": 120,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "120 children, 45h+ recordings (child-child and child-robot conditions)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "skeleton / facial landmarks / gaze estimates (anonymised features)",
+   "social behaviour annotations",
+   "sandbox interaction logs"
+  ],
+  "individual": [
+   "age",
+   "gender"
+  ],
+  "robot": [
+   "child-robot condition (robot partner)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "zip (CSV/ROS-derived features); raw video no longer distributed",
+  "total_size_bytes": 7168074647,
+  "version": "",
+  "license": "CC-BY-SA-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://freeplay-sandbox.github.io/get-dataset",
+   "https://zenodo.org/api/records/3248670/files"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Children; behaviour only.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Full dataset with video withdrawn (2024 ethics policy)."
+ },
+ {
+  "dataset_id": "DS126",
+  "name": "Becoming Human: anthropomorphism and authenticity influence romantic attractiveness of chat agents (supplement)",
+  "repository": "Figshare",
+  "dataset_doi": "10.6084/m9.figshare.28776406",
+  "landing_url": "https://tandf.figshare.com/articles/dataset/28776406",
+  "download_files": [
+   {
+    "name": "(file list not retrieved; figshare 403)",
+    "url": "",
+    "size_bytes": 898827,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1080/10447318.2025.2481211",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic"
+   ],
+   "instrument": "romantic attractiveness of virtual (chat) agents (instrument wording not verified)",
+   "item_level": "unclear",
+   "construct_validity": "Explicit romantic-attractiveness construct per metadata; scale details unverified."
+  },
+  "physiological": [],
+  "emotional": [
+   "perceived authenticity",
+   "perceived anthropomorphism"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "text-based social chatbots (non-embodied)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": 898827,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.6084/m9.figshare.28776406.v1"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Attraction-specific (romantic attractiveness) survey only; no physiological/behavioural data; non-embodied agent.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "PARTIAL",
+   "N06": "PARTIAL",
+   "note": "Romantic attraction to agents; survey only."
+  },
+  "exclusion_reason": "",
+  "notes": "Supplement content (raw data vs materials) unverified."
+ },
+ {
+  "dataset_id": "DS127",
+  "name": "Ostracism at the workplace: need-threat and efforts to enhance attractiveness to human and robot coworkers",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/gfmhc/",
+  "download_files": [
+   {
+    "name": "Data/RoboManufacturing_Data.sav",
+    "url": "https://osf.io/download/bdsfy/",
+    "size_bytes": 227812,
+    "md5": ""
+   },
+   {
+    "name": "Data/RoboManufacturing_Data.xlsx",
+    "url": "https://osf.io/download/56hw2/",
+    "size_bytes": 75749,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 117,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "participants' compensatory efforts to make THEMSELVES attractive to the coworker; likability ratings of agent",
+   "item_level": "unclear",
+   "construct_validity": "Not attraction toward the robot."
+  },
+  "physiological": [],
+  "emotional": [
+   "need satisfaction/threat"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "human vs humanoid robot vs industrial robot coworker (vignette)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "sav, xlsx, spss syntax",
+  "total_size_bytes": 15226739,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/nodes/gfmhc/"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Vignette survey; no physiology/behaviour; 'attractiveness' refers to participant self-presentation, not attraction to robot.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Not eligible."
+  },
+  "exclusion_reason": "Construct mismatch and no response modality.",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS128",
+  "name": "Artificial is the new sexy? Speaker's character in VR environments on attractiveness (McCroskey & McCain) - preregistration",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/a4de3/",
+  "download_files": [
+   {
+    "name": "gpower.png",
+    "url": "https://osf.io/download/d3r75/",
+    "size_bytes": 43854,
+    "md5": ""
+   },
+   {
+    "name": "chart mgr(1).png",
+    "url": "https://osf.io/download/4bqde/",
+    "size_bytes": 90342,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2023,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "social",
+    "physical",
+    "task"
+   ],
+   "instrument": "McCroskey & McCain (1974) three-dimensional interpersonal attraction scale (planned)",
+   "item_level": "unclear",
+   "construct_validity": "Validated attraction scale, but no data deposited."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [
+   "NARS",
+   "co-presence"
+  ],
+  "robot": [
+   "VR speaker: human-mediated vs computer-controlled character"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "No license",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/registrations/a4de3/"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Registration only (power analysis images); no response data publicly available.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Lead only: validated attraction scale in VR agent study if data are ever released."
+  },
+  "exclusion_reason": "No data available.",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS129",
+  "name": "PE-HRI: productive engagement in robot-mediated collaborative learning (JUSThink, QTrobot)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.4633092",
+  "landing_url": "https://zenodo.org/records/4633092",
+  "download_files": [
+   {
+    "name": "README.md",
+    "url": "https://zenodo.org/api/records/4633092/files/README.md/content",
+    "size_bytes": 8589,
+    "md5": "ef76e7c4c6d92ea23f9316baf6e2fa72"
+   },
+   {
+    "name": "PE-HRI_behavioral.csv",
+    "url": "https://zenodo.org/api/records/4633092/files/PE-HRI_behavioral.csv/content",
+    "size_bytes": 13008,
+    "md5": "8006f72c1f581bdd3488a76372b66786"
+   },
+   {
+    "name": "PE-HRI_learning_and_performance.csv",
+    "url": "https://zenodo.org/api/records/4633092/files/PE-HRI_learning_and_performance.csv/content",
+    "size_bytes": 2339,
+    "md5": "527144cd9d158ee9062eb685a0e23ed8"
+   }
+  ],
+  "linked_publication_doi": "10.1109/RO-MAN47096.2020.9223343",
+  "year_published": 2021,
+  "collection_period": "not reported",
+  "n_participants_independent": 68,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "34 teams of two children (team-level rows)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "team-level speech, gaze, affect, interaction-log features"
+  ],
+  "individual": [],
+  "robot": [
+   "QTrobot mediator"
+  ],
+  "raw_media_only": false,
+  "participant_id": false,
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "CSV",
+  "total_size_bytes": 23936,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Unit of analysis = team, not participant.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://zenodo.org/api/records/4633092/files"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Team-level only (individual analysis impossible).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS130",
+  "name": "REFLEX: multimodal human reactions to robotic failures and explanations",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.14590226",
+  "landing_url": "https://zenodo.org/records/14590226",
+  "download_files": [
+   {
+    "name": "Dataset.zip",
+    "url": "https://zenodo.org/api/records/14590226/files/Dataset.zip/content",
+    "size_bytes": 37219808401,
+    "md5": "334caac04f3e607ac91182dea7a03929"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 55,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "5 explanation strategies x 11 participants",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [
+   "explanation-satisfaction ratings",
+   "facial affect features (facetorch, Hume)"
+  ],
+  "behavioral": [
+   "OpenFace AUs",
+   "gaze",
+   "body pose",
+   "voice features",
+   "video (2 cams)"
+  ],
+  "individual": [],
+  "robot": [
+   "robot failures with explanation strategies C1-C3, D1-D2"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "zip (csv features + raw video)",
+  "total_size_bytes": 37219808401,
+  "version": "1.1.0",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "37 GB single zip incl. raw video: download only feature files if split later.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.14590226"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS131",
+  "name": "Implicit signals in adaptive user-aware HRI (Pepper cafeteria) multimodal dataset",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.17121106",
+  "landing_url": "https://zenodo.org/records/17121106",
+  "download_files": [
+   {
+    "name": "dataset.zip",
+    "url": "https://zenodo.org/api/records/17121106/files/dataset.zip/content",
+    "size_bytes": 724171812,
+    "md5": "3dda36f542697e6a298c0566e67e6f37"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 20,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": ">5 h interaction",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "facial landmarks, AUs, head pose (OpenFace)",
+   "body pose landmarks",
+   "dialogue transcripts"
+  ],
+  "individual": [],
+  "robot": [
+   "Pepper, different behaviour models"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "zip",
+  "total_size_bytes": 724171812,
+  "version": "",
+  "license": "CC-BY-NC-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.17121106"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS132",
+  "name": "Adaptive children-robot interaction for education (NAO, R-CASTLE multimodal readings)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.11174782",
+  "landing_url": "https://zenodo.org/records/11174782",
+  "download_files": [],
+  "linked_publication_doi": "10.1145/3395035.3425201",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "autonomous multimodal readings of children's answers (system features)",
+   "expert teleoperation labels"
+  ],
+  "individual": [],
+  "robot": [
+   "NAO"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.11174782"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Weak: system-derived readings, children.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS133",
+  "name": "Robots in pain: victim gender and humanness on emotional, evaluative and physiological responses (HRV, SCR, EMG, EEG)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/nejzu/",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "HRV",
+    "sampling_rate_hz": "",
+    "device": ""
+   },
+   {
+    "signal": "SCR",
+    "sampling_rate_hz": "",
+    "device": ""
+   },
+   {
+    "signal": "EMG",
+    "sampling_rate_hz": "",
+    "device": ""
+   },
+   {
+    "signal": "EEG",
+    "sampling_rate_hz": "",
+    "device": ""
+   }
+  ],
+  "emotional": [
+   "post-video ratings (moral patiency, help)"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "humanoid robot vs human victims in violence videos"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.osf.io/v2/nodes/nejzu/"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Project/registration with no files deposited (2026-12-16).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Not eligible."
+  },
+  "exclusion_reason": "No data available.",
+  "notes": "Watch for later data release."
+ },
+ {
+  "dataset_id": "DS134",
+  "name": "Psychophysiological responses to eye contact with a humanoid robot: impact of perceived intentionality (data)",
+  "repository": "Mendeley",
+  "dataset_doi": "10.17632/b39w832tb2",
+  "landing_url": "https://data.mendeley.com/datasets/b39w832tb2",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "psychophysiological measures (per title; e.g., SCR/HR/EMG not itemised in metadata)",
+    "sampling_rate_hz": "",
+    "device": ""
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "humanoid robot eye contact vs averted gaze; perceived intentionality manipulation"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "Excel with notes + participant info table",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.17632/b39w832tb2"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Statistical-analysis-level data (likely aggregated per participant/condition)."
+ },
+ {
+  "dataset_id": "DS135",
+  "name": "Territorial intrusiveness in mixed reality: humanoid avatar vs abstract sphere (GSR, HRV, gaze aversion, retreat)",
+  "repository": "Dataverse",
+  "dataset_doi": "10.7910/DVN/QJDINE",
+  "landing_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QJDINE",
+  "download_files": [
+   {
+    "name": "1 xlsx (trial-level)",
+    "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/QJDINE",
+    "size_bytes": 389926,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 48,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "48 participants x 18 trials (3 territory x 3 distance x 2 agent)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "phasic GSR",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   },
+   {
+    "signal": "HRV",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "perceived intrusiveness",
+   "social presence",
+   "spatial psychological ownership"
+  ],
+  "behavioral": [
+   "gaze aversion ratio",
+   "HMD retreat displacement",
+   "dual N-back errors/RT"
+  ],
+  "individual": [],
+  "robot": [
+   "virtual humanoid avatar vs abstract sphere (anthropomorphism)",
+   "interaction distance 0.4/1.0/2.5 m"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "xlsx",
+  "total_size_bytes": 389926,
+  "version": "1.0",
+  "license": "CC0-1.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.7910/dvn/qjdine"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Virtual agent rather than robot.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "SUPPORTS",
+   "N03": "PARTIAL",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Clean paired self-report/physiology/behaviour at trial level on same participants, but construct is intrusiveness, not attraction."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS136",
+  "name": "Brain-IHM: EEG of human-human vs human-machine (virtual agent) conversation perception",
+  "repository": "Other",
+  "dataset_doi": "10.23728/b2share.47aeeb85b5ff4c3cab79a5c5b7db49fa",
+  "landing_url": "https://b2share.eudat.eu/doi/10.23728/b2share.47aeeb85b5ff4c3cab79a5c5b7db49fa",
+  "download_files": [
+   {
+    "name": "158 files (BDF)",
+    "url": "https://b2share.eudat.eu/doi/10.23728/b2share.47aeeb85b5ff4c3cab79a5c5b7db49fa",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2023,
+  "collection_period": "not reported",
+  "n_participants_independent": 40,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG 64 ch + EOG",
+    "sampling_rate_hz": 2048,
+    "device": "Biosemi ActiveTwo"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "virtual-agent patient vs human patient videos; congruent vs incongruent feedback"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "BDF",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-NC-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.23728/b2share.47aeeb85b5ff4c3cab79a5c5b7db49fa"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Repository states 16.2 GB (not converted to bytes)."
+ },
+ {
+  "dataset_id": "DS137",
+  "name": "Are You Human? Perceptions and evaluations of virtual vs human Instagram influencers (EEG + behavioural)",
+  "repository": "Dataverse",
+  "dataset_doi": "10.5683/SP3/4UJ2P6",
+  "landing_url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/4UJ2P6",
+  "download_files": [
+   {
+    "name": "199 files (EEG recordings, CSV behavioural)",
+    "url": "https://borealisdata.ca/dataset.xhtml?persistentId=doi:10.5683/SP3/4UJ2P6",
+    "size_bytes": 1874902174,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "22 EEG recordings + 150 behavioural responses (Study 1) - different samples",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "EEG (ERP)",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "trust evaluations"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "virtual (CGI) influencers vs human influencers (images)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "EEG + CSV",
+  "total_size_bytes": 1874902174,
+  "version": "1.3",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5683/sp3/4uj2p6"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Contextual comparator (virtual humans, trust); attractiveness rating not documented.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Comparator only."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS138",
+  "name": "DREAM dataset: behavioural data from robot-enhanced therapy for children with ASD",
+  "repository": "University",
+  "dataset_doi": "10.5878/17p8-6k13",
+  "landing_url": "https://researchdata.se/catalogue/dataset/snd1156-1/1",
+  "download_files": [
+   {
+    "name": "DREAM zip",
+    "url": "https://researchdata.se/catalogue/dataset/snd1156-1/1",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2020,
+  "collection_period": "not reported",
+  "n_participants_independent": 61,
+  "n_participants_basis": "METADATA",
+  "n_sessions": ">3000 therapy sessions",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "3D body motion",
+   "head position/orientation",
+   "eye gaze (3D)"
+  ],
+  "individual": [
+   "age",
+   "gender",
+   "ADOS diagnosis"
+  ],
+  "robot": [
+   "NAO robot (RET) vs therapist-only control"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "JSON/zip",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC-BY-NC-SA-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5878/17p8-6k13"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Clinical child population.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Repository lists 3.04 GiB."
+ },
+ {
+  "dataset_id": "DS139",
+  "name": "Controlling Social Stress in Virtual Reality Environments (virtual character dialogues; HR, SUD)",
+  "repository": "University",
+  "dataset_doi": "10.4121/uuid:030f90e6-c126-4bdd-81b4-eb65ddd6f2bc",
+  "landing_url": "https://data.4tu.nl/articles/_/12674957/1",
+  "download_files": [],
+  "linked_publication_doi": "10.1371/journal.pone.0092804",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": 40,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "Study 1: 16 participants x 3 scenarios (neutral, blind date, job interview); Study 2: 24 participants x 8 dialogue conditions (separate samples)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "heart rate",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [
+   "SUD anxiety"
+  ],
+  "behavioral": [
+   "answer audio length"
+  ],
+  "individual": [],
+  "robot": [
+   "virtual character dialogue partner (blind-date and job-interview scenarios)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": false,
+  "format": "pdf, sav, zip, csv, txt",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC0-1.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.4121/uuid:030f90e6-c126-4bdd-81b4-eb65ddd6f2bc"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Contextual: virtual-human 'blind date' stress paradigm with HR; no attraction rating documented; paper 2014 (data 2019).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Comparator only."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS140",
+  "name": "Robot descriptions and distraction on human-robot proxemics in VR (TUM) - data",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.14859412",
+  "landing_url": "https://zenodo.org/records/14859413",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "proxemic distance to robot in VR"
+  ],
+  "individual": [],
+  "robot": [
+   "robot descriptions; distraction"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not stated (restricted)",
+  "access": "RESTRICTED",
+  "access_contact": "Zenodo 'Request access' button on record",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://zenodo.org/api/records/14859413"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label). Restricted; no files listed.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Sibling record 10.5281/zenodo.14859373 (VR vs real-world proxemics study, same group) not audited."
+ },
+ {
+  "dataset_id": "DS141",
+  "name": "Social robots' facial expressions and consumer preferences (eye tracking, trust, purchase preference)",
+  "repository": "Other",
+  "dataset_doi": "10.3886/E250716V1",
+  "landing_url": "https://www.icpsr.umich.edu/sites/icpsr/view/studies/250716/versions/V1",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [
+   "perceived trustworthiness"
+  ],
+  "behavioral": [
+   "eye tracking: gaze duration and frequency",
+   "purchase preference"
+  ],
+  "individual": [],
+  "robot": [
+   "social robot happy vs angry face; caregiving vs warning task"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not stated in metadata",
+  "access": "REGISTRATION",
+  "access_contact": "openICPSR login",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.3886/e250716v1"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS142",
+  "name": "Raw HRV & EDA for 'When questionnaires hide a difference: replay speed in XR robot programming'",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.19352269",
+  "landing_url": "https://zenodo.org/records/19352269",
+  "download_files": [
+   {
+    "name": "Raw EDA.zip",
+    "url": "https://zenodo.org/api/records/19352269/files/Raw%20EDA.zip/content",
+    "size_bytes": 189520834,
+    "md5": "af9637d172854b9a42cc68eb9d9b85dd"
+   },
+   {
+    "name": "Raw HRV.zip",
+    "url": "https://zenodo.org/api/records/19352269/files/Raw%20HRV.zip/content",
+    "size_bytes": 214672733,
+    "md5": "e2f2dac46633f830ca0eccb0a27b2978"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 21,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "3 experimental modes",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [
+   {
+    "signal": "ECG (for HRV)",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   },
+   {
+    "signal": "EDA",
+    "sampling_rate_hz": "",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "XR robot programming; robot replay speed"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "zip",
+  "total_size_bytes": 404193567,
+  "version": "",
+  "license": "CC-BY-4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.5281/zenodo.19352269"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Explicitly about questionnaire-vs-physiology dissociation (non-attraction); questionnaire data in companion record 10.5281/zenodo.19349295 (not audited)."
+  },
+  "exclusion_reason": "",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS143",
+  "name": "Robotic Gaze and Human Views (TU Wien)",
+  "repository": "University",
+  "dataset_doi": "10.48436/frswc-4dn44",
+  "landing_url": "https://doi.org/10.48436/frswc-4dn44",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none identified",
+   "item_level": false,
+   "construct_validity": "n/a"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "robot gaze / human views (contents not verified)"
+  ],
+  "individual": [],
+  "robot": [
+   "robot gaze"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.datacite.org/dois/10.48436/frswc-4dn44"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Title-level match only; contents, N and licence unverified; No attraction/attractiveness instrument identified in repository description/documentation; tier D (psychophysiological/behavioural HRI without attraction label).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "No attraction label: usable only as non-attraction comparator (e.g., prototyping self-report vs physiology/behaviour discordance on other constructs, or cross-study generalisation of response modalities)."
+  },
+  "exclusion_reason": "",
+  "notes": "Second DOI 10.48436/1d7wa-b3926 (version)."
+ }
+]

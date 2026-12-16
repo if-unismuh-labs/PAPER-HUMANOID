@@ -1,0 +1,875 @@
+[
+ {
+  "query": "\"sex robot\"",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "\"uncanny valley\" robot faces",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "DS205"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 0,
+  "note": "Only Dryad invertebrate robot study - irrelevant"
+ },
+ {
+  "query": "Replika",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 45,
+  "total_hits": 45,
+  "n_kept": 1,
+  "note": "DS227 (X); rest irrelevant/AI-generated deposits"
+ },
+ {
+  "query": "\"speed dating\" physiological",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "sex robots attitudes",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 11,
+  "total_hits": 11,
+  "n_kept": 3,
+  "note": "DS226, DS221, DS222 (X)"
+ },
+ {
+  "query": "sexbot",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "robot uncanny valley ratings",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "android robot attractiveness",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "romantic relationship artificial intelligence survey",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "AI companion survey loneliness",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 4,
+  "total_hits": 4,
+  "n_kept": 2,
+  "note": "DS225 (X), DS215"
+ },
+ {
+  "query": "speed dating",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 50,
+  "total_hits": 103,
+  "n_kept": 4,
+  "note": "DS223 figshare, DS212, DS224; ICPSR speed-dating e104320/e160061 screened (human-human, no physiology)"
+ },
+ {
+  "query": "interpersonal attraction heart rate",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "physiological synchrony dating",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "attractiveness eye tracking",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 12,
+  "total_hits": 12,
+  "n_kept": 2,
+  "note": "DS209, DS220; Zenodo 18717827 is architecture attractiveness (excluded); Dryad dk51c 2016 out of window"
+ },
+ {
+  "query": "attractiveness pupil",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 4,
+  "total_hits": 4,
+  "n_kept": 0,
+  "note": "Dryad dk51c (2016, mutual gaze not attraction) excluded"
+ },
+ {
+  "query": "Godspeed questionnaire",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 9,
+  "total_hits": 9,
+  "n_kept": 0,
+  "note": "No large-N pooled Godspeed attraction data; Godspeed has no attraction subscale"
+ },
+ {
+  "query": "humanoid robot faces likability",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "Mathur Reichling",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:15 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "ABOT humanoid robot database",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:16 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "virtual agent attractiveness",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:17 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "chatbot romantic",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:18 UTC",
+  "n_results_screened": 2,
+  "total_hits": 2,
+  "n_kept": 1,
+  "note": "OSF 3dacy registration (DS216 context)"
+ },
+ {
+  "query": "robot love",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:19 UTC",
+  "n_results_screened": 20,
+  "total_hits": 20,
+  "n_kept": 0,
+  "note": "figshare 'Love exe' is a zine (excluded)"
+ },
+ {
+  "query": "MatchNMingle",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:19 UTC",
+  "n_results_screened": 2,
+  "total_hits": 2,
+  "n_kept": 1,
+  "note": "DS212"
+ },
+ {
+  "query": "first date heart rate",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:19 UTC",
+  "n_results_screened": 50,
+  "total_hits": 155,
+  "n_kept": 0,
+  "note": "irrelevant"
+ },
+ {
+  "query": "social attraction robot",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:20 UTC",
+  "n_results_screened": 5,
+  "total_hits": 5,
+  "n_kept": 0,
+  "note": "PeRoI = pedestrian 'attraction' navigation behaviour, not interpersonal attraction"
+ },
+ {
+  "query": "Eurobarometer robots artificial intelligence",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:20 UTC",
+  "n_results_screened": 15,
+  "total_hits": 15,
+  "n_kept": 2,
+  "note": "DS221, DS222"
+ },
+ {
+  "query": "sex robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:20 UTC",
+  "n_results_screened": 31,
+  "total_hits": 31,
+  "n_kept": 4,
+  "note": "DS200 htzny, DS201 x3pna, DS202 rv8xg (via 8wqxp), DS230 5pjr8; 9wm2u data (gwxmp) private"
+ },
+ {
+  "query": "Replika romantic",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:20 UTC",
+  "n_results_screened": 4,
+  "total_hits": 4,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "human-chatbot relationship",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:20 UTC",
+  "n_results_screened": 50,
+  "total_hits": 61,
+  "n_kept": 1,
+  "note": "3dacy (no data); others registrations without data"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:20 UTC",
+  "n_results_screened": 8,
+  "total_hits": 8,
+  "n_kept": 1,
+  "note": "nzs5v -> DS204 (X); a4de3 VR attractiveness registration, data node b9rac private (401)"
+ },
+ {
+  "query": "uncanny valley robot faces",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 21,
+  "total_hits": 21,
+  "n_kept": 3,
+  "note": "DS206 (rkp7a), DS218 (89sf4), dnbhg -> DS205"
+ },
+ {
+  "query": "speed dating physiological",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "DS203"
+ },
+ {
+  "query": "blind date physiological synchrony",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "virtual reality dating attraction",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "sexual attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "interpersonal attraction robot",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "attractiveness eye tracking faces",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:21 UTC",
+  "n_results_screened": 9,
+  "total_hits": 9,
+  "n_kept": 1,
+  "note": "DS208 (q6jt7)"
+ },
+ {
+  "query": "Cabrera-Quiros speed dates",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:24 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "titles.title:MatchNMingle",
+  "source": "DataCite API",
+  "date": "2026-12-16 16:24 UTC",
+  "n_results_screened": 2,
+  "total_hits": 2,
+  "n_kept": 1,
+  "note": "DS212 (no separate Match record)"
+ },
+ {
+  "query": "physiological synchrony attraction blind date",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 430,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "MatchNMingle speed dates multi-sensor",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 72,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "bio-behavioral synchrony mate selection speed dating",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 558,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "gaze behavior women gynoid robots attractiveness",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 33,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "attractiveness of sex robots implicit explicit evaluation",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 2601,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "uncanny valley robot faces likability Mathur Reichling",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 110,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "ABOT database human-like robots",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:25 UTC",
+  "n_results_screened": 8,
+  "total_hits": 320,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "DOI:10.1038/s41598-022-08582-6 full text data availability",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 16:26 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "Data availability statement checked"
+ },
+ {
+  "query": "DOI:10.1038/s44271-024-00109-1 full text data availability",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 16:27 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "Data availability statement checked"
+ },
+ {
+  "query": "DOI:10.3389/fpsyg.2019.00693 full text data availability",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 16:28 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "Data availability statement checked"
+ },
+ {
+  "query": "DOI:10.3389/fpsyg.2019.00569 full text data availability",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 16:29 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "Data availability statement checked"
+ },
+ {
+  "query": "sex robot",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16 16:32 UTC",
+  "n_results_screened": 50,
+  "total_hits": 18182,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "robot attractiveness",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16 16:32 UTC",
+  "n_results_screened": 50,
+  "total_hits": 1514,
+  "n_kept": 1,
+  "note": "nzs5v -> DS204; a4de3 VR attractiveness registration (data node b9rac private)"
+ },
+ {
+  "query": "speed dating attraction",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16 16:32 UTC",
+  "n_results_screened": 50,
+  "total_hits": 28371,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "uncanny valley robot",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16 16:32 UTC",
+  "n_results_screened": 50,
+  "total_hits": 1532,
+  "n_kept": 1,
+  "note": "DS205 ZTCWPG"
+ },
+ {
+  "query": "romantic chatbot",
+  "source": "Harvard Dataverse search API (type=dataset)",
+  "date": "2026-12-16 16:32 UTC",
+  "n_results_screened": 50,
+  "total_hits": 631,
+  "n_kept": 0,
+  "note": "KCLWOL loneliness-chatbot attachment: only a DOCX report (excluded)"
+ },
+ {
+  "query": "five minutes to love self-disclosure speed dating",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 6775,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "Hot for robots sexual arousal willingness to have sex with robots",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 502,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "sex robots and personality more about sex than robots",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 17747,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "Technically in love sexual platonic relationships robots",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 437,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "facial attractiveness formidability visual attention eye tracking",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 465,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "Friends lovers or nothing sex robots platonic love robots",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 146,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "predicting romantic human-chatbot relationships mixed-method",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 1793,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "love marriage pregnancy commitment romantic relationships AI chatbots",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 83,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "Godspeed meta-analysis human-like robots uncanny valley",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:34 UTC",
+  "n_results_screened": 4,
+  "total_hits": 328,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "DOI:10.3389/fpsyg.2020.00355 full text data availability",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 16:35 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "Data availability statement checked"
+ },
+ {
+  "query": "DOI:10.1007/s10508-025-03086-6 full text data availability",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 16:36 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 1,
+  "note": "Data availability statement checked"
+ },
+ {
+  "query": "romantic fantasy chatbot relationship intensity",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:36 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "Szczuka sex robots",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:36 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "attractiveness virtual agent avatar",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:36 UTC",
+  "n_results_screened": 0,
+  "total_hits": 0,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "Mathur Reichling robot faces",
+  "source": "OSF SHARE index-card-search",
+  "date": "2026-12-16 16:36 UTC",
+  "n_results_screened": 1,
+  "total_hits": 1,
+  "n_kept": 0,
+  "note": "No relevant datasets"
+ },
+ {
+  "query": "robot attractiveness skin conductance eye tracking",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:38 UTC",
+  "n_results_screened": 8,
+  "total_hits": 4768,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "attraction virtual agent physiological response heart rate",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:38 UTC",
+  "n_results_screened": 8,
+  "total_hits": 3627,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "sexual attraction humanoid robot pupil dilation",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:38 UTC",
+  "n_results_screened": 8,
+  "total_hits": 21,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "interpersonal attraction scale robot McCroskey social robot",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:38 UTC",
+  "n_results_screened": 8,
+  "total_hits": 128,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "Beauty in the eyes and the hand of the beholder eye and hand movements facial attractiveness",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:39 UTC",
+  "n_results_screened": 3,
+  "total_hits": 533,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "No evidence that facial attractiveness enhances gaze cueing",
+  "source": "OpenAlex works search (from 2016)",
+  "date": "2026-12-16 16:39 UTC",
+  "n_results_screened": 3,
+  "total_hits": 5505,
+  "n_kept": 1,
+  "note": "Paper lookup for data statement / N / linked dataset"
+ },
+ {
+  "query": "human-robot intimacy",
+  "source": "DataCite API",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 0,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "Request timed out (60 s); not retried"
+ },
+ {
+  "query": "\"sex robots\" type=dataset size=50",
+  "source": "Zenodo API via web_fetch (raw)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 0,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "HTTP 400 with size=50; retried size=25"
+ },
+ {
+  "query": "\"sex robots\" type=dataset size=25",
+  "source": "Zenodo API via web_fetch (raw)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 0,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "0 hits"
+ },
+ {
+  "query": "robot attractiveness type=dataset size=25",
+  "source": "Zenodo API via web_fetch (raw)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 3,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "Dryad-mirrored human facial attractiveness datasets (Krupp 2012, Nakamura 2019/2022) - out of window or no physiology; excluded"
+ },
+ {
+  "query": "sex robots / robot attractiveness / speed dating / uncanny valley / AI companion romantic",
+  "source": "Figshare API v2 articles/search",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 0,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "HTTP 403 Forbidden for scripted POST; not bypassed. Figshare items covered via DataCite (10.6084 prefix)"
+ },
+ {
+  "query": "10.34894/RFUGGD and 10.34894/9FOVX0 dataset API",
+  "source": "DataverseNL API (curl + web_fetch)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 2,
+  "total_hits": "",
+  "n_kept": 2,
+  "note": "Blocked by Anubis/DroneBL bot protection; metadata taken from DataCite; not bypassed"
+ },
+ {
+  "query": "ZA6861 landing page",
+  "source": "GESIS search (web)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "Cloudflare block; item topics read via DataCite 10.4232/1.13738 description"
+ },
+ {
+  "query": "openICPSR project 237921",
+  "source": "openICPSR (web_fetch)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "HTTP 403; metadata via DataCite 10.3886/E237921V1"
+ },
+ {
+  "query": "annavictoria/speed-dating-experiment",
+  "source": "Kaggle (web_fetch)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "Page exists (title 'Speed Dating Experiment'); download needs login; GitHub mirror datasets/speed-dating found"
+ },
+ {
+  "query": "uncanny valley robot faces data | mathur uncanny | speed dating attraction physiological | sex robot survey data | Replika survey",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 0,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "0 hits for multi-word queries"
+ },
+ {
+  "query": "uncanny valley | speed dating | sex robots | Replika",
+  "source": "GitHub search/repositories (gh api)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 48,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "datasets/speed-dating mirror (DS223); lukalabs/replika-research (conversational data, no attraction) noted; rest irrelevant"
+ },
+ {
+  "query": "abotdatabase.info collection",
+  "source": "ABOT website (web_fetch/curl)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "DS219; Excel list behind request form (REGISTRATION)"
+ },
+ {
+  "query": "MatchNMingle / speed dating",
+  "source": "4TU.ResearchData v2 search API",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 20,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "Search returned unrelated items; DS212 found via DataCite"
+ },
+ {
+  "query": "3hc25tg9pp files",
+  "source": "Mendeley Data public API",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 3,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "File list OK; file download HTTP 403 for scripted client (not bypassed)"
+ },
+ {
+  "query": "10.1038/s41562-021-01197-3 data availability",
+  "source": "Nature article page + Leiden repository OA PDF (streamed to pdftotext, not saved)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 1,
+  "note": "DataverseNL doi:10.34894/RFUGGD; N=142 (71 dyads); BIOPAC 1000 Hz"
+ },
+ {
+  "query": "10.1037/tmb0000193 OA PDF",
+  "source": "APA PsycNet (curl stream)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "PDF not retrievable; data availability unverified"
+ },
+ {
+  "query": "10.3390/mti1010003 article page",
+  "source": "MDPI (curl)",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 1,
+  "total_hits": "",
+  "n_kept": 0,
+  "note": "No data-availability statement found"
+ },
+ {
+  "query": "OSF node file listings: htzny x3pna rv8xg 9dhfm nzs5v 3ae2k nzhv6 q6jt7 mu5xj wtckm 5pjr8 6k8ze wznsk; private: 5b246 gwxmp b9rac f5t2q",
+  "source": "OSF API v2 nodes/{id}/files/osfstorage",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 17,
+  "total_hits": "",
+  "n_kept": 10,
+  "note": "6k8ze 'Love in the Age of AI' only codebook PDF (no data; excluded); wznsk essay PDF (excluded)"
+ },
+ {
+  "query": "10.3389/fpsyg.2019.00693 / 10.1007/s10508-025-03086-6 / 10.3390/sexes6020017 / 10.1016/j.chbah.2025.100155 / 10.1037/tmb0000193",
+  "source": "Europe PMC REST",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 5,
+  "total_hits": "",
+  "n_kept": 2,
+  "note": "First call returned HTTP 503 (retried OK); sexes6020017, chbah.2025.100155, tmb0000193 not in Europe PMC"
+ },
+ {
+  "query": "linked_publication_doi verification (21 DOIs)",
+  "source": "Crossref REST API",
+  "date": "2026-12-16 UTC",
+  "n_results_screened": 21,
+  "total_hits": "",
+  "n_kept": 21,
+  "note": "All resolved"
+ }
+]

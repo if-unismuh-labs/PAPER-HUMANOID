@@ -1,0 +1,76 @@
+{
+ "_doc": "Coordinator curation decisions applied by scripts/build_dataset_catalog.py after loading candidate files. 'merge' drops duplicate records into the kept record (evidence URLs and notes appended); 'override' replaces fields with coordinator-verified values.",
+ "merge": {
+  "DS200": "DS002",
+  "DS201": "DS021",
+  "DS202": "DS003",
+  "DS103": "DS204",
+  "DS104": "DS205",
+  "DS102": "DS006",
+  "DS213": "DS006",
+  "DS214": "DS010",
+  "DS018": "DS100",
+  "DS143": "DS024"
+ },
+ "override": {
+  "DS006": {
+   "access": "OPEN",
+   "evidence_level": "DOCUMENTATION_READ",
+   "attraction": {
+    "present": true,
+    "types": [
+     "physical",
+     "attractiveness"
+    ],
+    "instrument": "Single 5-point item 'I find the appearance of the [woman/robot] to be appealing', analysed by the authors as physical-attractiveness evaluation",
+    "item_level": "unclear",
+    "construct_validity": "Single non-validated item; borderline under the construct rule"
+   },
+   "proposed_tier": "B",
+   "tier_rationale": "PROVISIONAL B: attractiveness/appeal ratings and eye tracking from the same 45-49 participants (static images of women and gynoid robots); supplement Data_Sheet_1.ZIP referenced in PMC full-text XML but its participant-level content could not be verified (Figshare 403, PMC reCAPTCHA) — verify manually in a browser; downgrade to X if it contains no participant-level data",
+   "notes": "Merged from DS006 (seeds), DS102 (HRI search), DS213 (attraction search). Paper N reported as 49 (seeds) / 45 analysed (other agents)."
+  },
+  "DS203": {
+   "evidence_level": "SAMPLE_INSPECTED",
+   "n_participants_independent": 316,
+   "n_participants_basis": "INSPECTED",
+   "n_observations": "INSPECTED (full archive parse): survey 2,280 actor-date rows from 316 unique actors (US 1,018; China 720; Netherlands 542 rows); session table 859 dates (857 with both partners' attraction ratings); 137 Empatica participant folders, 136 linked to the session table; 87.8M sensor rows (EDA 3.33M at 4 Hz, BVP 64 Hz, HR, IBI, TEMP, ACC); median recording 104 min",
+   "physiological": [
+    {
+     "signal": "EDA",
+     "sampling_rate_hz": 4,
+     "device": "Empatica E4"
+    },
+    {
+     "signal": "BVP/PPG",
+     "sampling_rate_hz": 64,
+     "device": "Empatica E4"
+    },
+    {
+     "signal": "HR, IBI",
+     "sampling_rate_hz": "1 / event",
+     "device": "Empatica E4"
+    },
+    {
+     "signal": "skin temperature",
+     "sampling_rate_hz": 4,
+     "device": "Empatica E4"
+    },
+    {
+     "signal": "acceleration",
+     "sampling_rate_hz": 32,
+     "device": "Empatica E4"
+    }
+   ],
+   "paired_same_participants": true,
+   "total_size_bytes": 371996915,
+   "storage_compute": "0.37 GB zipped (raw + processed); 0.84 GB extracted; trivial on 16 vCPU",
+   "quality_notes": "136/137 physiology folders match session-table IDs; 1 participant with >50% near-zero EDA; China site has survey but no physiology; human-human speed dating (not robots)",
+   "proposed_tier": "E",
+   "tier_rationale": "Genuine paired attraction ratings (per date, both partners) + EDA/BVP/HR from the same participants, but the attraction target is a human partner, not a robot — comparator/methodological testbed for N02/N03 only"
+  },
+  "DS013": {
+   "quality_notes": "Qualtrics export contains direct/indirect identifiers (variable names: IPAddress, StudentID, birth month/day) — sensitive. The local inspection copy was securely deleted (shred) on 2026-12-16; it must not be redistributed or re-downloaded without a data-protection plan. Heart-rate file retained locally (git-ignored)."
+  }
+ }
+}

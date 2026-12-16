@@ -80,3 +80,6 @@ references/verification/abstracts.json
 references/.fulltext/
 *.pdf
 !manuscripts/*.pdf
+
+# DATA-01 download lock
+data/catalog/.download.lock

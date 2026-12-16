@@ -1,0 +1,77 @@
+﻿priority_rank,dataset_id,name,proposed_tier,paired_same_participants,access,n_participants,total_size_bytes,fits_5GB_inspection,evidence_level,recommended_action
+1,DS002,Hot for Robots! (state sexual arousal and willingness to engage erotically with robots),B,yes,OPEN,321,24483,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+2,DS006,Gaze behaviour toward women vs gynoid robots (Szczuka & Kraemer 2019),B,yes,OPEN,49,,unknown,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+3,DS005,Persuasive power of robot touch (NAO; Hoffmann & Kraemer 2021) - S1 Dataset,B,yes,OPEN,48,49385,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+4,DS021,"Sex robots and personality (Dube et al., CHB 2022; OSF x3pna)",C,unclear,OPEN,492,248821,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+5,DS020,RIRS Arabic-speaking validation dataset (OSF 9qnct),C,unclear,OPEN,421,24171,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+6,DS003,Technically in Love (individual differences and sexual/platonic relationships with robots),C,unclear,OPEN,222,4329854,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+7,DS126,Becoming Human: anthropomorphism and authenticity influence romantic attractiveness of chat agents (supplement),C,no,OPEN,not reported,898827,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+8,DS215,Lonely Hearts & Artificial Minds: survey on relationships with AI companions vs AI assistants (openICPSR),C,unclear,REGISTRATION,230,,unknown,METADATA_ONLY,REGISTER
+9,DS012,Robot Intimacy Receptivity Scale (RIRS) validation (Balazadeh & Kajonius 2025),C,unclear,NOT_AVAILABLE,572,,unknown,METADATA_ONLY,NO PUBLIC DATA
+10,DS010,Explicit and implicit attractiveness of sex robots vs women (Szczuka & Kraemer 2017),C,unclear,NOT_AVAILABLE,229,,unknown,METADATA_ONLY,NO PUBLIC DATA
+11,DS216,Romantic relationships between humans and chatbots: romantic fantasy and relationship intensity (Ebner & Szczuka 2026),C,unclear,NOT_AVAILABLE,92,,unknown,METADATA_ONLY,NO PUBLIC DATA
+12,DS025,Self-disclosure to a robot and liking/social attraction (Mou et al. 2023),C,unclear,NOT_AVAILABLE,not reported,,unknown,METADATA_ONLY,NO PUBLIC DATA
+13,DS001,AFFECT-HRI: physiological data for affective computing in HRI with anthropomorphic service robots,D,yes,OPEN,146,497163400,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+14,DS013,"Breathing plush robot touch and human heart rate under fear elicitation (Witkower et al., Emotion 2026)",D,yes,OPEN,103,1388335,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+15,DS004,"Dynamics of human-robot trust attitude and behaviour (anthropomorphism x failure type), Exp. 1-2",D,yes,OPEN,83,1131004,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+16,DS014,MultiPhysio-HRC (multimodal physiological signals in industrial HRC),D,yes,OPEN,58,15740476288,no,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+17,DS015,SenseCobot / SenseCobotFusion (stress and workload during cobot programming),D,yes,OPEN,21,1979222769,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+18,DS016,HRI-SENSE (social and emotional responses to TIAGo robot behaviour),D,yes,OPEN,18,3591954018,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+19,DS017,MHHRI - Multimodal Human-Human-Robot Interactions dataset (personality and engagement),D,yes,REGISTRATION,18,,unknown,DOCUMENTATION_READ,REGISTER
+20,DS019,Oxytocin and affiliative relationships with LOVOT companion robots (Imamura et al. 2023),D,yes,ON_REQUEST,47,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+21,DS028,fNIRS neural correlates of human vs robot faces/voices and uncanniness (Frontiers 2022),D,yes,ON_REQUEST,29,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+22,DS024,Robotic gaze aversion and human views (Pepper; Koller et al. 2023),D,yes,RESTRICTED,101,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+23,DS008,User preference for realistic humanoid robots (GSR + facial expression analysis; Strathearn & Ma 2020),D,yes,NOT_AVAILABLE,20,,unknown,METADATA_ONLY,NO PUBLIC DATA
+24,DS206,"Uncanny Valley Effect: explicit and implicit measures (affective priming, SC-IAT) of robot faces (Yamaguchi et al., IJHCS 2025)",D,unclear,OPEN,329,21007158,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+25,DS125,PInSoRo dataset - anonymized version (child-child and child-robot free play),D,no,OPEN,120,7168074647,no,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+26,DS114,Physio-HRC 1.0: Multimodal dataset on cognitive load and trust across HRC scenarios,D,no,OPEN,112,45732484,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+27,DS129,"PE-HRI: productive engagement in robot-mediated collaborative learning (JUSThink, QTrobot)",D,no,OPEN,68,23936,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+28,DS138,DREAM dataset: behavioural data from robot-enhanced therapy for children with ASD,D,no,OPEN,61,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+29,DS130,REFLEX: multimodal human reactions to robotic failures and explanations,D,no,OPEN,55,37219808401,no,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+30,DS100,"Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",D,no,OPEN,50,323510795,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+31,DS101,Dynamic Pupil Cues in Human-Robot Interaction: agent embodiment and appearance on social evaluation and observers' pupil responses,D,unclear,OPEN,49,568953058,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+32,DS135,"Territorial intrusiveness in mixed reality: humanoid avatar vs abstract sphere (GSR, HRV, gaze aversion, retreat)",D,no,OPEN,48,389926,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+33,DS136,Brain-IHM: EEG of human-human vs human-machine (virtual agent) conversation perception,D,no,OPEN,40,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+34,DS205,Uncanny Valley Effect: Electrophysiological Measures - EEG data (Yamaguchi),D,unclear,OPEN,38,56039519893,no,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+35,DS113,RITHM: Robotic Inductive Tasks to monitor Human Mental state,D,no,OPEN,30,18289401648,no,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+36,DS122,GAZELOAD: multimodal eye-tracking dataset for mental workload in industrial HRC,D,no,OPEN,26,,unknown,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+37,DS108,OpenNeuro ds001740 - Brain activity during reciprocal social interaction with conversational robot control (Convers),D,no,OPEN,25,24953593282,no,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+38,DS112,Community Embedded Robotics: Multimodal Dataset on Perceived Safety during Indoor Mobile Robot Encounters,D,no,OPEN,24,9299291051,no,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+39,DS121,Benchmark EEG data set for trust assessment in interactions with social robots (EZ-robot),D,no,OPEN,21,148543036,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+40,DS142,Raw HRV & EDA for 'When questionnaires hide a difference: replay speed in XR robot programming',D,no,OPEN,21,404193567,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+41,DS116,"Impact of robotic kinematic variables on user experience: performance, physiological response and user perception (assembly)",D,no,OPEN,20,,unknown,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+42,DS131,Implicit signals in adaptive user-aware HRI (Pepper cafeteria) multimodal dataset,D,no,OPEN,20,724171812,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+43,DS105,EEG Study of the Uncanny Valley Phenomenon - BIDS Dataset (ITU Brain Lab),D,no,OPEN,not reported,824167009,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+44,DS106,Investigating the Uncanny Valley Through Temporal Dynamics of Neural Responses to Virtual Characters (EEG),D,no,OPEN,not reported,1226957930,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+45,DS107,"Wheeled Humanoid Robot Form Kansei Design - EEG-informed affective adjustment (ratings, eye-tracking AOI, ERP)",D,no,OPEN,not reported,136058,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+46,DS109,"Anchored in Appearance: Facial EMG responses to robots (Study 1 h8kd9, Study 2 7scbx)",D,no,OPEN,not reported,448082571,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+47,DS110,Human-likeness and Robots - sympathy/threat ratings and facial EMG (The Robots are Coming!),D,no,OPEN,not reported,18276015,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+48,DS117,"HRI with unimodal and multimodal interfaces: performance, physiological response and user perception (disassembly)",D,no,OPEN,not reported,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+49,DS119,"Human vs robot assistance on cognitive load in younger and older adults (salivary cortisol, NASA-TLX, TMT)",D,no,OPEN,not reported,53227,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+50,DS120,"Effects of robot errors in HRC: error type and system acknowledgement (HRV, questionnaires, performance)",D,no,OPEN,not reported,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+51,DS123,"Group-based PARO robot intervention: cognitive function, autonomic nervous system (HRV) and well-being in older adults with mild dementia",D,no,OPEN,not reported,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+52,DS132,"Adaptive children-robot interaction for education (NAO, R-CASTLE multimodal readings)",D,no,OPEN,not reported,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+53,DS134,Psychophysiological responses to eye contact with a humanoid robot: impact of perceived intentionality (data),D,no,OPEN,not reported,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+54,DS118,Cognitive Fatigue Assessment Using Physiological Sensors during HRI for Activities of Daily Living,D,no,REGISTRATION,16,,unknown,METADATA_ONLY,REGISTER
+55,DS141,"Social robots' facial expressions and consumer preferences (eye tracking, trust, purchase preference)",D,no,REGISTRATION,not reported,,unknown,METADATA_ONLY,REGISTER
+56,DS022,Active social touch and robot expressiveness (Mini robot touch game; Gamboa-Montero et al. 2025),D,unclear,ON_REQUEST,83,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+57,DS115,CoStress: Multimodal dataset for stress detection in collaborative physical HRI,D,no,RESTRICTED,20,,unknown,METADATA_ONLY,REQUEST ACCESS (draft email)
+58,DS140,Robot descriptions and distraction on human-robot proxemics in VR (TUM) - data,D,no,RESTRICTED,not reported,,unknown,METADATA_ONLY,REQUEST ACCESS (draft email)
+59,DS011,Mouse tracking ambivalent attitudes towards robots (Stapels & Eyssel 2024; 4 experiments),D,unclear,NOT_AVAILABLE,411,,unknown,METADATA_ONLY,NO PUBLIC DATA
+60,DS218,Uncanny but not confusing: multisite mouse-tracking study of 182 robot/human faces (Mathur et al.),D,unclear,NOT_AVAILABLE,358,,unknown,DOCUMENTATION_READ,NO PUBLIC DATA
+61,DS007,Amygdala activation in controlled vs automatic evaluations of humanoid robots (fMRI),D,unclear,NOT_AVAILABLE,59,,unknown,METADATA_ONLY,NO PUBLIC DATA
+62,DS203,"Five Minutes to Love: self-disclosure, attraction and skin-conductance synchrony in real speed-dating events (NL/US/CN)",E,yes,OPEN,316,371996915,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+63,DS210,Physiological synchrony is associated with attraction in a blind date setting (Prochazkova et al. 2021) - DataverseNL,E,yes,OPEN,142,372302806,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+64,DS023,"Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",E,yes,OPEN,51,384385,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+65,DS207,"Social and nonsocial synchrony are interrelated and romantically attractive (Cohen, Abargil, Ahissar & Atzil 2024) - speed-dating EDA synchrony",E,yes,OPEN,48,122331,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+66,DS009,"EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",E,yes,ON_REQUEST,50,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+67,DS211,Bio-behavioral synchrony as a potential mechanism for mate selection (Zeevi et al. 2022) - speed-date EDA + motion,E,yes,ON_REQUEST,not reported,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+68,DS212,"MatchNMingle (Mingle part on 4TU.ResearchData; speed dates + cocktail party, wearables)",E,yes,RESTRICTED,92,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+69,DS208,Visual attention to faces during attractiveness and formidability judgements (eye tracking; Patkova et al. 2025),E,unclear,OPEN,77,2037453,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+70,DS139,"Controlling Social Stress in Virtual Reality Environments (virtual character dialogues; HR, SUD)",E,no,OPEN,40,,unknown,METADATA_ONLY,INSPECT/ACQUIRE (open)
+71,DS111,Uncanny valley and hierarchy of facial features along human-likeness continua: eye-tracking (avatar-human morphs),E,no,OPEN,not reported,26672170,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+72,DS137,Are You Human? Perceptions and evaluations of virtual vs human Instagram influencers (EEG + behavioural),E,no,OPEN,not reported,1874902174,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+73,DS209,Beauty in the eyes and the hand of the beholder: eye- and mouse-tracking responses to facial attractiveness (Faust et al. 2019),E,unclear,OPEN,not reported,1166160,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+74,DS217,Mathur & Reichling robot-face mechano-humanness and likability norms (89 faces; aggregate file redistributed in Yamaguchi OSF),E,unclear,OPEN,not reported,3793,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+75,DS220,Replication data: No evidence that facial attractiveness enhances gaze cueing (gaze-contingent eye tracking; Roth & Terburg),E,unclear,OPEN,not reported,6389496,yes,METADATA_ONLY,INSPECT/ACQUIRE (open)
+76,DS219,ABOT (Anthropomorphic roBOT) Database - 251 real-world robots with human-likeness scores,E,unclear,REGISTRATION,not reported,,unknown,DOCUMENTATION_READ,REGISTER

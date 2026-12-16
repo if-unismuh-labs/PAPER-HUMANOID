@@ -1,0 +1,214 @@
+﻿query,source,date_utc,n_results_screened,n_kept,note,agent_file
+"""sex robot""",DataCite API,2026-12-16 16:15 UTC,0,0,,attraction_search_log.json
+"""uncanny valley"" robot faces",DataCite API,2026-12-16 16:15 UTC,1,1,DS205,attraction_search_log.json
+robot attractiveness,DataCite API,2026-12-16 16:15 UTC,1,0,Only Dryad invertebrate robot study - irrelevant,attraction_search_log.json
+Replika,DataCite API,2026-12-16 16:15 UTC,45,1,DS227 (X); rest irrelevant/AI-generated deposits,attraction_search_log.json
+"""speed dating"" physiological",DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+sex robots attitudes,DataCite API,2026-12-16 16:15 UTC,11,3,"DS226, DS221, DS222 (X)",attraction_search_log.json
+sexbot,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+robot uncanny valley ratings,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+android robot attractiveness,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+romantic relationship artificial intelligence survey,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+AI companion survey loneliness,DataCite API,2026-12-16 16:15 UTC,4,2,"DS225 (X), DS215",attraction_search_log.json
+speed dating,DataCite API,2026-12-16 16:15 UTC,50,4,"DS223 figshare, DS212, DS224; ICPSR speed-dating e104320/e160061 screened (human-human, no physiology)",attraction_search_log.json
+interpersonal attraction heart rate,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+physiological synchrony dating,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+attractiveness eye tracking,DataCite API,2026-12-16 16:15 UTC,12,2,"DS209, DS220; Zenodo 18717827 is architecture attractiveness (excluded); Dryad dk51c 2016 out of window",attraction_search_log.json
+attractiveness pupil,DataCite API,2026-12-16 16:15 UTC,4,0,"Dryad dk51c (2016, mutual gaze not attraction) excluded",attraction_search_log.json
+Godspeed questionnaire,DataCite API,2026-12-16 16:15 UTC,9,0,No large-N pooled Godspeed attraction data; Godspeed has no attraction subscale,attraction_search_log.json
+humanoid robot faces likability,DataCite API,2026-12-16 16:15 UTC,0,0,No relevant datasets,attraction_search_log.json
+Mathur Reichling,DataCite API,2026-12-16 16:15 UTC,1,0,No relevant datasets,attraction_search_log.json
+ABOT humanoid robot database,DataCite API,2026-12-16 16:16 UTC,0,0,No relevant datasets,attraction_search_log.json
+virtual agent attractiveness,DataCite API,2026-12-16 16:17 UTC,0,0,No relevant datasets,attraction_search_log.json
+chatbot romantic,DataCite API,2026-12-16 16:18 UTC,2,1,OSF 3dacy registration (DS216 context),attraction_search_log.json
+robot love,DataCite API,2026-12-16 16:19 UTC,20,0,figshare 'Love exe' is a zine (excluded),attraction_search_log.json
+MatchNMingle,DataCite API,2026-12-16 16:19 UTC,2,1,DS212,attraction_search_log.json
+first date heart rate,DataCite API,2026-12-16 16:19 UTC,50,0,irrelevant,attraction_search_log.json
+social attraction robot,DataCite API,2026-12-16 16:20 UTC,5,0,"PeRoI = pedestrian 'attraction' navigation behaviour, not interpersonal attraction",attraction_search_log.json
+Eurobarometer robots artificial intelligence,DataCite API,2026-12-16 16:20 UTC,15,2,"DS221, DS222",attraction_search_log.json
+sex robots,OSF SHARE index-card-search,2026-12-16 16:20 UTC,31,4,"DS200 htzny, DS201 x3pna, DS202 rv8xg (via 8wqxp), DS230 5pjr8; 9wm2u data (gwxmp) private",attraction_search_log.json
+Replika romantic,OSF SHARE index-card-search,2026-12-16 16:20 UTC,4,0,No relevant datasets,attraction_search_log.json
+human-chatbot relationship,OSF SHARE index-card-search,2026-12-16 16:20 UTC,50,1,3dacy (no data); others registrations without data,attraction_search_log.json
+robot attractiveness,OSF SHARE index-card-search,2026-12-16 16:20 UTC,8,1,"nzs5v -> DS204 (X); a4de3 VR attractiveness registration, data node b9rac private (401)",attraction_search_log.json
+uncanny valley robot faces,OSF SHARE index-card-search,2026-12-16 16:21 UTC,21,3,"DS206 (rkp7a), DS218 (89sf4), dnbhg -> DS205",attraction_search_log.json
+speed dating physiological,OSF SHARE index-card-search,2026-12-16 16:21 UTC,1,1,DS203,attraction_search_log.json
+blind date physiological synchrony,OSF SHARE index-card-search,2026-12-16 16:21 UTC,0,0,No relevant datasets,attraction_search_log.json
+virtual reality dating attraction,OSF SHARE index-card-search,2026-12-16 16:21 UTC,0,0,No relevant datasets,attraction_search_log.json
+sexual attraction robot,OSF SHARE index-card-search,2026-12-16 16:21 UTC,0,0,No relevant datasets,attraction_search_log.json
+interpersonal attraction robot,OSF SHARE index-card-search,2026-12-16 16:21 UTC,0,0,No relevant datasets,attraction_search_log.json
+attractiveness eye tracking faces,OSF SHARE index-card-search,2026-12-16 16:21 UTC,9,1,DS208 (q6jt7),attraction_search_log.json
+Cabrera-Quiros speed dates,DataCite API,2026-12-16 16:24 UTC,0,0,No relevant datasets,attraction_search_log.json
+titles.title:MatchNMingle,DataCite API,2026-12-16 16:24 UTC,2,1,DS212 (no separate Match record),attraction_search_log.json
+physiological synchrony attraction blind date,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+MatchNMingle speed dates multi-sensor,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+bio-behavioral synchrony mate selection speed dating,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+gaze behavior women gynoid robots attractiveness,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+attractiveness of sex robots implicit explicit evaluation,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+uncanny valley robot faces likability Mathur Reichling,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+ABOT database human-like robots,OpenAlex works search (from 2016),2026-12-16 16:25 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+DOI:10.1038/s41598-022-08582-6 full text data availability,Europe PMC REST,2026-12-16 16:26 UTC,1,1,Data availability statement checked,attraction_search_log.json
+DOI:10.1038/s44271-024-00109-1 full text data availability,Europe PMC REST,2026-12-16 16:27 UTC,1,1,Data availability statement checked,attraction_search_log.json
+DOI:10.3389/fpsyg.2019.00693 full text data availability,Europe PMC REST,2026-12-16 16:28 UTC,1,1,Data availability statement checked,attraction_search_log.json
+DOI:10.3389/fpsyg.2019.00569 full text data availability,Europe PMC REST,2026-12-16 16:29 UTC,1,1,Data availability statement checked,attraction_search_log.json
+sex robot,Harvard Dataverse search API (type=dataset),2026-12-16 16:32 UTC,50,0,No relevant datasets,attraction_search_log.json
+robot attractiveness,Harvard Dataverse search API (type=dataset),2026-12-16 16:32 UTC,50,1,nzs5v -> DS204; a4de3 VR attractiveness registration (data node b9rac private),attraction_search_log.json
+speed dating attraction,Harvard Dataverse search API (type=dataset),2026-12-16 16:32 UTC,50,0,No relevant datasets,attraction_search_log.json
+uncanny valley robot,Harvard Dataverse search API (type=dataset),2026-12-16 16:32 UTC,50,1,DS205 ZTCWPG,attraction_search_log.json
+romantic chatbot,Harvard Dataverse search API (type=dataset),2026-12-16 16:32 UTC,50,0,KCLWOL loneliness-chatbot attachment: only a DOCX report (excluded),attraction_search_log.json
+five minutes to love self-disclosure speed dating,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+Hot for robots sexual arousal willingness to have sex with robots,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+sex robots and personality more about sex than robots,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+Technically in love sexual platonic relationships robots,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+facial attractiveness formidability visual attention eye tracking,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+Friends lovers or nothing sex robots platonic love robots,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+predicting romantic human-chatbot relationships mixed-method,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+love marriage pregnancy commitment romantic relationships AI chatbots,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+Godspeed meta-analysis human-like robots uncanny valley,OpenAlex works search (from 2016),2026-12-16 16:34 UTC,4,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+DOI:10.3389/fpsyg.2020.00355 full text data availability,Europe PMC REST,2026-12-16 16:35 UTC,1,1,Data availability statement checked,attraction_search_log.json
+DOI:10.1007/s10508-025-03086-6 full text data availability,Europe PMC REST,2026-12-16 16:36 UTC,1,1,Data availability statement checked,attraction_search_log.json
+romantic fantasy chatbot relationship intensity,OSF SHARE index-card-search,2026-12-16 16:36 UTC,0,0,No relevant datasets,attraction_search_log.json
+Szczuka sex robots,OSF SHARE index-card-search,2026-12-16 16:36 UTC,0,0,No relevant datasets,attraction_search_log.json
+attractiveness virtual agent avatar,OSF SHARE index-card-search,2026-12-16 16:36 UTC,0,0,No relevant datasets,attraction_search_log.json
+Mathur Reichling robot faces,OSF SHARE index-card-search,2026-12-16 16:36 UTC,1,0,No relevant datasets,attraction_search_log.json
+robot attractiveness skin conductance eye tracking,OpenAlex works search (from 2016),2026-12-16 16:38 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+attraction virtual agent physiological response heart rate,OpenAlex works search (from 2016),2026-12-16 16:38 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+sexual attraction humanoid robot pupil dilation,OpenAlex works search (from 2016),2026-12-16 16:38 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+interpersonal attraction scale robot McCroskey social robot,OpenAlex works search (from 2016),2026-12-16 16:38 UTC,8,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+Beauty in the eyes and the hand of the beholder eye and hand movements facial attractiveness,OpenAlex works search (from 2016),2026-12-16 16:39 UTC,3,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+No evidence that facial attractiveness enhances gaze cueing,OpenAlex works search (from 2016),2026-12-16 16:39 UTC,3,1,Paper lookup for data statement / N / linked dataset,attraction_search_log.json
+human-robot intimacy,DataCite API,2026-12-16 UTC,0,0,Request timed out (60 s); not retried,attraction_search_log.json
+"""sex robots"" type=dataset size=50",Zenodo API via web_fetch (raw),2026-12-16 UTC,0,0,HTTP 400 with size=50; retried size=25,attraction_search_log.json
+"""sex robots"" type=dataset size=25",Zenodo API via web_fetch (raw),2026-12-16 UTC,0,0,0 hits,attraction_search_log.json
+robot attractiveness type=dataset size=25,Zenodo API via web_fetch (raw),2026-12-16 UTC,3,0,"Dryad-mirrored human facial attractiveness datasets (Krupp 2012, Nakamura 2019/2022) - out of window or no physiology; excluded",attraction_search_log.json
+sex robots / robot attractiveness / speed dating / uncanny valley / AI companion romantic,Figshare API v2 articles/search,2026-12-16 UTC,0,0,HTTP 403 Forbidden for scripted POST; not bypassed. Figshare items covered via DataCite (10.6084 prefix),attraction_search_log.json
+10.34894/RFUGGD and 10.34894/9FOVX0 dataset API,DataverseNL API (curl + web_fetch),2026-12-16 UTC,2,2,Blocked by Anubis/DroneBL bot protection; metadata taken from DataCite; not bypassed,attraction_search_log.json
+ZA6861 landing page,GESIS search (web),2026-12-16 UTC,1,1,Cloudflare block; item topics read via DataCite 10.4232/1.13738 description,attraction_search_log.json
+openICPSR project 237921,openICPSR (web_fetch),2026-12-16 UTC,1,1,HTTP 403; metadata via DataCite 10.3886/E237921V1,attraction_search_log.json
+annavictoria/speed-dating-experiment,Kaggle (web_fetch),2026-12-16 UTC,1,1,Page exists (title 'Speed Dating Experiment'); download needs login; GitHub mirror datasets/speed-dating found,attraction_search_log.json
+uncanny valley robot faces data | mathur uncanny | speed dating attraction physiological | sex robot survey data | Replika survey,GitHub search/repositories (gh api),2026-12-16 UTC,0,0,0 hits for multi-word queries,attraction_search_log.json
+uncanny valley | speed dating | sex robots | Replika,GitHub search/repositories (gh api),2026-12-16 UTC,48,1,"datasets/speed-dating mirror (DS223); lukalabs/replika-research (conversational data, no attraction) noted; rest irrelevant",attraction_search_log.json
+abotdatabase.info collection,ABOT website (web_fetch/curl),2026-12-16 UTC,1,1,DS219; Excel list behind request form (REGISTRATION),attraction_search_log.json
+MatchNMingle / speed dating,4TU.ResearchData v2 search API,2026-12-16 UTC,20,0,Search returned unrelated items; DS212 found via DataCite,attraction_search_log.json
+3hc25tg9pp files,Mendeley Data public API,2026-12-16 UTC,3,1,File list OK; file download HTTP 403 for scripted client (not bypassed),attraction_search_log.json
+10.1038/s41562-021-01197-3 data availability,"Nature article page + Leiden repository OA PDF (streamed to pdftotext, not saved)",2026-12-16 UTC,1,1,DataverseNL doi:10.34894/RFUGGD; N=142 (71 dyads); BIOPAC 1000 Hz,attraction_search_log.json
+10.1037/tmb0000193 OA PDF,APA PsycNet (curl stream),2026-12-16 UTC,1,0,PDF not retrievable; data availability unverified,attraction_search_log.json
+10.3390/mti1010003 article page,MDPI (curl),2026-12-16 UTC,1,0,No data-availability statement found,attraction_search_log.json
+OSF node file listings: htzny x3pna rv8xg 9dhfm nzs5v 3ae2k nzhv6 q6jt7 mu5xj wtckm 5pjr8 6k8ze wznsk; private: 5b246 gwxmp b9rac f5t2q,OSF API v2 nodes/{id}/files/osfstorage,2026-12-16 UTC,17,10,6k8ze 'Love in the Age of AI' only codebook PDF (no data; excluded); wznsk essay PDF (excluded),attraction_search_log.json
+10.3389/fpsyg.2019.00693 / 10.1007/s10508-025-03086-6 / 10.3390/sexes6020017 / 10.1016/j.chbah.2025.100155 / 10.1037/tmb0000193,Europe PMC REST,2026-12-16 UTC,5,2,"First call returned HTTP 503 (retried OK); sexes6020017, chbah.2025.100155, tmb0000193 not in Europe PMC",attraction_search_log.json
+linked_publication_doi verification (21 DOIs),Crossref REST API,2026-12-16 UTC,21,21,All resolved,attraction_search_log.json
+human-robot interaction physiological,DataCite API,2026-12-16,45,9,"total hits=45; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot electrodermal,DataCite API,2026-12-16,19,2,"total hits=19; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot EEG dataset,DataCite API,2026-12-16,50,3,"total hits=88; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+human-robot interaction eye tracking,DataCite API,2026-12-16,38,4,"total hits=38; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot attractiveness,DataCite API,2026-12-16,1,0,"total hits=1; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+android uncanny valley,DataCite API,2026-12-16,0,0,"total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+uncanny valley,DataCite API,2026-12-16,50,3,"total hits=57; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+social robot heart rate,DataCite API,2026-12-16,13,2,"total hits=13; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+social robot skin conductance,DataCite API,2026-12-16,2,0,"total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+human-robot engagement dataset,DataCite API,2026-12-16,18,2,"total hits=18; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+Godspeed questionnaire,DataCite API,2026-12-16,9,0,"total hits=9; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+negative attitudes towards robots,DataCite API,2026-12-16,9,0,"total hits=9; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+virtual agent physiological,DataCite API,2026-12-16,16,1,"total hits=16; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+android robot,DataCite API,2026-12-16,18,0,"total hits=18; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+Pepper robot,DataCite API,2026-12-16,26,1,"total hits=26; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+NAO robot,DataCite API,2026-12-16,50,2,"total hits=55; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+Furhat,DataCite API,2026-12-16,13,0,"total hits=13; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+iCub,DataCite API,2026-12-16,50,0,"total hits=69; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+social touch robot,DataCite API,2026-12-16,27,0,"total hits=27; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot gaze dataset,DataCite API,2026-12-16,50,4,"total hits=80; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+child-robot interaction,DataCite API,2026-12-16,44,2,"total hits=44; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+interpersonal attraction robot,DataCite API,2026-12-16,0,0,"total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+social attraction robot,DataCite API,2026-12-16,5,0,"total hits=5; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+sex robot,DataCite API,2026-12-16,34,0,"total hits=34; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+romantic robot,DataCite API,2026-12-16,0,0,"total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot face eye tracking,DataCite API,2026-12-16,14,1,"total hits=14; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+pupil robot,DataCite API,2026-12-16,24,2,"total hits=24; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+fNIRS robot,DataCite API,2026-12-16,14,1,"total hits=14; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+proxemics robot,DataCite API,2026-12-16,44,1,"total hits=44; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot oxytocin,DataCite API,2026-12-16,2,1,"total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot cortisol,DataCite API,2026-12-16,2,1,"total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+anthropomorphism physiological,DataCite API,2026-12-16,1,1,"total hits=1; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+virtual human attractiveness,DataCite API,2026-12-16,12,1,"total hits=12; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+embodied conversational agent physiological,DataCite API,2026-12-16,2,0,"total hits=2; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+humanoid robot EEG,DataCite API,2026-12-16,14,2,"total hits=14; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot attractiveness,OSF SHARE index-card-search (all types),2026-12-16,8,3,total hits=8; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+robot attraction physiological,OSF SHARE index-card-search (all types),2026-12-16,0,0,total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+uncanny valley skin conductance,OSF SHARE index-card-search (all types),2026-12-16,1,0,total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+robot eye tracking,OSF SHARE index-card-search (all types),2026-12-16,32,0,total hits=32; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+human-robot interaction heart rate,OSF SHARE index-card-search (all types),2026-12-16,9,1,total hits=9; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+android robot physiological,OSF SHARE index-card-search (all types),2026-12-16,0,0,total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+interpersonal attraction robot,OSF SHARE index-card-search (all types),2026-12-16,0,0,total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+virtual agent attractiveness,OSF SHARE index-card-search (all types),2026-12-16,1,0,total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+social attraction robot,OSF SHARE index-card-search (all types),2026-12-16,0,0,total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+McCroskey robot,OSF SHARE index-card-search (all types),2026-12-16,1,1,total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+physical attractiveness robot,OSF SHARE index-card-search (all types),2026-12-16,1,0,total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+sex robot,OSF SHARE index-card-search (all types),2026-12-16,25,0,total hits=25; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+uncanny valley eye tracking,OSF SHARE index-card-search (all types),2026-12-16,3,1,total hits=3; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+uncanny valley EEG,OSF SHARE index-card-search (all types),2026-12-16,6,0,total hits=6; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+uncanny valley EMG,OSF SHARE index-card-search (all types),2026-12-16,1,1,total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+uncanny valley pupil,OSF SHARE index-card-search (all types),2026-12-16,0,0,total hits=0; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+robot facial electromyography,OSF SHARE index-card-search (all types),2026-12-16,6,3,total hits=6; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+android physiological,OSF SHARE index-card-search (all types),2026-12-16,4,0,total hits=4; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+social robot skin conductance,OSF SHARE index-card-search (all types),2026-12-16,3,1,total hits=3; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+attractiveness virtual human,OSF SHARE index-card-search (all types),2026-12-16,12,0,total hits=12; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+romantic chatbot attraction,OSF SHARE index-card-search (all types),2026-12-16,1,0,total hits=1; resourceType filter returned HTTP 500 so unfiltered search used and non-data types screened manually,hri_search_log.json
+"""robot"" AND attractiveness",Harvard Dataverse search API (type=dataset),2026-12-16,2,0,total hits=2,hri_search_log.json
+"""robot"" AND physiological",Harvard Dataverse search API (type=dataset),2026-12-16,5,1,total hits=5,hri_search_log.json
+"""robot"" AND (EEG OR ""skin conductance"" OR ""heart rate"")",Harvard Dataverse search API (type=dataset),2026-12-16,4,2,total hits=4,hri_search_log.json
+"""human-robot interaction""",Harvard Dataverse search API (type=dataset),2026-12-16,32,1,total hits=32,hri_search_log.json
+"""uncanny valley""",Harvard Dataverse search API (type=dataset),2026-12-16,3,1,total hits=3,hri_search_log.json
+"""social robot"" AND (gaze OR ""eye tracking"")",Harvard Dataverse search API (type=dataset),2026-12-16,0,0,total hits=0,hri_search_log.json
+"(robot OR android OR humanoid) AND (attractiveness OR ""social attraction"" OR ""physical attraction"" OR ""interpersonal attraction"") AND (""skin conductance"" OR electrodermal OR ""heart rate"" OR EEG OR ""eye tracking"" OR pupil OR fNIRS OR physiological)",OpenAlex works title_and_abstract.search boolean (from 2017),2026-12-16,50,0,total hits=120,hri_search_log.json
+"(robot OR android) AND ""attraction"" AND (""eye-tracking"" OR gaze OR proxemics OR distance) AND participants",OpenAlex works title_and_abstract.search boolean (from 2017),2026-12-16,4,0,total hits=4,hri_search_log.json
+gynoid robots gaze,DataCite API,2026-12-16,0,0,"total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+Szczuka,DataCite API,2026-12-16,21,0,"total hits=21; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+Freeplay Sandbox PInSoRo,DataCite API,2026-12-16,5,1,"total hits=5; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+attractiveness AND (robot OR android OR humanoid OR chatbot OR avatar),DataCite API,2026-12-16,3,0,"total hits=3; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+attraction AND (robot OR android OR humanoid) AND (participants OR questionnaire),DataCite API,2026-12-16,0,0,"total hits=0; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+"(""sex robot"" OR ""sex robots"" OR ""sexbot"" OR ""sex doll"")",DataCite API,2026-12-16,5,0,"total hits=5; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+"(robot OR android) AND (""skin conductance"" OR electrodermal OR EDA OR GSR)",DataCite API,2026-12-16,50,5,"total hits=69; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+"(robot OR android) AND (pupil OR pupillometry OR ""eye tracking"" OR ""eye-tracking"") AND (face OR faces OR gaze)",DataCite API,2026-12-16,49,5,"total hits=49; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+"(""virtual human"" OR ""virtual agent"" OR ""embodied agent"") AND (physiological OR EDA OR ""heart rate"" OR EEG)",DataCite API,2026-12-16,17,4,"total hits=17; resource-type-id=dataset, page[size]=50; duplicates/versions collapsed when screening",hri_search_log.json
+robot physiological (various q= forms with type=dataset),Zenodo API via web_fetch,2026-12-16,0,0,HTTP 400 with type=/resource_type.type= parameters; plain q= works but returns full records (impractical); Zenodo coverage obtained via DataCite,hri_search_log.json
+"robot AND (attractiveness OR attraction) AND (physiological OR ""eye tracking"" OR EEG) &f=resource_type:dataset",Zenodo API via web_fetch,2026-12-16,5,0,"filter ignored; irrelevant results (preprint, reports)",hri_search_log.json
+"/api/records/{id}/files for 20942415,18385846,19040257,24245472,12754929,14864612,7948049,18895458,14590226,24710741,3248670,19352269,17121106,4633092; /api/records/24935687 and 14859412",Zenodo API via web_fetch (file listings),2026-12-16,16,16,24935687/files returned 403 (restricted record); 14859413 restricted with no files,hri_search_log.json
+robot attractiveness / robot physiological / uncanny valley / android robot / social robot EEG / virtual agent attractiveness / humanoid robot pupil (11 queries),Figshare API v2 articles/search,2026-12-16,0,0,HTTP 403 Forbidden from this machine (also GET /v2/articles); not bypassed; figshare coverage via DataCite,hri_search_log.json
+figshare landing pages 8033582 and 32769570,Figshare website via web_fetch,2026-12-16,0,0,HTTP 403; records assessed from DataCite metadata and the linked paper,hri_search_log.json
+"keywords: robot, android, humanoid, uncanny, avatar, virtual agent (advancedSearch publicOnly)",OpenNeuro GraphQL,2026-12-16,167,1,search(q:) returned null; advancedSearch keywords used; kept ds001740; file tree inspected via snapshot(files tree),hri_search_log.json
+node/registration metadata + osfstorage listing: nzs5v a4de3 nejzu q7vhs takb4 wc5gj gfmhc r8ymb eqx7w 7scbx h8kd9 eu9p7 4kfr9 ng2xz 5nz2h qcxny pf3j7,OSF API v2,2026-12-16,17,8,"q7vhs, wc5gj, ng2xz, 4kfr9 have no files; takb4 only stimuli/figures; r8ymb (trust+attention codebook+raw) and 5nz2h (UV EEG components) not converted to records for time",hri_search_log.json
+UE-HRI dataset user engagement Pepper robot download license,Web search,2026-12-16,2,1,ADASP landing page + licence PDF,hri_search_log.json
+OpenNeuro dataset humanoid robot EEG OR fMRI OR fNIRS social interaction android,Web search,2026-12-16,2,0,only exoskeleton avatar dataset,hri_search_log.json
+dataset robot attractiveness rating physiological eye tracking open data humanoid robot faces,Web search,2026-12-16,2,0,returned Kansei dataset already found,hri_search_log.json
+Szczuka Kramer gaze behavior women gynoid robots eye tracking attractiveness Frontiers data availability OSF,Web search,2026-12-16,2,1,Frontiers paper + figshare Data Sheet 1,hri_search_log.json
+PInSoRo dataset child-child child-robot free play sandbox access download,Web search,2026-12-16,2,1,anonymised Zenodo version; full video version withdrawn,hri_search_log.json
+"""Dynamic Pupil Cues"" human-robot interaction ... six items",Web search,2026-12-16,2,0,item wording not found,hri_search_log.json
+IEEE DataPort dataset human-robot interaction physiological signals EDA ECG social robot emotion,Web search (IEEE DataPort),2026-12-16,2,0,only non-robot affect datasets surfaced; IEEE DataPort item DS118 found via DataCite; DataPort downloads require login,hri_search_log.json
+Kaggle dataset human robot interaction physiological OR attractiveness OR uncanny valley robot faces ratings,Web search (Kaggle),2026-12-16,2,0,no Kaggle HRI physiological/attraction dataset surfaced,hri_search_log.json
+open dataset android robot Geminoid OR Erica physiological skin conductance,Web search,2026-12-16,2,0,no android/Geminoid physiological dataset found,hri_search_log.json
+PhysioNet robot / human-robot,PhysioNet (via DataCite/web search),2026-12-16,0,0,no PhysioNet HRI database identified in DataCite or web results,hri_search_log.json
+human-robot interaction dataset physiological,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
+HRI dataset EEG robot,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
+uncanny valley dataset,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
+robot attractiveness,GitHub search/repositories (gh api),2026-12-16,24,0,total=24; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
+social robot engagement dataset,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
+human robot interaction eye tracking dataset,GitHub search/repositories (gh api),2026-12-16,1,0,total=1; only analysis code / AFFECT-HRI derivative / ErrP-HRI (BCI) found; uncanny-valley-eeg analysis repo linked to DS105,hri_search_log.json
+seed exclusion,scope rule,2026-12-16,0,0,"AFFECT-HRI, OSF htzny, OSF rv8xg, MultiPhysio-HRC, SenseCobot (incl. SenseCobotFusion), HRI-SENSE, MHHRI seen in results but not re-audited (other agent).",hri_search_log.json
+"OSF API list files nodes htzny, rv8xg, uswd2 (recursive)",api.osf.io,2026-12-16,3,3,All public; small tabular files downloaded and inspected.,seeds_search_log.json
+Europe PMC core search by DOI for 20 seed papers,Europe PMC REST,2026-12-16,20,7,"Frequent HTTP 503; switched to OpenAlex for metadata, fetched 7 PMC full-text XMLs (PMC8099132, PMC6491769, PMC8873380, PMC10757042, PMC12117049, PMC10909527, PMC10123290).",seeds_search_log.json
+"OpenAlex works by DOI (title, year, OA status, abstracts) for 20 seed DOIs",OpenAlex,2026-12-16,20,20,Used for abstracts of non-PMC papers.,seeds_search_log.json
+Semantic Scholar openAccessPdf for non-PMC seeds,Semantic Scholar API,2026-12-16,9,0,OA PDFs on Springer/MDPI/T&F/SAGE returned 403/406/bot challenge - not bypassed.,seeds_search_log.json
+DataCite: mouse tracking robots; RIRS; creators Stapels/Szczuka/Strathearn/Balazadeh; 'Hot for robots'; relatedIdentifier s12369-024-01112-6,DataCite API,2026-12-16,54,1,Only htzny confirmed; no data DOIs for other seeds.,seeds_search_log.json
+"OSF title search: ambivalen, Torn Between Love, intimacy receptivity, robot intimacy, sex robot, self-disclos, gynoid, Not only the lonely, companion robot",api.osf.io nodes/registrations,2026-12-16,300,2,"Kept 9qnct (RIRS Arabic, DS020) and x3pna (Sex robots & personality, DS021).",seeds_search_log.json
+"OSF user nodes Kajonius (cd5nv), Balazadeh (k6qrz)",api.osf.io,2026-12-16,2,0,No RIRS data.,seeds_search_log.json
+"web search: data availability for mouse-tracking, RIRS, Liang 2026, Strathearn 2020, Szczuka 2017, cercor bhae011, mar.21975, Mou 2023, Topoglu 2026, Witkower 2026",web_search,2026-12-16,22,3,Found Zenodo 20942415 (DS018) and OSF mxfn2 view-only link (DS013); Lund thesis for RIRS N.,seeds_search_log.json
+"Zenodo record metadata 20942415, 18668043, 8363762/10124005, 14221138/14753191, 14267885",zenodo.org/api via web_fetch,2026-12-16,5,4,File lists/sizes/md5 captured; small docs downloaded for MultiPhysio-HRC and SenseCobotFusion.,seeds_search_log.json
+MultiPhysio-HRC dataset,web_search,2026-12-16,2,1,DS014.,seeds_search_log.json
+SenseCobot dataset,web_search,2026-12-16,2,1,DS015 (SenseCobot + SenseCobotFusion merged).,seeds_search_log.json
+HRI-SENSE dataset,web_search,2026-12-16,2,1,DS016.,seeds_search_log.json
+MHHRI multimodal human-human-robot interaction dataset,web_search + Cambridge project page + DataCite,2026-12-16,3,1,DS017; access by emailed EULA agreement.,seeds_search_log.json
+fNIRS robot intimacy / romantic robot / sex robot attraction,web_search (2 queries) + Europe PMC,2026-12-16,44,2,No fNIRS study of robot intimacy/romance found; kept DS018 (fNIRS+oxytocin social HRI) and DS028 (fNIRS uncanniness).,seeds_search_log.json
+Europe PMC: robot AND (social|physical|interpersonal attraction) AND (skin conductance|heart rate|eye tracking|EEG|physiolog*) 2017-2026,Europe PMC REST,2026-12-16,19,1,Only PMC8099132 (DS005) relevant.,seeds_search_log.json
+TU Wien research data record frswc-4dn44,researchdata.tuwien.ac.at API,2026-12-16,1,1,Files restricted (DS024).,seeds_search_log.json
+GitHub hcuve/ASAS repository tree,gh api,2026-12-16,1,1,DS023; no licence file.,seeds_search_log.json
+PLOS ONE S1 Dataset pone.0249554.s002,journals.plos.org supplementary,2026-12-16,1,1,Downloaded 49 KB xlsx; item-level IAS + SAM + PANAS + behaviour (DS005).,seeds_search_log.json
+"Crossref verification of linked publications (x3pna CHB 2022, SenseCobot HRI 2024, MultiPhysio robotics14120184, HRI-SENSE, MHHRI TAFFC)",Crossref,2026-12-16,12,5,RIRS Arabic (9qnct) publication not found.,seeds_search_log.json

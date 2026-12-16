@@ -1,0 +1,2376 @@
+[
+ {
+  "dataset_id": "DS200",
+  "name": "Hot for Robots! Sexual arousal and willingness to have sex/love/relationships/friendship with robots (Dube et al.)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/htzny/",
+  "download_files": [
+   {
+    "name": "SexualArousal_Robots_DataJSR.SAV",
+    "url": "https://osf.io/download/x5kry/",
+    "size_bytes": 24483,
+    "md5": "c79f51ed3f535d345bcb825c5fa87c9d"
+   }
+  ],
+  "linked_publication_doi": "10.1080/00224499.2022.2142190",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": 321,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 online session per participant (pre/post sexual-arousal induction)",
+  "n_observations": "INSPECTED: 321 rows (one per participant; 319 with robot-intention items at both time points); willingness items at T_A (pre) and T_B (post) + arousal/sexual arousal/valence at 3 time points",
+  "n_features": "INSPECTED: 45 variables (demographics; robot sex/love/relationship/friendship willingness pre & post; human counterparts; arousal, sexual arousal, valence 0-10 at 3 times; pornography exposure; difference scores)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual",
+    "romantic"
+   ],
+   "instrument": "Single items: willingness to have sex with / love / be in a relationship with a robot (RoboSexA/B, RoboLovA/B, RoboRelA/B; 0-5), plus friendship and human-target control items",
+   "item_level": true,
+   "construct_validity": "Ad hoc single-item behavioural-intention measures of desire for sexual/romantic relationship with a robot (meets construct rule: desire for romantic/sexual relationship with the robot); no validated attraction scale; robot is described, not physically present."
+  },
+  "physiological": [],
+  "emotional": [
+   "self-reported general arousal (0-10) x3",
+   "self-reported sexual arousal (0-10) x3",
+   "valence (0-10) x3",
+   "experimental sexual-arousal induction (within-subject pre/post)"
+  ],
+  "behavioral": [],
+  "individual": [
+   "age",
+   "gender",
+   "ethnicity",
+   "education",
+   "religiosity",
+   "pornography use"
+  ],
+  "robot": [
+   "hypothetical/described sex robot (no physical robot)"
+  ],
+  "raw_media_only": false,
+  "participant_id": false,
+  "session_id": false,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "SPSS .sav",
+  "total_size_bytes": 24483,
+  "version": "OSF node modified 2022-07-08",
+  "license": "not stated on OSF node",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "No variable labels/value labels in .sav; item wording must be taken from the JSR paper. Row = participant (no ID column). Emotional modality is self-report only (no physiology).",
+  "leakage_risks": "Within-subject pre/post design: split by participant (rows) not by time point.",
+  "cross_dataset_compatibility": "Item-level robot sex/love intention items comparable to DS201/DS202 (same lab family for DS201).",
+  "storage_compute": "Trivial (<25 KB).",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/htzny/",
+   "https://api.osf.io/v2/nodes/htzny/files/osfstorage/",
+   "https://doi.org/10.1080/00224499.2022.2142190"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Attraction-like (sexual/romantic desire toward robots) item-level labels paired within the same participants with an experimentally manipulated, self-reported emotional modality (arousal/sexual arousal/valence). No physiology or behaviour, so not A; useful for subjective attraction-vs-affect discordance only at self-report level.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "PARTIAL",
+   "N06": "PARTIAL",
+   "note": "Discordance only between two self-report channels; no physiological/behavioural channel."
+  },
+  "exclusion_reason": "",
+  "notes": "Dube, Williams, Santaguida, Hu, Gadoury, Yim, Vachon & Johnson (2022). Aggregates only reported here (mean RoboSexA 1.48 -> RoboSexB 2.08 on 0-5 scale). Linked DOI verified via Crossref (2022)."
+ },
+ {
+  "dataset_id": "DS201",
+  "name": "Sex robots & personality: It is more about sex than robots (Dube et al., CHB 2022)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/x3pna/",
+  "download_files": [
+   {
+    "name": "SexRobots&Personality_DataAnonymizedOSF.sav",
+    "url": "https://osf.io/download/sr85w/",
+    "size_bytes": 248821,
+    "md5": "fa842be7f0692009317c40ef6031ba84"
+   }
+  ],
+  "linked_publication_doi": "10.1016/j.chb.2022.107403",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": 492,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 online survey",
+  "n_observations": "INSPECTED: 492 rows (one per respondent); robot items answered by 382-460 respondents",
+  "n_features": "INSPECTED: 134 variables (Big Five mini-IPIP, sociosexuality, technophilia/technology attitudes, sexual sensation seeking, sex-robot use willingness and 21 appropriateness-of-use items)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual",
+    "romantic"
+   ],
+   "instrument": "Items RoboTry (willingness to try a sex robot, 0-5), RoboUseReg (regular use), RobLove (could love a robot, 0-5), NonSxRoboHave; HaveSxR1/LoveR2/MarryR3 within a 21-item appropriateness-of-uses scale (1-7)",
+   "item_level": true,
+   "construct_validity": "Willingness/love items approximate sexual/romantic desire toward robots; the 21-item appropriateness scale measures acceptance (NOT attraction). Item wording not embedded in file (no labels) - verify against paper."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [
+   "age",
+   "gender identity",
+   "ethnicity",
+   "religion/religiosity",
+   "education",
+   "income",
+   "mini-IPIP Big Five",
+   "sociosexual orientation (SOI)",
+   "technology attitudes (TTQ)",
+   "sexual sensation seeking",
+   "sexual boredom (B4S)"
+  ],
+  "robot": [
+   "hypothetical sex robot (no physical robot)"
+  ],
+  "raw_media_only": false,
+  "participant_id": false,
+  "session_id": false,
+  "condition_labels": false,
+  "paired_same_participants": "unclear",
+  "format": "SPSS .sav",
+  "total_size_bytes": 248821,
+  "version": "",
+  "license": "not stated on OSF node",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Variable labels largely absent; value labels absent. Mix of 0-5 and 1-7 scales.",
+  "leakage_risks": "Cross-sectional; none beyond standard.",
+  "cross_dataset_compatibility": "Same research group as DS200; personality covariates support N04 heterogeneity analyses (survey only).",
+  "storage_compute": "Trivial.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/x3pna/",
+   "https://doi.org/10.1016/j.chb.2022.107403"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Attraction-like questionnaire items only; no physiological/behavioural/emotional modality.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "PARTIAL",
+   "N06": "PARTIAL",
+   "note": "Survey-only; supports construct/heterogeneity work, not discordance."
+  },
+  "exclusion_reason": "",
+  "notes": "Linked DOI verified via Crossref (2022)."
+ },
+ {
+  "dataset_id": "DS202",
+  "name": "Technically in Love: individual differences in sexual and platonic relationships with robots",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/rv8xg/",
+  "download_files": [
+   {
+    "name": "R Script and Data/Participant Data.csv",
+    "url": "https://osf.io/download/93ex2/",
+    "size_bytes": 321131,
+    "md5": "8d1cd5f9caa23cbbcd332d7e4a66c3c6"
+   },
+   {
+    "name": "R Script and Data/R Script for Replication.R",
+    "url": "https://osf.io/download/ry298/",
+    "size_bytes": 34670,
+    "md5": "aa2c75ba4079e19b4ec57094fe939eab"
+   },
+   {
+    "name": "R Script and Data/.RData",
+    "url": "https://osf.io/download/xwh57/",
+    "size_bytes": 2917960,
+    "md5": "11004c6f6bb1bbe14e54b9774f959fc1"
+   }
+  ],
+  "linked_publication_doi": "10.1177/02654075241234377",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 222,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 online survey",
+  "n_observations": "INSPECTED: 222 rows (one per respondent)",
+  "n_features": "INSPECTED: 116 columns (SOI, RCBS, IPIP openness, ambivalent sexism, SDO, friendship-quality scale toward robot (FQS, 17 items), interest in sex with a robot (ROBO_ASEX, 7 items), NSSS sexual satisfaction, demographics)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual"
+   ],
+   "instrument": "ROBO_ASEX_1..7: 7-item 'interest in sex with a robot' scale (7-point agreement; averaged ROBO.ASEX.Avg in replication script); FQS robot-friendship items (platonic)",
+   "item_level": true,
+   "construct_validity": "Ad hoc multi-item sexual-interest scale (omega computed in script); targets desire for sexual relationship with a robot -> meets construct rule. Item text not in CSV (labels only as text responses)."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [
+   "age",
+   "gender",
+   "country",
+   "education",
+   "ethnicity",
+   "relationship status",
+   "sociosexuality",
+   "ambivalent sexism",
+   "social dominance orientation",
+   "openness"
+  ],
+  "robot": [
+   "hypothetical robot partner (no physical robot)"
+  ],
+  "raw_media_only": false,
+  "participant_id": false,
+  "session_id": false,
+  "condition_labels": false,
+  "paired_same_participants": "unclear",
+  "format": "CSV (text-coded Likert) + R script + RData",
+  "total_size_bytes": 3273761,
+  "version": "",
+  "license": "CC-BY 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Likert responses stored as text; recoding defined in R script. Corrigendum exists (10.1177/02654075241246043).",
+  "leakage_risks": "None special.",
+  "cross_dataset_compatibility": "Comparable sexual-interest-in-robot construct with DS200/DS201.",
+  "storage_compute": "Trivial.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/rv8xg/",
+   "https://osf.io/8wqxp/",
+   "https://doi.org/10.1177/02654075241234377"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Item-level robot sexual-attraction scale; survey only.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "PARTIAL",
+   "N06": "PARTIAL",
+   "note": "Survey-only."
+  },
+  "exclusion_reason": "",
+  "notes": "Total size = csv + R script + RData listed sizes (excludes output CSV/PNGs). Linked DOI verified via Crossref (2024)."
+ },
+ {
+  "dataset_id": "DS203",
+  "name": "Five Minutes to Love: self-disclosure, attraction and skin-conductance synchrony in real speed-dating events (NL/US/CN)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/9dhfm/",
+  "download_files": [
+   {
+    "name": "Study 1 - USPhysio/RawData/MASTER_NL_US_CN_Speed_dates_Sept_2023_During_Survey.sav",
+    "url": "https://osf.io/download/6721db17d8a815a07ebfa9f9/",
+    "size_bytes": 148479,
+    "md5": "d00a7a9751350379b5da6b6253d049e7"
+   },
+   {
+    "name": "Study 1 - USPhysio/RawData/Session_Times_NL_US_Sept 2023.xlsx",
+    "url": "https://osf.io/download/6721db162ccaf283328700dd/",
+    "size_bytes": 113275,
+    "md5": "75bd9691b98b9a4dd0c9b15600af19a9"
+   },
+   {
+    "name": "Study 1 - USPhysio/RawData/readme.txt",
+    "url": "https://osf.io/download/6721db1728fca17491870992/",
+    "size_bytes": 306,
+    "md5": "2feb07b6a9b826ac5f3ba904a65780d9"
+   },
+   {
+    "name": "Study 1 - USPhysio/RawData/0.RawData.zip (Empatica per-participant folders)",
+    "url": "https://osf.io/download/6721de612ccaf283328702b7/",
+    "size_bytes": 179013939,
+    "md5": "5f07c3295486e04f160cd74d34fc7f81"
+   },
+   {
+    "name": "Study 1 - USPhysio/ProcessedData/2.ProcessedData.zip",
+    "url": "https://osf.io/download/ya5nq/",
+    "size_bytes": 192982976,
+    "md5": "4a892ce934a680e9e2abc8fea382707c"
+   },
+   {
+    "name": "Study 1 - USPhysio/Scripts&Tools/1.Scripts&Tools.zip",
+    "url": "https://osf.io/download/z8mku/",
+    "size_bytes": 13274,
+    "md5": "9193e9e2be39c9253e751186b88e3cd5"
+   }
+  ],
+  "linked_publication_doi": "10.22541/au.177089775.50810095/v1",
+  "year_published": 2026,
+  "collection_period": "2022-03..2022-11 (survey StartDate range, INSPECTED)",
+  "n_participants_independent": 316,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "multiple speed-dating events (6 events with physiology in NL/US session table); up to 10 rounds per event",
+  "n_observations": "INSPECTED: during-date survey 2,280 actor-date rows, 316 unique actor IDs (NL 79, US 117, CN 120); physiology session table 857 dates, 178 unique persons (NL BUAS 352 dates, US BYU 505 dates); preprint analyses SCR for 505 five-minute encounters (PAPER)",
+  "n_features": "Per date: attraction to date (1-5), perceived partner disclosure, contact-sharing decision (match), disclosure condition (low/high), round, sex; SCR/EDA from Empatica (raw/processed zips, not downloaded)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic",
+    "attractiveness"
+   ],
+   "instrument": "Post-date single item 'How attractive did you find this person?' (1-5) per date; plus binary contact-share (yes/no) choice",
+   "item_level": true,
+   "construct_validity": "Single-item rated attraction of a human date partner; dyadic round-robin structure; human-human (not robot)."
+  },
+  "physiological": [
+   {
+    "signal": "EDA/skin conductance (SCR)",
+    "sampling_rate_hz": "",
+    "device": "Empatica wristband (per OSF readme); sampling rate not verified"
+   }
+  ],
+  "emotional": [
+   "SCR-derived arousal (paper)"
+  ],
+  "behavioral": [
+   "contact-information sharing decision (mutual match)",
+   "perceived/manipulated self-disclosure"
+  ],
+  "individual": [
+   "sex",
+   "country"
+  ],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "SPSS .sav, XLSX, ZIP (Empatica CSV folders)",
+  "total_size_bytes": 372272249,
+  "version": "",
+  "license": "not stated on OSF node",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "999 used as missing code in session table attractiveness; physiology only for NL+US events. Raw/processed zips >50 MB each, not downloaded (quota rule).",
+  "leakage_risks": "Dyadic/round-robin: each person contributes up to 10 dates and appears as both actor and partner - group CV by participant AND event.",
+  "cross_dataset_compatibility": "Comparator for DS207/DS210/DS211 (attraction + EDA synchrony); human-human only.",
+  "storage_compute": "~372 MB total; EDA time-series light compute.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/9dhfm/",
+   "https://api.osf.io/v2/nodes/9dhfm/files/osfstorage/",
+   "https://doi.org/10.22541/au.177089775.50810095/v1"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-human attraction ratings paired with EDA and choice behaviour in the same participants; ideal methodological comparator for discordance indices but not human-robot.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Template for attraction-physiology discordance in human-human dating; transfer to HRI requires robot data."
+  },
+  "exclusion_reason": "",
+  "notes": "Authorea preprint (Shahvali, Mitas, Boode, Ward, Liu, Li 2026). Linked DOI verified via Crossref (2026)."
+ },
+ {
+  "dataset_id": "DS204",
+  "name": "Lonely young adults' perception of interactive technologies with varying human-likeness (NAO vs Alexa lab experiment)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/nzs5v/",
+  "download_files": [
+   {
+    "name": "MA-Study_Dataset_20240311.sav",
+    "url": "https://osf.io/download/6aw3h/",
+    "size_bytes": 27443,
+    "md5": "cb6ff5251565628e0b35b0d3b53ca8c6"
+   },
+   {
+    "name": "MA-Study_Questionnaire_EN.pdf",
+    "url": "https://osf.io/download/k8xp6/",
+    "size_bytes": 323257,
+    "md5": "77b83b227454a652d3bc5513cc8b3e35"
+   },
+   {
+    "name": "MA-Study_Script_EN.pdf",
+    "url": "https://osf.io/download/rmk5p/",
+    "size_bytes": 149720,
+    "md5": "67674e6a18d677b7fe11ccf049eeec56"
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 101,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 lab interaction",
+  "n_observations": "INSPECTED: 101 rows, 101 IDs; 2x2 between design (robot NAO vs voice assistant; human-like vs machine-like communication)",
+  "n_features": "INSPECTED: 57 variables (interaction evaluation, sociability, competence, rejection, loneliness, technical affinity, manipulation checks)",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (interaction evaluation/enjoyment, sociability and competence ratings only)",
+   "item_level": false,
+   "construct_validity": "Evaluation/liking-type items; not attraction."
+  },
+  "physiological": [],
+  "emotional": [
+   "state loneliness",
+   "rejection"
+  ],
+  "behavioral": [],
+  "individual": [
+   "age",
+   "gender",
+   "education",
+   "technical affinity",
+   "prior experience",
+   "rejection sensitivity",
+   "social loneliness"
+  ],
+  "robot": [
+   "NAO",
+   "Amazon Alexa",
+   "communication style human-like vs machine-like"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": "unclear",
+  "format": "SPSS .sav + PDF questionnaire",
+  "total_size_bytes": 500420,
+  "version": "",
+  "license": "not stated on OSF node",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/nzs5v/",
+   "https://osf.io/7avf8/"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "No attraction instrument and no physiological/behavioural recording.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No attraction measure (evaluation/sociability/competence only); self-report only.",
+  "notes": "Retained as screened negative; variable labels German/English."
+ },
+ {
+  "dataset_id": "DS205",
+  "name": "Uncanny Valley Effect: Electrophysiological Measures - EEG data (Yamaguchi)",
+  "repository": "Dataverse",
+  "dataset_doi": "10.7910/DVN/ZTCWPG",
+  "landing_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZTCWPG",
+  "download_files": [
+   {
+    "name": "behavioural_s01_1.csv (one of 38 per-subject behavioural CSVs)",
+    "url": "https://dataverse.harvard.edu/api/access/datafile/11033870",
+    "size_bytes": 79251,
+    "md5": "d074c8d4ce0693d3dea77d67fd0cd7ff"
+   },
+   {
+    "name": "EEG files (153 files total, up to 1.72 GB each)",
+    "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/ZTCWPG",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1080/10447318.2026.2621278",
+  "year_published": 2025,
+  "collection_period": "2023 (behavioural file dates, INSPECTED s01: 2023-05-02)",
+  "n_participants_independent": 38,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "1 EEG session per participant",
+  "n_observations": "INSPECTED s01: 452 trial rows; robot-face trials with face human-likeness (picH) and likability (picL) norms, response, RT, accuracy",
+  "n_features": "Trial-level: picID, picH, picL, response, RT, ACC; EEG raw (format not inspected)",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (stimulus-level human-likeness/likability norms; liking is not attraction)",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [
+   {
+    "signal": "EEG",
+    "sampling_rate_hz": "not reported",
+    "device": "not reported"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "RT",
+   "accuracy",
+   "categorisation responses"
+  ],
+  "individual": [
+   "age",
+   "gender"
+  ],
+  "robot": [
+   "robot face images (stimuli at https://osf.io/pf3j7/)",
+   "mechano-humanness level"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": "unclear",
+  "format": "CSV + EEG binaries",
+  "total_size_bytes": 56039519893,
+  "version": "",
+  "license": "CC BY-NC-ND 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Large EEG volume (~56 GB). No attraction rating.",
+  "leakage_risks": "Stimulus-level norms derived from other samples; avoid using picL as participant label.",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "~56 GB; EEG preprocessing heavy.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://doi.org/10.7910/DVN/ZTCWPG",
+   "https://osf.io/dnbhg/"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Psychophysiological (EEG) + behavioural responses to robot faces without a direct attraction label.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Could support robot-appearance physiology models only."
+  },
+  "exclusion_reason": "",
+  "notes": "PsyArXiv preprint 10.31234/osf.io/xtb3k_v2. Linked DOI verified via Crossref (2026)."
+ },
+ {
+  "dataset_id": "DS206",
+  "name": "Uncanny Valley Effect: explicit and implicit measures (affective priming, SC-IAT) of robot faces (Yamaguchi et al., IJHCS 2025)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/3ae2k/",
+  "download_files": [
+   {
+    "name": "Data and analysis/study1_data.csv",
+    "url": "https://osf.io/download/2extn/",
+    "size_bytes": 154888,
+    "md5": "d4a8efec1c40b301b30c14216369c5dc"
+   },
+   {
+    "name": "Data and analysis/study2_data.csv",
+    "url": "https://osf.io/download/uxp3h/",
+    "size_bytes": 2460066,
+    "md5": "fe7e49fee6e4c37463ba3227d857aaad"
+   },
+   {
+    "name": "Data and analysis/study3_data.csv",
+    "url": "https://osf.io/download/yuczr/",
+    "size_bytes": 3300757,
+    "md5": "36fe05c0c3f4085822413a7741c63f9f"
+   },
+   {
+    "name": "Robot faces/robot faces.zip (images, not downloaded)",
+    "url": "https://osf.io/download/p5vru/",
+    "size_bytes": 7091316,
+    "md5": "daf107012f7b2d152d4ec6999d3d5031"
+   }
+  ],
+  "linked_publication_doi": "10.1016/j.ijhcs.2024.103443",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 329,
+  "n_participants_basis": "ESTIMATE",
+  "n_sessions": "3 independent studies",
+  "n_observations": "INSPECTED: Study1 207 participants x ~100 faces (human-likeness _H and likability _L ratings); Study2 63 participants, 29,610 priming trials; Study3 59 participants, 37,760 SC-IAT trials (sum 329 assumes disjoint samples - not verified)",
+  "n_features": "Ratings per face (H, L); trial-level RT/accuracy with prime/face human-likeness and likability",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (likability and human-likeness ratings of robot faces)",
+   "item_level": false,
+   "construct_validity": "Likability != attraction per protocol."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "affective priming RT/accuracy",
+   "single-category IAT RT/accuracy"
+  ],
+  "individual": [
+   "age",
+   "gender"
+  ],
+  "robot": [
+   "Mathur & Reichling robot-face set (faces zip)",
+   "mechano-humanness"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": "unclear",
+  "format": "CSV + R scripts + Inquisit programs",
+  "total_size_bytes": 21007158,
+  "version": "",
+  "license": "CC-BY 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Study samples may overlap - verify in paper before summing N.",
+  "leakage_risks": "Face-level norms reused across studies.",
+  "cross_dataset_compatibility": "Same face set as DS219/DS220 (Mathur faces).",
+  "storage_compute": "Small.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/3ae2k/",
+   "https://osf.io/rkp7a/",
+   "https://doi.org/10.1016/j.ijhcs.2024.103443"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Implicit behavioural (RT) responses + likability ratings to robot faces; no attraction label.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Explicit-vs-implicit liking dissociation is conceptually analogous to discordance, but construct is liking."
+  },
+  "exclusion_reason": "",
+  "notes": "Total size = sum of all listed OSF files incl. faces zip and programs. Linked DOI verified via Crossref (2025)."
+ },
+ {
+  "dataset_id": "DS207",
+  "name": "Social and nonsocial synchrony are interrelated and romantically attractive (Cohen, Abargil, Ahissar & Atzil 2024) - speed-dating EDA synchrony",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/nzhv6/",
+  "download_files": [
+   {
+    "name": "Data_dates_Cohen et al.xlsx",
+    "url": "https://osf.io/download/r2mbz/",
+    "size_bytes": 12841,
+    "md5": "ea7c75ffa772e47a3c05164f219e2be4"
+   },
+   {
+    "name": "Data_subjects_Cohen et al.xlsx",
+    "url": "https://osf.io/download/szh5a/",
+    "size_bytes": 9943,
+    "md5": "e5e9cde610bdac1a18252c117699c55f"
+   },
+   {
+    "name": "EDA_online_Cohen et al.xlsx",
+    "url": "https://osf.io/download/bdpa3/",
+    "size_bytes": 24012,
+    "md5": "bde47ddc480a440a71d3f726178f2184"
+   },
+   {
+    "name": "Data_online_Cohen et al.xlsx",
+    "url": "https://osf.io/download/hpm3a/",
+    "size_bytes": 15470,
+    "md5": "777b31a09e33d84cbb4ca85df3dee27d"
+   },
+   {
+    "name": "Codings_Cohen et al.xlsx",
+    "url": "https://osf.io/download/hbw6k/",
+    "size_bytes": 14813,
+    "md5": "1422f416971fab5d75304d513226b867"
+   },
+   {
+    "name": "analyses.R",
+    "url": "https://osf.io/download/nzvx9/",
+    "size_bytes": 45252,
+    "md5": "ab41d032c769b274847536e44f2fc4ac"
+   }
+  ],
+  "linked_publication_doi": "10.1038/s44271-024-00109-1",
+  "year_published": 2024,
+  "collection_period": "not reported",
+  "n_participants_independent": 48,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "lab speed-dating runs (4 dates per participant, round-robin)",
+  "n_observations": "INSPECTED: 48 subjects; 85 dates with man/woman attraction, motivation, EDA synchrony (2-min/5-min) and arousal; separate online experiment (paper N=144 raters) EDA stimulus file 368 rows",
+  "n_features": "Date-level: attraction (each partner), motivation, EDA synchrony indices, arousal; subject-level: age, gender, sensorimotor asynchrony",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic",
+    "attractiveness"
+   ],
+   "instrument": "Post-date romantic attraction rating per partner (girl_attraction/boy_attraction)",
+   "item_level": true,
+   "construct_validity": "Single-item rated romantic attraction toward human partner."
+  },
+  "physiological": [
+   {
+    "signal": "EDA (derived synchrony and arousal only; raw not shared)",
+    "sampling_rate_hz": "not reported",
+    "device": "not reported in files"
+   }
+  ],
+  "emotional": [
+   "EDA-derived arousal"
+  ],
+  "behavioral": [
+   "sensorimotor (tapping) asynchrony"
+  ],
+  "individual": [
+   "age",
+   "gender"
+  ],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "XLSX + R",
+  "total_size_bytes": 122331,
+  "version": "",
+  "license": "not stated on OSF node",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Only derived features; no raw EDA time series.",
+  "leakage_risks": "Dyadic structure: group by participant and run.",
+  "cross_dataset_compatibility": "Same lab as DS211 (Atzil); comparable to DS203/DS210.",
+  "storage_compute": "Trivial.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/nzhv6/",
+   "https://doi.org/10.1038/s44271-024-00109-1"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-human attraction + physiological synchrony in same participants; comparator only.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Small N; derived features."
+  },
+  "exclusion_reason": "",
+  "notes": "Linked DOI verified via Crossref (2024)."
+ },
+ {
+  "dataset_id": "DS208",
+  "name": "Visual attention to faces during attractiveness and formidability judgements (eye tracking; Patkova et al. 2025)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/q6jt7/",
+  "download_files": [
+   {
+    "name": "jamovi files and data.zip",
+    "url": "https://osf.io/download/pg2jn/",
+    "size_bytes": 1603522,
+    "md5": "4ce4ec1f505816d33179820c4a9ccaa7"
+   },
+   {
+    "name": "Supplementary Material.xlsx",
+    "url": "https://osf.io/download/8hjqs/",
+    "size_bytes": 149367,
+    "md5": "836bfc595a730a645c43f23565af293d"
+   }
+  ],
+  "linked_publication_doi": "10.1007/s10508-025-03086-6",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": 77,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 lab eye-tracking session",
+  "n_observations": "INSPECTED: 77 unique rater IDs (40 women, 37 men per paper) x 45 male target faces x AOIs; 3,465 rows in whole-face dwell file",
+  "n_features": "ID_rater, Rater_sex, ID_target, target attractiveness level (low/medium/high), AOI, dwell time, fixation count",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Rated facial attractiveness of human male faces (target attractiveness levels derived from ratings); participant's own trial ratings not confirmed in shared jamovi files",
+   "item_level": "unclear",
+   "construct_validity": "Rated attractiveness of human faces (stimulus-level)."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "eye tracking: dwell time, fixation count per AOI"
+  ],
+  "individual": [
+   "rater sex"
+  ],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": "unclear",
+  "format": "jamovi .omv (zip) + XLSX",
+  "total_size_bytes": 2037453,
+  "version": "",
+  "license": "CC-BY 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Data embedded in jamovi files; participant-level attractiveness responses may not be included (only target level).",
+  "leakage_risks": "Target faces repeated across raters.",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/q6jt7/",
+   "https://doi.org/10.1007/s10508-025-03086-6"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-face attractiveness with eye-tracking behaviour; comparator for gaze-attraction modelling.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Gaze features comparator."
+  },
+  "exclusion_reason": "",
+  "notes": "Part of larger fMRI/eye-tracking project (preregistration osf.io/5fnc2). Linked DOI verified via Crossref (2025)."
+ },
+ {
+  "dataset_id": "DS209",
+  "name": "Beauty in the eyes and the hand of the beholder: eye- and mouse-tracking responses to facial attractiveness (Faust et al. 2019)",
+  "repository": "Mendeley",
+  "dataset_doi": "10.17632/3hc25tg9pp.1",
+  "landing_url": "https://data.mendeley.com/datasets/3hc25tg9pp/1",
+  "download_files": [
+   {
+    "name": "eye tracking_long format.sav",
+    "url": "https://data.mendeley.com/public-files/datasets/3hc25tg9pp/files/8a11a956-0f63-4a3c-94a8-63133c54ef7c/file_downloaded",
+    "size_bytes": 72193,
+    "md5": ""
+   },
+   {
+    "name": "Eyetracking.sav",
+    "url": "https://data.mendeley.com/public-files/datasets/3hc25tg9pp/files/d0b818ff-f7be-49e6-919c-69752d5493bd/file_downloaded",
+    "size_bytes": 303698,
+    "md5": ""
+   },
+   {
+    "name": "Mousetracking.sav",
+    "url": "https://data.mendeley.com/public-files/datasets/3hc25tg9pp/files/31f29d91-c9e9-4a77-b6e5-9524d1d410a3/file_downloaded",
+    "size_bytes": 790269,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1016/j.jesp.2019.103884",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Facial attractiveness of human face stimuli (rated); details in JESP paper",
+   "item_level": "unclear",
+   "construct_validity": "Stimulus attractiveness (human faces)."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "eye tracking",
+   "mouse/hand movement trajectories"
+  ],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "SPSS .sav x3",
+  "total_size_bytes": 1166160,
+  "version": "",
+  "license": "CC BY 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "File download returned HTTP 403 to scripted client (not bypassed); sha256 hashes available in Mendeley API.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://data.mendeley.com/datasets/3hc25tg9pp/1",
+   "https://doi.org/10.1016/j.jesp.2019.103884"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-face attractiveness with eye + hand movement behaviour; comparator.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Comparator only."
+  },
+  "exclusion_reason": "",
+  "notes": "Mendeley sha256: Eyetracking.sav fede69a0...; Mousetracking.sav 3a897d7a...; long format 8129837b... Linked DOI verified via Crossref (2019)."
+ },
+ {
+  "dataset_id": "DS210",
+  "name": "Physiological synchrony is associated with attraction in a blind date setting (Prochazkova et al. 2021) - DataverseNL",
+  "repository": "Dataverse",
+  "dataset_doi": "10.34894/RFUGGD",
+  "landing_url": "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/RFUGGD",
+  "download_files": [
+   {
+    "name": "8 files (5x .7z, 3x .docx) - names not retrievable (DataverseNL bot protection)",
+    "url": "https://doi.org/10.34894/RFUGGD",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.1038/s41562-021-01197-3",
+  "year_published": 2021,
+  "collection_period": "not reported",
+  "n_participants_independent": 142,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 dating session per dyad (first impression + 2 x 2-min interactions, verbal and non-verbal)",
+  "n_observations": "PAPER: 142 participants (71 opposite-sex dyads); 69 dyads in behavioural and 54 dyads in physiological analysis; attraction ratings at 3 time points; HR/SC/gaze resampled to 10 Hz",
+  "n_features": "HR (ECG), skin conductance, eye-tracking AOI hits (Tobii glasses), facial expressions (smiles, laughter), attraction ratings, demographics",
+  "attraction": {
+   "present": true,
+   "types": [
+    "other"
+   ],
+   "instrument": "Repeated partner attraction ratings after first impression and after each 2-min interaction (exact items per paper Methods; not verified at item level)",
+   "item_level": "unclear",
+   "construct_validity": "Rated attraction toward human date partner; repeated measures."
+  },
+  "physiological": [
+   {
+    "signal": "ECG heart rate",
+    "sampling_rate_hz": 1000,
+    "device": "BIOPAC MP150 ECG2-R"
+   },
+   {
+    "signal": "skin conductance",
+    "sampling_rate_hz": 1000,
+    "device": "BIOPAC PPGED-R"
+   }
+  ],
+  "emotional": [
+   "facial expressions (smiles, laughter) coded from eye-tracker cameras"
+  ],
+  "behavioral": [
+   "eye gaze (Tobii Pro glasses)",
+   "mimicry",
+   "laughter/smiles"
+  ],
+  "individual": [
+   "age",
+   "gender",
+   "dating-app use"
+  ],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "7z archives + DOCX",
+  "total_size_bytes": 372302806,
+  "version": "",
+  "license": "CC0 1.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Scripted access to DataverseNL blocked by Anubis/DroneBL bot protection (not bypassed); file names/content not inspected. Archives 87 MB and 275 MB exceed per-file 50 MB inspection cap.",
+  "leakage_risks": "Dyadic; repeated ratings within dyad - group CV by dyad.",
+  "cross_dataset_compatibility": "Gold-standard human-human comparator for attraction-physiology-behaviour; same lab (Kret) as DS229.",
+  "storage_compute": "~372 MB; time-series preprocessing moderate.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.34894/RFUGGD",
+   "https://doi.org/10.1038/s41562-021-01197-3",
+   "https://scholarlypublications.universiteitleiden.nl/download/1887/3248710/1"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Attraction + physiology + emotion (expressions) + behaviour (gaze) paired in same participants - would be Tier A if it involved robots; human-human comparator.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "PARTIAL",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Paper explicitly reports dissociation between overt signals and attraction vs covert physiology - direct methodological template for discordance."
+  },
+  "exclusion_reason": "",
+  "notes": "Linked DOI verified via Crossref (2021)."
+ },
+ {
+  "dataset_id": "DS211",
+  "name": "Bio-behavioral synchrony as a potential mechanism for mate selection (Zeevi et al. 2022) - speed-date EDA + motion",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/5b246/",
+  "download_files": [],
+  "linked_publication_doi": "10.1038/s41598-022-08582-6",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "46 heterosexual speed dates (PAPER)",
+  "n_observations": "PAPER: 46 dates; EDA at 4 Hz (Empatica E4) and video-derived motion",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic",
+    "sexual"
+   ],
+   "instrument": "Post-date romantic and sexual attraction ratings",
+   "item_level": "unclear",
+   "construct_validity": "Rated romantic/sexual attraction toward human partner."
+  },
+  "physiological": [
+   {
+    "signal": "EDA",
+    "sampling_rate_hz": 4,
+    "device": "Empatica E4"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "body motion (video)"
+  ],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "ON_REQUEST",
+  "access_contact": "OSF project (osf.io/5b246) is private (HTTP 401); paper: data 'can become available upon request' to authors",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1038/s41598-022-08582-6",
+   "https://europepmc.org/article/PMC/PMC8938461"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-human attraction + EDA + behaviour; comparator; not openly accessible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Comparator; access on request."
+  },
+  "exclusion_reason": "",
+  "notes": "Do not contact (per task rules). Linked DOI verified via Crossref (2022)."
+ },
+ {
+  "dataset_id": "DS212",
+  "name": "MatchNMingle (Mingle part on 4TU.ResearchData; speed dates + cocktail party, wearables)",
+  "repository": "Other",
+  "dataset_doi": "10.4121/4e6fb106-5b00-4bf2-93ae-d80dbd3f626c",
+  "landing_url": "https://data.4tu.nl/datasets/4e6fb106-5b00-4bf2-93ae-d80dbd3f626c",
+  "download_files": [],
+  "linked_publication_doi": "10.1109/TAFFC.2018.2848914",
+  "year_published": 2021,
+  "collection_period": "not reported",
+  "n_participants_independent": 92,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "3 event days (32/30/30 participants)",
+  "n_observations": "METADATA: ~50-min mingle per day, 30 min annotated at 20 fps; PAPER (10.1109/TAFFC.2021.3138349): 399 speed dates between 72 subjects with attraction ratings and accelerometry",
+  "n_features": "Tri-axial acceleration, binary proximity, overhead video, HEXACO, manual social-action/position/F-formation annotations; speed-date responses (attraction/affiliation ratings) per TAFFC paper",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic",
+    "social",
+    "attractiveness"
+   ],
+   "instrument": "Speed-date questionnaires (e.g., would like to see again, romantic/friendship attraction ratings) - included in Match part per TAFFC 2018 paper; not confirmed in 4TU Mingle record",
+   "item_level": "unclear",
+   "construct_validity": "Rated interpersonal attraction toward human date partners."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "wearable tri-axial acceleration",
+   "binary proximity",
+   "manual social-action annotations",
+   "F-formations"
+  ],
+  "individual": [
+   "HEXACO personality"
+  ],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": true,
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "MAT, CSV, video",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "4TU Restrictive Licence (EULA)",
+  "access": "RESTRICTED",
+  "access_contact": "Signed EULA emailed to SPCLabDatasets-insy@tudelft.nl (as published on the 4TU landing page)",
+  "quality_notes": "4TU record covers the Mingle part; Match (speed-date) responses may require the same EULA route.",
+  "leakage_risks": "Shared events/days; group by participant and day.",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://data.4tu.nl/datasets/4e6fb106-5b00-4bf2-93ae-d80dbd3f626c",
+   "https://doi.org/10.1109/TAFFC.2018.2848914",
+   "https://doi.org/10.1109/TAFFC.2021.3138349"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-human attraction ratings paired with wearable behavioural sensing; comparator; no physiology.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Behavioural synchrony vs attraction comparator."
+  },
+  "exclusion_reason": "",
+  "notes": "Video present but tabular accelerometer/proximity also available. TAFFC article first online 2018; Crossref issue year 2021. Linked DOI verified via Crossref (2021)."
+ },
+ {
+  "dataset_id": "DS213",
+  "name": "Gaze behaviour toward women vs gynoid (sex) robots with robot attractiveness ratings (Szczuka & Kramer 2019)",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.3389/fpsyg.2019.00693",
+  "download_files": [],
+  "linked_publication_doi": "10.3389/fpsyg.2019.00693",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": 45,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 lab eye-tracking session",
+  "n_observations": "PAPER: 45 valid eye-tracking datasets (15 heterosexual men, 12 homosexual men, 18 heterosexual women) after excluding 4",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness",
+    "sexual"
+   ],
+   "instrument": "Ratings of the robots' attractiveness (and personality traits) alongside eye tracking of body regions",
+   "item_level": "unclear",
+   "construct_validity": "Rated (sexual) attractiveness of gynoid robots vs women."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "eye tracking (dwell time per body region)"
+  ],
+  "individual": [
+   "sexual orientation",
+   "gender",
+   "personality traits"
+  ],
+  "robot": [
+   "gynoid/sex robot images vs women images"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "not public",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "No data availability statement found in Europe PMC full text; no repository located.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://europepmc.org/article/PMC/PMC6491769"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Content would qualify as Tier B (robot attractiveness + eye-tracking, same participants) but data are not publicly available.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Highly relevant design; inaccessible."
+  },
+  "exclusion_reason": "",
+  "notes": "Flag for Research Lead: only via author request (not contacted). Linked DOI verified via Crossref (2019)."
+ },
+ {
+  "dataset_id": "DS214",
+  "name": "Not only the lonely: explicit and implicit evaluation of sex-robot attractiveness vs women (Szczuka & Kramer 2017)",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.3390/mti1010003",
+  "download_files": [],
+  "linked_publication_doi": "10.3390/mti1010003",
+  "year_published": 2017,
+  "collection_period": "not reported",
+  "n_participants_independent": 270,
+  "n_participants_basis": "ESTIMATE",
+  "n_sessions": "not reported",
+  "n_observations": "PAPER: online survey n=229 (explicit attractiveness ratings) + affective priming experiment n=41 (implicit RT); total assumes separate samples",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual",
+    "attractiveness"
+   ],
+   "instrument": "Explicit (sexual) attractiveness ratings of sex robots vs women; implicit attractiveness via affective priming",
+   "item_level": "unclear",
+   "construct_validity": "Direct attractiveness ratings; explicit-implicit dissociation reported."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "affective priming RT (n=41)"
+  ],
+  "individual": [
+   "loneliness",
+   "negative attitude towards robots"
+  ],
+  "robot": [
+   "sex robot images"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "No data statement or repository found (2017 MDPI article).",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.3390/mti1010003"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Explicit attraction ratings (survey); implicit RT sub-study pairing unclear; data not public.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Explicit-implicit attraction dissociation concept; inaccessible."
+  },
+  "exclusion_reason": "",
+  "notes": "Linked DOI verified via Crossref (2017)."
+ },
+ {
+  "dataset_id": "DS215",
+  "name": "Lonely Hearts & Artificial Minds: survey on relationships with AI companions vs AI assistants (openICPSR)",
+  "repository": "Other",
+  "dataset_doi": "10.3886/E237921V1",
+  "landing_url": "https://www.icpsr.umich.edu/sites/icpsr/view/studies/237921/versions/V1",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2025,
+  "collection_period": "2024-11-21..2024-12-21",
+  "n_participants_independent": 230,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "cross-sectional online survey",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [
+    "romantic",
+    "sexual"
+   ],
+   "instrument": "Romantic motivations for AI-companion use (e.g., feeling loved, emotional support, sexual satisfaction)",
+   "item_level": "unclear",
+   "construct_validity": "Motivation-for-use items, not a direct attraction scale; borderline under construct rule."
+  },
+  "physiological": [],
+  "emotional": [
+   "loneliness",
+   "life satisfaction"
+  ],
+  "behavioral": [],
+  "individual": [
+   "age",
+   "usage frequency of AI companions/assistants"
+  ],
+  "robot": [
+   "AI companions (chatbots) vs AI assistants"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "REGISTRATION",
+  "access_contact": "openICPSR login required for download",
+  "quality_notes": "openICPSR page returned 403 to scripted fetch; contents not inspected.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.3886/E237921V1"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Survey-only; attraction-like romantic/sexual motivation items (unclear validity).",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Survey-only."
+  },
+  "exclusion_reason": "",
+  "notes": "Creator: Eliska Polejova."
+ },
+ {
+  "dataset_id": "DS216",
+  "name": "Romantic relationships between humans and chatbots: romantic fantasy and relationship intensity (Ebner & Szczuka 2026)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.1037/tmb0000193",
+  "download_files": [],
+  "linked_publication_doi": "10.1037/tmb0000193",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 92,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "PAPER: Study 1 N=92 individuals with chatbot partners (quantitative); Study 2 n=15 interviews",
+  "n_features": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [
+    "romantic",
+    "sexual"
+   ],
+   "instrument": "Relationship intensity toward chatbot partner; romantic and sexual fantasy scales",
+   "item_level": "unclear",
+   "construct_validity": "Relationship intensity with an AI partner is close to romantic attraction but not an attraction scale."
+  },
+  "physiological": [],
+  "emotional": [
+   "loneliness",
+   "attachment orientation"
+  ],
+  "behavioral": [],
+  "individual": [
+   "anthropomorphism",
+   "sexual sensation seeking"
+  ],
+  "robot": [
+   "romantic chatbot partners"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "Data availability not verified (APA PDF not retrievable by script); related OSF registration osf.io/3dacy (2025) has no public data files.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.1037/tmb0000193",
+   "https://osf.io/3dacy/"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Survey-only, attraction-adjacent; access unverified.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "",
+  "notes": "Re-check TMB open-data badge manually. Linked DOI verified via Crossref (2026)."
+ },
+ {
+  "dataset_id": "DS217",
+  "name": "Mathur & Reichling robot-face mechano-humanness and likability norms (89 faces; aggregate file redistributed in Yamaguchi OSF)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/3ae2k/",
+  "download_files": [
+   {
+    "name": "Data and analysis/Marthur_pubdata.csv",
+    "url": "https://osf.io/download/zs58y/",
+    "size_bytes": 3793,
+    "md5": "2ff28f26b267c47079eab1a6f394c188"
+   }
+  ],
+  "linked_publication_doi": "10.1016/j.cognition.2015.09.008",
+  "year_published": 2016,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "INSPECTED: 89 robot faces x 2 aggregate scores (mh_mean mechano-humanness, lik_mean likability)",
+  "n_features": "3 columns",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (likability)",
+   "item_level": false,
+   "construct_validity": "Likability is not attraction."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "89 real robot faces",
+   "mechano-humanness score"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "CSV",
+  "total_size_bytes": 3793,
+  "version": "",
+  "license": "CC-BY 4.0 (container node)",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "Aggregate face-level norms only; original 2016 study is just outside the 2017-2026 window; original repository not verified.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/3ae2k/"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Robot-appearance norm database (stimulus-level), useful to code robot humanlikeness in other datasets.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Stimulus covariates only."
+  },
+  "exclusion_reason": "",
+  "notes": "Original: Mathur & Reichling (2016) Cognition 146:22-32. Linked DOI verified via Crossref (2016)."
+ },
+ {
+  "dataset_id": "DS218",
+  "name": "Uncanny but not confusing: multisite mouse-tracking study of 182 robot/human faces (Mathur et al.)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/mu5xj/",
+  "download_files": [],
+  "linked_publication_doi": "10.1016/j.chb.2019.08.029",
+  "year_published": 2020,
+  "collection_period": "not reported",
+  "n_participants_independent": 358,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "PAPER: 358 participants, 182 face images; likability ratings + mouse trajectories during categorisation",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (likability, mechano-humanness)",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "mouse-tracking trajectories",
+   "categorisation RT"
+  ],
+  "individual": [],
+  "robot": [
+   "182 real robot and human faces"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "OSF project public but data component ('Private', 7f6w9) not accessible; only preregistration public (wtckm).",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://osf.io/mu5xj/",
+   "https://osf.io/89sf4/",
+   "https://doi.org/10.1016/j.chb.2019.08.029"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Behavioural (mouse-tracking) responses to robot faces with likability, no attraction; data not public.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "",
+  "notes": "Linked DOI verified via Crossref (2020)."
+ },
+ {
+  "dataset_id": "DS219",
+  "name": "ABOT (Anthropomorphic roBOT) Database - 251 real-world robots with human-likeness scores",
+  "repository": "University",
+  "dataset_doi": "",
+  "landing_url": "http://www.abotdatabase.info/collection",
+  "download_files": [],
+  "linked_publication_doi": "10.1145/3171221.3171268",
+  "year_published": 2018,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "METADATA: 251 robots (list 04/09/2019) with human-likeness scores and bootstrapped CIs, developer, URL; 200-robot feature file (05/20/2018)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "robot identity",
+   "human-likeness score",
+   "appearance features (Body-Manipulators, Face, Surface)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "Excel (+ images on site)",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "REGISTRATION",
+  "access_contact": "Request form on abotdatabase.info collection page",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "http://www.abotdatabase.info/",
+   "http://www.abotdatabase.info/collection",
+   "https://doi.org/10.1145/3171221.3171268"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Robot-appearance norm database for coding anthropomorphism covariates; no human responses.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Covariate source."
+  },
+  "exclusion_reason": "",
+  "notes": "Not downloaded (form-gated). Linked DOI verified via Crossref (2018)."
+ },
+ {
+  "dataset_id": "DS220",
+  "name": "Replication data: No evidence that facial attractiveness enhances gaze cueing (gaze-contingent eye tracking; Roth & Terburg)",
+  "repository": "Dataverse",
+  "dataset_doi": "10.34894/9FOVX0",
+  "landing_url": "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/9FOVX0",
+  "download_files": [
+   {
+    "name": "3 files (2 compressed archives, 1 text) - names not retrievable",
+    "url": "https://doi.org/10.34894/9FOVX0",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Facial attractiveness of human face stimuli",
+   "item_level": "unclear",
+   "construct_validity": "Stimulus attractiveness."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "eye tracking (gaze-contingent cueing)",
+   "RT"
+  ],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "compressed archives + txt",
+  "total_size_bytes": 6389496,
+  "version": "",
+  "license": "CC BY-NC-SA 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "DataverseNL blocked scripted access (bot protection); not inspected.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.34894/9FOVX0",
+   "https://doi.org/10.1037/ebs0000265"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Human-face attractiveness with eye-tracking behaviour; comparator.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Comparator."
+  },
+  "exclusion_reason": "",
+  "notes": "Related earlier paper Roth et al. 2022 (10.1037/ebs0000265)."
+ },
+ {
+  "dataset_id": "DS221",
+  "name": "Eurobarometer 87.1 (2017): attitudes towards digitisation, automation, robots and AI",
+  "repository": "Other",
+  "dataset_doi": "10.4232/1.13738",
+  "landing_url": "https://search.gesis.org/research_data/ZA6861",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2021,
+  "collection_period": "2017-03-18..2017-03-27",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none - robot items cover personal idea of robots, use, attitude, job impact, comfort/discomfort",
+   "item_level": false,
+   "construct_validity": "Acceptance/attitude, not attraction."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [
+   "demographics",
+   "country"
+  ],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "REGISTRATION",
+  "access_contact": "GESIS account",
+  "quality_notes": "GESIS site blocked by Cloudflare for scripted access; topic list read via DataCite metadata.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.4232/1.13738",
+   "https://doi.org/10.3886/ICPSR38334"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Large-N, but no attraction item.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No item measuring attraction toward robots (acceptance/attitude only).",
+  "notes": "Earlier robot modules (EB 77.1 2012, EB 82.4 2014) are outside the 2017-2026 window."
+ },
+ {
+  "dataset_id": "DS222",
+  "name": "Eurobarometer 92.3 (2019): artificial intelligence module",
+  "repository": "Other",
+  "dataset_doi": "10.4232/1.13564",
+  "landing_url": "https://search.gesis.org/research_data/ZA7601",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2020,
+  "collection_period": "2019-11-14..2019-12-13",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none - AI items on information obligation, best uses, risks, ethics",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "REGISTRATION",
+  "access_contact": "GESIS account",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.4232/1.13564"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No attraction item; AI governance attitudes only.",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS223",
+  "name": "Columbia Speed Dating Experiment (Fisman & Iyengar; Kaggle 'annavictoria/speed-dating-experiment'; GitHub datasets/speed-dating mirror; 2026 figshare reanalysis package)",
+  "repository": "Kaggle",
+  "dataset_doi": "10.6084/m9.figshare.35336002",
+  "landing_url": "https://www.kaggle.com/datasets/annavictoria/speed-dating-experiment",
+  "download_files": [
+   {
+    "name": "speed-dating.csv (GitHub mirror)",
+    "url": "https://raw.githubusercontent.com/datasets/speed-dating/main/data/speed-dating.csv",
+    "size_bytes": 4969478,
+    "md5": ""
+   },
+   {
+    "name": "figshare reanalysis package",
+    "url": "https://doi.org/10.6084/m9.figshare.35336002",
+    "size_bytes": 273391,
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "2002..2004",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "METADATA (figshare 35336002): 8,378 directional records; 4,184 encounters across 21 events",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness",
+    "romantic"
+   ],
+   "instrument": "Partner ratings (attractive, sincere, intelligent, fun, ambitious, shared interests), like, decision to meet again",
+   "item_level": true,
+   "construct_validity": "Rated attractiveness + dating decision (human-human)."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "dating decision (yes/no)"
+  ],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "REGISTRATION",
+  "access_contact": "Kaggle login for Kaggle copy; GitHub mirror open",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://www.kaggle.com/datasets/annavictoria/speed-dating-experiment",
+   "https://github.com/datasets/speed-dating",
+   "https://doi.org/10.6084/m9.figshare.35336002"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Human-human attraction, self-report + decision only; no physiology; collected 2002-2004 (outside window).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No physiological modality; human-human; data collection outside 2017-2026 window.",
+  "notes": "Could serve as construct-only benchmark if Research Lead wishes. year_published refers to the figshare reanalysis package (DataCite); Kaggle upload year not verified."
+ },
+ {
+  "dataset_id": "DS224",
+  "name": "Graz Speed-Dating Study: ability perception and the appeal of abilities (PsychArchives)",
+  "repository": "Other",
+  "dataset_doi": "10.23668/psycharchives.5606",
+  "landing_url": "https://www.psycharchives.org/jspui/handle/20.500.12034/5005",
+  "download_files": [],
+  "linked_publication_doi": "10.1016/j.jrp.2021.104113",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "romantic",
+    "attractiveness"
+   ],
+   "instrument": "Mate appeal / attractiveness ratings in speed dates",
+   "item_level": "unclear",
+   "construct_validity": "Human-human mate appeal."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "RESTRICTED",
+  "access_contact": "PsychArchives restricted-access request",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.23668/psycharchives.5606"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible as comparator (no physiology).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "Human-human, no physiological modality; restricted access.",
+  "notes": "Linked DOI verified via Crossref (2021)."
+ },
+ {
+  "dataset_id": "DS225",
+  "name": "Problematic AI companion use and psychological distress: two-wave longitudinal survey (Zenodo)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.24395340",
+  "landing_url": "https://zenodo.org/doi/10.5281/zenodo.24395340",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 499,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "METADATA: 499 AI-companion users at T1; 433 complete at T2 (6 months)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (problematic use, perceived AI empathy, loneliness, depression, anxiety)",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [
+   "depressive symptoms",
+   "anxiety",
+   "loneliness"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC BY 4.0",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.5281/zenodo.24395340"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No attraction measure.",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS226",
+  "name": "Could sex robots threaten livelihoods? Survey of sex workers (Durham)",
+  "repository": "University",
+  "dataset_doi": "10.15128/r2s4655g57x",
+  "landing_url": "https://researchdata.durham.ac.uk/files/r2s4655g57x",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": 31,
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (12-question attitude survey)",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "text",
+  "total_size_bytes": 20658,
+  "version": "",
+  "license": "ODC-ODbL",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.15128/r2s4655g57x"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "Attitudes of sex workers about market impact; no attraction; N=31.",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS227",
+  "name": "Replika / AI-companion app-review and community-sentiment datasets (Zenodo 21976057; figshare 33158888; AI Companion Picker 20044310)",
+  "repository": "Zenodo",
+  "dataset_doi": "10.5281/zenodo.21976057",
+  "landing_url": "https://doi.org/10.5281/zenodo.21976057",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (review text/topic probabilities/star ratings; aggregated sentiment)",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.5281/zenodo.21976057",
+   "https://doi.org/10.6084/m9.figshare.33158888",
+   "https://doi.org/10.5281/zenodo.20044310"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "Scraped text/aggregates, no participants or attraction instrument.",
+  "notes": ""
+ },
+ {
+  "dataset_id": "DS228",
+  "name": "Friends, lovers or nothing: perceptions of sex robots and platonic love robots (Nordmo et al. 2020)",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.3389/fpsyg.2020.00355",
+  "download_files": [],
+  "linked_publication_doi": "10.3389/fpsyg.2020.00355",
+  "year_published": 2020,
+  "collection_period": "not reported",
+  "n_participants_independent": 277,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Vignette reactions to a partner owning sex/platonic love robot (jealousy/acceptability)",
+   "item_level": "unclear",
+   "construct_validity": "Reactions/acceptance, not attraction toward the robot."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "ON_REQUEST",
+  "access_contact": "Data availability statement: available on request to the corresponding author",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://europepmc.org/article/PMC/PMC7083111"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No explicit attraction instrument; data on request only.",
+  "notes": "Linked DOI verified via Crossref (2020)."
+ },
+ {
+  "dataset_id": "DS229",
+  "name": "Otakuism and the appeal of sex robots (Appel, Marker & Mara 2019)",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.3389/fpsyg.2019.00569",
+  "download_files": [],
+  "linked_publication_doi": "10.3389/fpsyg.2019.00569",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": 261,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [],
+   "instrument": "Overall evaluation, eeriness, contact/purchase intentions toward described sex robot",
+   "item_level": "unclear",
+   "construct_validity": "Appeal/purchase intention is closer to acceptance than attraction."
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://europepmc.org/article/PMC/PMC6449875"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "No explicit attraction instrument; no data statement/repository found.",
+  "notes": "Linked DOI verified via Crossref (2019)."
+ },
+ {
+  "dataset_id": "DS230",
+  "name": "Moral psychology of sex robots: pathogen disgust and condemnation (Koverola et al.; OSF)",
+  "repository": "OSF",
+  "dataset_doi": "",
+  "landing_url": "https://osf.io/5pjr8/",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2018,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "METADATA",
+  "n_sessions": "not reported",
+  "n_observations": "METADATA: two experiments, Ns = 172 and 260",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "none (moral condemnation of vignette protagonist)",
+   "item_level": false,
+   "construct_validity": ""
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "OPEN",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://osf.io/5pjr8/",
+   "https://osf.io/58pzb/"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Not eligible.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "Moral judgement of others' sex-robot use; no attraction measure.",
+  "notes": ""
+ }
+]

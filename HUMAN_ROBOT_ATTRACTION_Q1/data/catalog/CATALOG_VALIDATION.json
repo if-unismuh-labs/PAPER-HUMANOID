@@ -1,0 +1,86 @@
+{
+ "passed": 16,
+ "total": 16,
+ "checks": [
+  {
+   "check": "Unique dataset IDs",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Every record has tier A–E/X",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Every record has access class",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Every record has evidence level and ≥1 evidence URL",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Tier X records have exclusion reason",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Tier A/B require attraction present and paired",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Tier D/E carry no attraction-as-label claim for robots",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Inspection quota ≤ 5,000,000,000 bytes",
+   "passed": true,
+   "detail": "883,042,254"
+  },
+  {
+   "check": "No checksum mismatch in manifest",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "Search log non-empty",
+   "passed": true,
+   "detail": "213"
+  },
+  {
+   "check": "Candidate count target (≥ 40) met",
+   "passed": true,
+   "detail": "93"
+  },
+  {
+   "check": "Registry rows == access matrix rows",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "No personal e-mail addresses in registry",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "All required catalog files exist",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "All required docs/reports exist",
+   "passed": true,
+   "detail": "[]"
+  },
+  {
+   "check": "No raw data inside data/catalog",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

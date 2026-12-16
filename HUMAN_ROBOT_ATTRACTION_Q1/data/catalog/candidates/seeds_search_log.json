@@ -1,0 +1,154 @@
+[
+  {
+    "query": "OSF API list files nodes htzny, rv8xg, uswd2 (recursive)",
+    "source": "api.osf.io",
+    "date": "2026-12-16",
+    "n_results_screened": 3,
+    "n_kept": 3,
+    "note": "All public; small tabular files downloaded and inspected."
+  },
+  {
+    "query": "Europe PMC core search by DOI for 20 seed papers",
+    "source": "Europe PMC REST",
+    "date": "2026-12-16",
+    "n_results_screened": 20,
+    "n_kept": 7,
+    "note": "Frequent HTTP 503; switched to OpenAlex for metadata, fetched 7 PMC full-text XMLs (PMC8099132, PMC6491769, PMC8873380, PMC10757042, PMC12117049, PMC10909527, PMC10123290)."
+  },
+  {
+    "query": "OpenAlex works by DOI (title, year, OA status, abstracts) for 20 seed DOIs",
+    "source": "OpenAlex",
+    "date": "2026-12-16",
+    "n_results_screened": 20,
+    "n_kept": 20,
+    "note": "Used for abstracts of non-PMC papers."
+  },
+  {
+    "query": "Semantic Scholar openAccessPdf for non-PMC seeds",
+    "source": "Semantic Scholar API",
+    "date": "2026-12-16",
+    "n_results_screened": 9,
+    "n_kept": 0,
+    "note": "OA PDFs on Springer/MDPI/T&F/SAGE returned 403/406/bot challenge - not bypassed."
+  },
+  {
+    "query": "DataCite: mouse tracking robots; RIRS; creators Stapels/Szczuka/Strathearn/Balazadeh; 'Hot for robots'; relatedIdentifier s12369-024-01112-6",
+    "source": "DataCite API",
+    "date": "2026-12-16",
+    "n_results_screened": 54,
+    "n_kept": 1,
+    "note": "Only htzny confirmed; no data DOIs for other seeds."
+  },
+  {
+    "query": "OSF title search: ambivalen, Torn Between Love, intimacy receptivity, robot intimacy, sex robot, self-disclos, gynoid, Not only the lonely, companion robot",
+    "source": "api.osf.io nodes/registrations",
+    "date": "2026-12-16",
+    "n_results_screened": 300,
+    "n_kept": 2,
+    "note": "Kept 9qnct (RIRS Arabic, DS020) and x3pna (Sex robots & personality, DS021)."
+  },
+  {
+    "query": "OSF user nodes Kajonius (cd5nv), Balazadeh (k6qrz)",
+    "source": "api.osf.io",
+    "date": "2026-12-16",
+    "n_results_screened": 2,
+    "n_kept": 0,
+    "note": "No RIRS data."
+  },
+  {
+    "query": "web search: data availability for mouse-tracking, RIRS, Liang 2026, Strathearn 2020, Szczuka 2017, cercor bhae011, mar.21975, Mou 2023, Topoglu 2026, Witkower 2026",
+    "source": "web_search",
+    "date": "2026-12-16",
+    "n_results_screened": 22,
+    "n_kept": 3,
+    "note": "Found Zenodo 20942415 (DS018) and OSF mxfn2 view-only link (DS013); Lund thesis for RIRS N."
+  },
+  {
+    "query": "Zenodo record metadata 20942415, 18668043, 8363762/10124005, 14221138/14753191, 14267885",
+    "source": "zenodo.org/api via web_fetch",
+    "date": "2026-12-16",
+    "n_results_screened": 5,
+    "n_kept": 4,
+    "note": "File lists/sizes/md5 captured; small docs downloaded for MultiPhysio-HRC and SenseCobotFusion."
+  },
+  {
+    "query": "MultiPhysio-HRC dataset",
+    "source": "web_search",
+    "date": "2026-12-16",
+    "n_results_screened": 2,
+    "n_kept": 1,
+    "note": "DS014."
+  },
+  {
+    "query": "SenseCobot dataset",
+    "source": "web_search",
+    "date": "2026-12-16",
+    "n_results_screened": 2,
+    "n_kept": 1,
+    "note": "DS015 (SenseCobot + SenseCobotFusion merged)."
+  },
+  {
+    "query": "HRI-SENSE dataset",
+    "source": "web_search",
+    "date": "2026-12-16",
+    "n_results_screened": 2,
+    "n_kept": 1,
+    "note": "DS016."
+  },
+  {
+    "query": "MHHRI multimodal human-human-robot interaction dataset",
+    "source": "web_search + Cambridge project page + DataCite",
+    "date": "2026-12-16",
+    "n_results_screened": 3,
+    "n_kept": 1,
+    "note": "DS017; access by emailed EULA agreement."
+  },
+  {
+    "query": "fNIRS robot intimacy / romantic robot / sex robot attraction",
+    "source": "web_search (2 queries) + Europe PMC",
+    "date": "2026-12-16",
+    "n_results_screened": 44,
+    "n_kept": 2,
+    "note": "No fNIRS study of robot intimacy/romance found; kept DS018 (fNIRS+oxytocin social HRI) and DS028 (fNIRS uncanniness)."
+  },
+  {
+    "query": "Europe PMC: robot AND (social|physical|interpersonal attraction) AND (skin conductance|heart rate|eye tracking|EEG|physiolog*) 2017-2026",
+    "source": "Europe PMC REST",
+    "date": "2026-12-16",
+    "n_results_screened": 19,
+    "n_kept": 1,
+    "note": "Only PMC8099132 (DS005) relevant."
+  },
+  {
+    "query": "TU Wien research data record frswc-4dn44",
+    "source": "researchdata.tuwien.ac.at API",
+    "date": "2026-12-16",
+    "n_results_screened": 1,
+    "n_kept": 1,
+    "note": "Files restricted (DS024)."
+  },
+  {
+    "query": "GitHub hcuve/ASAS repository tree",
+    "source": "gh api",
+    "date": "2026-12-16",
+    "n_results_screened": 1,
+    "n_kept": 1,
+    "note": "DS023; no licence file."
+  },
+  {
+    "query": "PLOS ONE S1 Dataset pone.0249554.s002",
+    "source": "journals.plos.org supplementary",
+    "date": "2026-12-16",
+    "n_results_screened": 1,
+    "n_kept": 1,
+    "note": "Downloaded 49 KB xlsx; item-level IAS + SAM + PANAS + behaviour (DS005)."
+  },
+  {
+    "query": "Crossref verification of linked publications (x3pna CHB 2022, SenseCobot HRI 2024, MultiPhysio robotics14120184, HRI-SENSE, MHHRI TAFFC)",
+    "source": "Crossref",
+    "date": "2026-12-16",
+    "n_results_screened": 12,
+    "n_kept": 5,
+    "note": "RIRS Arabic (9qnct) publication not found."
+  }
+]

@@ -5,6 +5,7 @@
 | STEP 01 — Paper Outline Development | **Completed — awaiting scientific review** | 2026-12-16 | Pending review (ChatGPT) and approval (Muh Khaidir Nur) |
 | STEP 02a — Verification of user-supplied references (V3_49) | **Completed** | 2026-12-16 | Requested directly by Muh Khaidir Nur |
 | REF-02 — Reference refinement, verification, bibliography lock (≤ 50) | **CONDITIONAL_PASS** | 2026-12-16 | Authorized by Muh Khaidir Nur (ChatGPT audit); 6 discretionary swaps await review |
+| DATA-01 — Dataset discovery & feasibility audit | **Completed — decision NO-GO for main objective; partial-scope options O1–O4** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision before DATA-02 |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
@@ -36,6 +37,15 @@
 - Novelty: N01, N02, N04 PARTIALLY_SUPPORTED; N03 REQUIRES_REDESIGN; N05, N06 DATASET_DEPENDENT.
 - Validation: 22/22 bibliography checks; outline rebuilt with ≤ 50 reference policy, 61/61 checks.
 - Report: `reports/REFERENCE_FINAL_VERIFICATION_REPORT.md`.
+
+## DATA-01 log — dataset discovery
+
+- 93 unique candidates (103 raw; 10 cross-agent duplicates merged); tiers A 0 · B 3 · C 9 · D 49 · E 15 · X 17; 213 logged queries.
+- No dataset pairs self-reported attraction toward robots with physiology from the same participants. Paired attraction + physiology exists only for human–human dating (DS203 audited: 136 participants with Empatica; DS210 blocked).
+- AFFECT-HRI re-verified by full audit: Tier D (146 participants, 107 questionnaire columns, no attraction items).
+- Best robot-attraction data: DS005 (IAS + emotion + behavior, n=48), DS002 (n=321), DS021 (n=492), DS003 (n=222).
+- Inspection quota 883,042,254 / 5,000,000,000 bytes; raw data local and git-ignored; DS013 identifiable export securely deleted.
+- Reports: `reports/DATASET_FEASIBILITY_REPORT.md`, `reports/DATASET_DISCOVERY_COMPLETION_REPORT.md`; validation 16/16.
 
 ## Deviations
 

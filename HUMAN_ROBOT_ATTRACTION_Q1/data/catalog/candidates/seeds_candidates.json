@@ -1,0 +1,2192 @@
+[
+  {
+    "dataset_id": "DS002",
+    "name": "Hot for Robots! (state sexual arousal and willingness to engage erotically with robots)",
+    "repository": "OSF",
+    "dataset_doi": "10.17605/OSF.IO/HTZNY",
+    "landing_url": "https://osf.io/htzny/",
+    "download_files": [
+      {
+        "name": "SexualArousal_Robots_DataJSR.SAV",
+        "url": "https://osf.io/download/x5kry/",
+        "size_bytes": 24483,
+        "md5": "c79f51ed3f535d345bcb825c5fa87c9d"
+      }
+    ],
+    "linked_publication_doi": "10.1080/00224499.2022.2142190",
+    "year_published": 2022,
+    "collection_period": "not reported",
+    "n_participants_independent": 321,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": "2-part online survey (pre/post sexually explicit video)",
+    "n_observations": "321 rows x 45 variables; attraction items pre (A) and post (B); arousal/sexual arousal/valence at 3 time points (INSPECTED)",
+    "n_features": "45 variables (INSPECTED)",
+    "attraction": {
+      "present": true,
+      "types": [
+        "sexual",
+        "romantic",
+        "emotional",
+        "other"
+      ],
+      "instrument": "Single-item willingness ratings (0-5) to have sex with (RoboSex), love (RoboLov), have an intimate relationship with (RoboRel) and be friends with (RoboFrd) a robot, plus human comparators (Hum*), before and after the video",
+      "item_level": true,
+      "construct_validity": "Single items; face-valid desire for sexual/romantic relationship with a generic robot (no specific robot stimulus); no psychometric validation reported in data file."
+    },
+    "physiological": [],
+    "emotional": [
+      "Self-reported general arousal (Arous0-2, 0-10)",
+      "Self-reported sexual arousal (SArous0-2, 0-10)",
+      "Self-reported valence (Valence0-2, 0-10)",
+      "Derived change scores"
+    ],
+    "behavioral": [],
+    "individual": [
+      "Age",
+      "Gender (binary coded)",
+      "Ethnicity",
+      "Education",
+      "Religion",
+      "Pornography-use variable (Porn, 3 levels)"
+    ],
+    "robot": [
+      "Generic 'robot' (no stimulus robot); human comparator target"
+    ],
+    "raw_media_only": false,
+    "participant_id": false,
+    "session_id": false,
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "SPSS .sav (no variable labels)",
+    "total_size_bytes": 24483,
+    "version": "OSF node (created 2022-05-16)",
+    "license": "not stated on OSF node",
+    "access": "OPEN",
+    "access_contact": "OSF project page",
+    "quality_notes": "No participant ID column (one row per respondent assumed); no variable/value labels in .sav; within-subject pre/post manipulation (sexually explicit video); 2 missing on key items; gender missing for 38 rows.",
+    "leakage_risks": "Pre/post rows are columns of the same respondent (wide format) - keep respondent-level splits; derived Diff* variables are deterministic functions of other columns.",
+    "cross_dataset_compatibility": "Same lab/item family as DS021 (x3pna: HaveSxR/LoveR items); compatible with DS003 robot-sex interest only at construct level.",
+    "storage_compute": "Trivial (<1 MB).",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://api.osf.io/v2/nodes/htzny/files/osfstorage/",
+      "https://doi.org/10.1080/00224499.2022.2142190"
+    ],
+    "proposed_tier": "B",
+    "tier_rationale": "Explicit sexual/romantic willingness toward robots paired with self-reported emotional state (arousal, sexual arousal, valence) from the same respondents under an experimental manipulation; no physiology or behaviour, so not Tier A. Weak B (emotion is self-report only).",
+    "novelty_support": {
+      "N01": "PARTIAL",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "PARTIAL",
+      "N05": "PARTIAL",
+      "N06": "PARTIAL",
+      "note": "Self-report only; useful for sexual-arousal x attraction moderation and competing-construct (arousal vs attraction) checks; no objective modality for discordance."
+    },
+    "exclusion_reason": "",
+    "notes": "Paper abstract: convenience sample of 321 adults, two-part online survey before/after viewing a sexually explicit video."
+  },
+  {
+    "dataset_id": "DS003",
+    "name": "Technically in Love (individual differences and sexual/platonic relationships with robots)",
+    "repository": "OSF",
+    "dataset_doi": "",
+    "landing_url": "https://osf.io/rv8xg/",
+    "download_files": [
+      {
+        "name": "R Script and Data/Participant Data.csv",
+        "url": "https://osf.io/download/93ex2/",
+        "size_bytes": 321131,
+        "md5": "8d1cd5f9caa23cbbcd332d7e4a66c3c6"
+      },
+      {
+        "name": "R Script and Data/R Script for Replication.R",
+        "url": "https://osf.io/download/ry298/",
+        "size_bytes": 34670,
+        "md5": "aa2c75ba4079e19b4ec57094fe939eab"
+      },
+      {
+        "name": "R Script and Data/.RData",
+        "url": "https://osf.io/download/xwh57/",
+        "size_bytes": 2917960,
+        "md5": "11004c6f6bb1bbe14e54b9774f959fc1"
+      },
+      {
+        "name": "Data Output/* (13 csv result tables) and Graph and Visualizations Output/* (pptx/png)",
+        "url": "https://osf.io/rv8xg/files/osfstorage",
+        "size_bytes": "",
+        "md5": ""
+      }
+    ],
+    "linked_publication_doi": "10.1177/02654075241234377",
+    "year_published": 2024,
+    "collection_period": "not reported",
+    "n_participants_independent": 222,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": 1,
+    "n_observations": "222 rows x 116 item-level columns (INSPECTED); text-coded Likert responses",
+    "n_features": "116 columns: SOI-R, RCBS, IPIP openness, ASI hostile/benevolent sexism, SDO, Friendship Quality Scale adapted to robot (FQS_*), 7 interest-in-sex-with-robot items (ROBO_ASEX_1-7), NSSS, demographics",
+    "attraction": {
+      "present": true,
+      "types": [
+        "sexual",
+        "other"
+      ],
+      "instrument": "ROBO_ASEX_1-7: 7-item interest in sexual relationship with a robot (7-point agreement, averaged ROBO.ASEX.Avg in replication script); FQS_* friendship-quality interest with a robot (platonic; not attraction)",
+      "item_level": true,
+      "construct_validity": "Author-built multi-item scale; omega computed in script; construct = sexual interest/desire toward robots (generic)."
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [
+      "Sociosexual orientation (SOI-R)",
+      "Revised Cheek & Buss shyness (RCBS)",
+      "IPIP openness",
+      "Ambivalent sexism (hostile/benevolent)",
+      "Social dominance orientation",
+      "New Sexual Satisfaction Scale",
+      "Age, country, gender, degree, sexual orientation, ethnicity, relationship status"
+    ],
+    "robot": [
+      "Generic robot (survey vignette)"
+    ],
+    "raw_media_only": false,
+    "participant_id": false,
+    "session_id": false,
+    "condition_labels": false,
+    "paired_same_participants": "unclear",
+    "format": "CSV (Qualtrics export, text labels) + R script + .RData",
+    "total_size_bytes": 4329854,
+    "version": "OSF node (created 2021-02-17)",
+    "license": "CC-BY 4.0 (OSF node license)",
+    "access": "OPEN",
+    "access_contact": "OSF project page",
+    "quality_notes": "Responses stored as text labels (need recoding; script recodes). Column 'Gedner' misspelt. No ID column. Publisher full text (SAGE) returned 403 - not read.",
+    "leakage_risks": "Single cross-sectional survey; no repeated measures.",
+    "cross_dataset_compatibility": "Construct-level overlap with DS002/DS021 sexual-interest items; personality covariates overlap DS021.",
+    "storage_compute": "Trivial.",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://api.osf.io/v2/nodes/rv8xg/files/osfstorage/",
+      "https://doi.org/10.1177/02654075241234377"
+    ],
+    "proposed_tier": "C",
+    "tier_rationale": "Attraction-specific (sexual interest) questionnaire only; no physiological/behavioural/emotional response modality.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "PARTIAL",
+      "N05": "NO",
+      "N06": "PARTIAL",
+      "note": "Questionnaire-only; individual-difference heterogeneity of sexual interest in robots."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS004",
+    "name": "Dynamics of human-robot trust attitude and behaviour (anthropomorphism x failure type), Exp. 1-2",
+    "repository": "OSF",
+    "dataset_doi": "10.17605/OSF.IO/USWD2",
+    "landing_url": "https://osf.io/uswd2/",
+    "download_files": [
+      {
+        "name": "data/experiment 1/subjective_data.xlsx",
+        "url": "https://osf.io/download/2wz8y/",
+        "size_bytes": 27499,
+        "md5": "8b4fd8732de0da9e6886a563b770f13d"
+      },
+      {
+        "name": "data/experiment 1/objective_data.xlsx",
+        "url": "https://osf.io/download/2pnjf/",
+        "size_bytes": 64669,
+        "md5": "5e2a035882c4ce065c37c58a8949a12c"
+      },
+      {
+        "name": "data/experiment 2/subjective_data.xlsx",
+        "url": "https://osf.io/download/87zhr/",
+        "size_bytes": 22078,
+        "md5": "4a4d331ad368b9b463f363604a32ddef"
+      },
+      {
+        "name": "data/experiment 2/objective_data.xlsx",
+        "url": "https://osf.io/download/jyvfq/",
+        "size_bytes": 38678,
+        "md5": "311a9cac8bf7c924ed64fd9d78ce2f32"
+      },
+      {
+        "name": "Robot_Trust_Dynamics_PostPrint.pdf",
+        "url": "https://osf.io/download/wve4a/",
+        "size_bytes": 978080,
+        "md5": "4678b37db134d5b5c978ebdeea2e467e"
+      }
+    ],
+    "linked_publication_doi": "10.1016/j.chb.2023.108008",
+    "year_published": 2023,
+    "collection_period": "not reported",
+    "n_participants_independent": 83,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": "1 per participant; 4 trust/reliability time points",
+    "n_observations": "83 = Exp1 43 + Exp2 40 unique subject_id (assumes non-overlapping samples; IDs restart per experiment). Exp1 43 rows x 182 objective columns (60 words x max/mean volume, length); Exp2 40 rows (INSPECTED)",
+    "n_features": "Objective: per-word speech volume/length (180); subjective: IDAQ (30), propensity to trust technology (8), Godspeed anthropomorphism/revised humanness, trust & reliability x4, distractor items (beautiful, modern, friendly, creepy), demographics",
+    "attraction": {
+      "present": "unclear",
+      "types": [
+        "attractiveness"
+      ],
+      "instrument": "Single distractor item 'How beautiful is the robot?' at 4 time points (Exp1 codebook)",
+      "item_level": true,
+      "construct_validity": "Not an attraction instrument; one-item aesthetic rating used as distractor - treat as weak proxy at most."
+    },
+    "physiological": [],
+    "emotional": [
+      "Distractor 'creepy' item"
+    ],
+    "behavioral": [
+      "Speech volume and word length per command word (60 words)",
+      "Trust/reliability ratings (attitude)"
+    ],
+    "individual": [
+      "Age",
+      "Sex",
+      "Technical background",
+      "Robot experience",
+      "IDAQ",
+      "Propensity to trust technology",
+      "Vision (Exp2)"
+    ],
+    "robot": [
+      "Pepper (anthropomorphic) vs Panda (technical) - Exp1",
+      "failure-type condition - Exp2"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": false,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "XLSX with codebook sheets + postprint PDF",
+    "total_size_bytes": 1131004,
+    "version": "OSF node (created 2023-11-01)",
+    "license": "not stated on OSF node",
+    "access": "OPEN",
+    "access_contact": "OSF project page",
+    "quality_notes": "Codebooks included; Exp1 subjective xlsx has malformed workbook metadata (pandas fails; openpyxl/zip parse works).",
+    "leakage_risks": "Repeated time points per participant - subject-level splits.",
+    "cross_dataset_compatibility": "Godspeed anthropomorphism overlaps many HRI datasets; Pepper robot shared with DS024.",
+    "storage_compute": "Trivial.",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://api.osf.io/v2/nodes/uswd2/files/osfstorage/"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Behavioural (speech) + trust self-report in HRI without a validated attraction label; a single 'beautiful' distractor item is insufficient for attraction.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Attitude-behaviour (trust) discordance analogue only."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS005",
+    "name": "Persuasive power of robot touch (NAO; Hoffmann & Kraemer 2021) - S1 Dataset",
+    "repository": "Supplementary",
+    "dataset_doi": "10.1371/journal.pone.0249554.s002",
+    "landing_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0249554",
+    "download_files": [
+      {
+        "name": "journal.pone.0249554.s002.xlsx",
+        "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0249554.s002",
+        "size_bytes": 49385,
+        "md5": ""
+      },
+      {
+        "name": "journal.pone.0249554.s001.pdf (S1 Text: verbal instruction)",
+        "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0249554.s001",
+        "size_bytes": "",
+        "md5": ""
+      }
+    ],
+    "linked_publication_doi": "10.1371/journal.pone.0249554",
+    "year_published": 2021,
+    "collection_period": "not reported",
+    "n_participants_independent": 48,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": 1,
+    "n_observations": "48 rows x 202 columns (item-level + scores); between-subjects touch vs no-touch (INSPECTED: condition coded 0=25, 1=23 vs paper 24/24 - verify)",
+    "n_features": "202 columns",
+    "attraction": {
+      "present": true,
+      "types": [
+        "social",
+        "physical",
+        "task"
+      ],
+      "instrument": "Interpersonal Attraction Scale (McCroskey & McCain) adapted to the robot: social (5), task (5), physical (4 incl. 'physically attractive', 'sexy') items + scores (Physical_SCORE, Social_Score, Task_Score)",
+      "item_level": true,
+      "construct_validity": "Validated IAS; paper reports alpha .68 (social), .63 (physical), .76 (task) - moderate reliability."
+    },
+    "physiological": [],
+    "emotional": [
+      "SAM valence/arousal/dominance (post)",
+      "PANAS 20 items + PA/NA scores",
+      "Touch evaluation semantic differential",
+      "Robot anxiety scale (RAS)"
+    ],
+    "behavioral": [
+      "Compliance with robot request (binary)",
+      "Helping behaviour (binary)",
+      "Coded laughing/smiling at 4 touch time points (laughing_t1-t4)"
+    ],
+    "individual": [
+      "Need to belong",
+      "Need for interpersonal touch",
+      "NARS",
+      "Technology experience",
+      "Loneliness",
+      "Age",
+      "Gender",
+      "IOS"
+    ],
+    "robot": [
+      "Softbank NAO; touch vs no-touch condition"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": false,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "XLSX (German item labels)",
+    "total_size_bytes": 49385,
+    "version": "PLOS supplementary (2021)",
+    "license": "CC BY 4.0 (article licence)",
+    "access": "OPEN",
+    "access_contact": "PLOS ONE supplementary file",
+    "quality_notes": "Item texts in German; gaze-to-hand counts reported in paper but no gaze column found in S1 Dataset; small N; condition counts differ slightly from paper text.",
+    "leakage_risks": "Single session per participant; scores are deterministic from items (do not use both as predictors and targets).",
+    "cross_dataset_compatibility": "IAS (social/physical/task) is the canonical attraction instrument - harmonisable with other IAS-based HRI studies (e.g., DS025 social attraction).",
+    "storage_compute": "Trivial.",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8099132/fullTextXML",
+      "https://doi.org/10.1371/journal.pone.0249554"
+    ],
+    "proposed_tier": "B",
+    "tier_rationale": "Validated multidimensional attraction (IAS) + same-participant emotion (SAM, PANAS) + behaviour (compliance, helping, laughing); no physiology, so not A.",
+    "novelty_support": {
+      "N01": "PARTIAL",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "PARTIAL",
+      "N05": "PARTIAL",
+      "N06": "PARTIAL",
+      "note": "Best open IAS-based HRI file found: self-report vs coded behaviour discordance feasible but N=48 limits ML; arousal/valence available for discriminant checks."
+    },
+    "exclusion_reason": "",
+    "notes": "Data Availability: 'All relevant data are within the manuscript and its Supporting Information files.'"
+  },
+  {
+    "dataset_id": "DS006",
+    "name": "Gaze behaviour toward women vs gynoid robots (Szczuka & Kraemer 2019)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.3389/fpsyg.2019.00693",
+    "download_files": [],
+    "linked_publication_doi": "10.3389/fpsyg.2019.00693",
+    "year_published": 2019,
+    "collection_period": "not reported",
+    "n_participants_independent": 49,
+    "n_participants_basis": "PAPER",
+    "n_sessions": 1,
+    "n_observations": "49 recruited (17 heterosexual men, 12 homosexual men, 20 heterosexual women); 45 after eye-tracking quality exclusion; 21 pictures (6 relevant)",
+    "n_features": "not reported",
+    "attraction": {
+      "present": true,
+      "types": [
+        "attractiveness",
+        "sexual"
+      ],
+      "instrument": "Explicit attractiveness ratings of human-like and machine-like gynoid robots (and women)",
+      "item_level": "unclear",
+      "construct_validity": "Explicit ratings; paper discusses social desirability bias."
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [
+      "Eye tracking: fixation duration on AOIs (head, chest, pelvic region), SMI RED 500 at 250 Hz"
+    ],
+    "individual": [
+      "Sexual orientation",
+      "Gender",
+      "NARS",
+      "personality traits"
+    ],
+    "robot": [
+      "Human-like vs machine-like gynoid robot pictures; women pictures"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "[corresponding-author e-mail as printed in the article] (corresponding author, as printed)",
+    "quality_notes": "No Data Availability statement found in PMC full-text XML; no repository located.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6491769/fullTextXML"
+    ],
+    "proposed_tier": "B",
+    "tier_rationale": "Attractiveness ratings + same-participant eye-tracking behaviour (no physiology/emotion) - content qualifies as B but data are not public.",
+    "novelty_support": {
+      "N01": "PARTIAL",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Would support explicit-vs-gaze discordance if data obtained."
+    },
+    "exclusion_reason": "",
+    "notes": "Image stimuli only (no live HRI)."
+  },
+  {
+    "dataset_id": "DS007",
+    "name": "Amygdala activation in controlled vs automatic evaluations of humanoid robots (fMRI)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1093/cercor/bhae011",
+    "download_files": [],
+    "linked_publication_doi": "10.1093/cercor/bhae011",
+    "year_published": 2024,
+    "collection_period": "not reported",
+    "n_participants_independent": 59,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "1 fMRI session (23 participants repeated after evaluative conditioning)",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "Explicit attitudes and IAT toward humanoid robots; no attraction instrument reported in abstract/snippets",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "fMRI BOLD (backward masking, 17 ms / 200 ms)",
+        "sampling_rate_hz": "",
+        "device": "not reported"
+      }
+    ],
+    "emotional": [
+      "Explicit attitudes"
+    ],
+    "behavioral": [
+      "IAT implicit attitude scores"
+    ],
+    "individual": [],
+    "robot": [
+      "Humanoid robot images vs Caucasian faces"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "Closed-access article (OUP); data availability statement not readable; no repository located.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://academic.oup.com/cercor/article/34/2/bhae011/7611064",
+      "https://pubmed.ncbi.nlm.nih.gov/38383721/"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Neuro-physiological response to robots with explicit/implicit attitude labels, but no attraction measure; data not public.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Explicit-implicit attitude discordance analogue."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS008",
+    "name": "User preference for realistic humanoid robots (GSR + facial expression analysis; Strathearn & Ma 2020)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.3390/informatics7030028",
+    "download_files": [],
+    "linked_publication_doi": "10.3390/informatics7030028",
+    "year_published": 2020,
+    "collection_period": "not reported",
+    "n_participants_independent": 20,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "HRI with two realistic humanoid robots (Euclid, Baudi)",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": "unclear",
+      "types": [],
+      "instrument": "Preference between two RHRs + questionnaire series (human-likeness, competency); no explicit attraction scale verified",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "GSR/EDA",
+        "sampling_rate_hz": "not reported",
+        "device": "not reported"
+      }
+    ],
+    "emotional": [
+      "Facial expression analysis (positive/negative intensity)"
+    ],
+    "behavioral": [
+      "Stated robot preference / testimonies"
+    ],
+    "individual": [],
+    "robot": [
+      "Euclid (older-looking) vs Baudi (younger-looking) realistic humanoid robots"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "MDPI page returned 403 (not bypassed); abstract and search snippets only; no repository located. Very small N.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://api.openalex.org/works/doi:10.3390/informatics7030028"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Physiology + facial emotion in HRI with preference, but preference is not an attraction instrument (unverified).",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "N=20 and no public data."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS009",
+    "name": "EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.3389/fnins.2022.830820",
+    "download_files": [],
+    "linked_publication_doi": "10.3389/fnins.2022.830820",
+    "year_published": 2022,
+    "collection_period": "not reported",
+    "n_participants_independent": 50,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "trial-level IRA-engendered vs un-engendered samples (paper reports 1439 un-engendered samples) from 50 participants",
+    "n_features": "915 EEG features (power spectral + asymmetry)",
+    "attraction": {
+      "present": true,
+      "types": [
+        "romantic",
+        "attractiveness"
+      ],
+      "instrument": "4-point initial romantic attraction (IRA) rating 'How much would you like to date this person?' per photo; stimulus attractiveness pre-rated by 30 raters",
+      "item_level": true,
+      "construct_validity": "Single-item trial-level desire to date (human targets)."
+    },
+    "physiological": [
+      {
+        "signal": "EEG 128-channel",
+        "sampling_rate_hz": 512,
+        "device": "BioSemi ActiveTwo"
+      }
+    ],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [],
+    "robot": [
+      "None (human opposite-sex photos)"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "ON_REQUEST",
+    "access_contact": "[corresponding-author e-mail as printed in the article] (corresponding author, as printed)",
+    "quality_notes": "Data Availability: raw data 'will be made available by the authors, without undue reservation'. Frontiers supplementary Data_Sheet_1.ZIP exists (content not verified).",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8873380/fullTextXML"
+    ],
+    "proposed_tier": "E",
+    "tier_rationale": "Human-human romantic attraction with physiology - methodological comparator (no robots).",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Comparator for EEG-attraction ML pipelines only."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS010",
+    "name": "Explicit and implicit attractiveness of sex robots vs women (Szczuka & Kraemer 2017)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.3390/mti1010003",
+    "download_files": [],
+    "linked_publication_doi": "10.3390/mti1010003",
+    "year_published": 2017,
+    "collection_period": "not reported",
+    "n_participants_independent": 229,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "online survey n=229 (explicit ratings); affective priming lab experiment n=41 heterosexual men (overlap with survey sample unclear)",
+    "n_features": "not reported",
+    "attraction": {
+      "present": true,
+      "types": [
+        "attractiveness",
+        "sexual"
+      ],
+      "instrument": "Explicit (sexual) attractiveness ratings of robots with/without salient mechanical parts vs women; implicit affective-priming RT to attractiveness words",
+      "item_level": "unclear",
+      "construct_validity": "Explicit self-report plus implicit association; predictors NARS, loneliness, fear of rejection."
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [
+      "Affective priming reaction times (ms)"
+    ],
+    "individual": [
+      "NARS",
+      "Loneliness",
+      "Fear of rejection",
+      "Relationship status"
+    ],
+    "robot": [
+      "Sex-robot pictures with/without salient mechanical body parts; women pictures"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "MDPI 2017 (pre-DA-statement era); MDPI page 403; no repository located. Unclear whether priming participants also gave explicit ratings.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://api.openalex.org/works/doi:10.3390/mti1010003",
+      "https://scispace.com/pdf/not-only-the-lonely-how-men-explicitly-and-implicitly-26nklk28xz.pdf"
+    ],
+    "proposed_tier": "C",
+    "tier_rationale": "Explicit attractiveness survey (C); would be B (explicit vs implicit RT) only if the same 41 participants have both - unverified; data not public.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Explicit-implicit attractiveness discordance concept, no data."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS011",
+    "name": "Mouse tracking ambivalent attitudes towards robots (Stapels & Eyssel 2024; 4 experiments)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1007/s12369-024-01112-6",
+    "download_files": [],
+    "linked_publication_doi": "10.1007/s12369-024-01112-6",
+    "year_published": 2024,
+    "collection_period": "not reported",
+    "n_participants_independent": 411,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "4 experiments (N=411 overall)",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "Objective/subjective ambivalence, contact intention ('How much would you like to meet a robot?'), technology commitment - not attraction",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [],
+    "emotional": [
+      "Subjective ambivalence"
+    ],
+    "behavioral": [
+      "Mouse trajectories (maximum deviation, MD-time) via MouseTracker",
+      "Response times"
+    ],
+    "individual": [],
+    "robot": [
+      "Robot words, robot function words, humanoid/machine-like robot pictures"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "Springer and Bielefeld PUB returned bot challenges (not bypassed); DA statement not read; DataCite/OSF search found no data record (OSF s4wpv is a different 2024 mouse-tracking mind-perception registration).",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://pub.uni-bielefeld.de/download/2989191/3002175/s12369-024-01112-6.pdf (search snippet)"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Behavioural (mouse-tracking) responses to robot stimuli without attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Self-report vs mouse-tracking ambivalence discordance analogue."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS012",
+    "name": "Robot Intimacy Receptivity Scale (RIRS) validation (Balazadeh & Kajonius 2025)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1007/s12369-025-01273-y",
+    "download_files": [],
+    "linked_publication_doi": "10.1007/s12369-025-01273-y",
+    "year_published": 2025,
+    "collection_period": "not reported",
+    "n_participants_independent": 572,
+    "n_participants_basis": "ESTIMATE",
+    "n_sessions": "not reported",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": true,
+      "types": [
+        "romantic",
+        "sexual",
+        "emotional"
+      ],
+      "instrument": "RIRS (single general factor; alpha .94/.95 in Studies I-II)",
+      "item_level": "unclear",
+      "construct_validity": "Receptivity to intimate (emotional/romantic/sexual) relationships with robots/embodied AI; overlaps 'desire for romantic/sexual relationship with the robot'."
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [],
+    "robot": [],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "Journal page blocked (Springer bot challenge); N=572 taken from the related Lund University student thesis (two samples) - journal N not verified. Authors' OSF profiles (k6qrz, cd5nv) have no public RIRS data.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://lup.lub.lu.se/student-papers/record/9136493",
+      "https://api.osf.io/v2/users/cd5nv/nodes/"
+    ],
+    "proposed_tier": "C",
+    "tier_rationale": "Attraction/intimacy questionnaire validation only; no response modalities.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "PARTIAL",
+      "note": "Instrument candidate for harmonising romantic/sexual attraction; see DS020 for open Arabic RIRS data."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS013",
+    "name": "Breathing plush robot touch and human heart rate under fear elicitation (Witkower et al., Emotion 2026)",
+    "repository": "OSF",
+    "dataset_doi": "",
+    "landing_url": "https://osf.io/mxfn2/?view_only=ae871379f67a451ea3734b3d3c3a3c6d",
+    "download_files": [
+      {
+        "name": "Participant HR data.csv",
+        "url": "https://osf.io/download/ujb5n/?view_only=ae871379f67a451ea3734b3d3c3a3c6d",
+        "size_bytes": 1327696,
+        "md5": "148dd277a5b33c0cef2041cf74dcdc5c"
+      },
+      {
+        "name": "Qualtrics data.csv",
+        "url": "https://osf.io/download/g6whd/?view_only=ae871379f67a451ea3734b3d3c3a3c6d",
+        "size_bytes": 60639,
+        "md5": "4137d59c2e24d13f83cdd265c84331fe"
+      }
+    ],
+    "linked_publication_doi": "10.1037/emo0001601",
+    "year_published": 2026,
+    "collection_period": "not reported (OSF node created 2023-06-19)",
+    "n_participants_independent": 103,
+    "n_participants_basis": "PAPER",
+    "n_sessions": 1,
+    "n_observations": "HR file: 40,502 beat-level rows, 107 unique P.number, 3 conditions (INSPECTED); Qualtrics: 179 rows x 101 columns (INSPECTED)",
+    "n_features": "HR: RR interval, elapsed time; questionnaire: state emotions (~35 items), robot emotion/lifelikeness ratings, comfort with robot, empathy, pet ownership, demographics",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None (comfort with robot, perceived robot emotion/lifelikeness only)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "Beat-to-beat RR interval / heart rate (finger pulse sensor via Arduino)",
+        "sampling_rate_hz": "beat-level",
+        "device": "finger blood-pulse sensor (Arduino)"
+      }
+    ],
+    "emotional": [
+      "State fear/panic/scared and PANAS-type affect items",
+      "Arousal items"
+    ],
+    "behavioral": [
+      "Holding/hugging robot (manipulated, not measured)"
+    ],
+    "individual": [
+      "Empathy (4 items)",
+      "Pet ownership",
+      "Robot interaction frequency",
+      "Age, gender, ethnicity"
+    ],
+    "robot": [
+      "Plush robot: no-breathing vs stable-breathing vs accelerated-breathing"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": false,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "CSV",
+    "total_size_bytes": 1388335,
+    "version": "",
+    "license": "not stated (OSF view-only link)",
+    "access": "OPEN",
+    "access_contact": "OSF view-only link printed in the article",
+    "quality_notes": "Qualtrics export contains direct/indirect identifiers (IPAddress, StudentID, birth month/day, HSP ID) - handle as sensitive; do not redistribute. Public via view-only link only (no DOI).",
+    "leakage_risks": "Beat-level time series per participant: split by participant.",
+    "cross_dataset_compatibility": "HR/HRV harmonisable with DS015/DS014 ECG features; touch-robot paradigm complements DS005.",
+    "storage_compute": "Trivial.",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://www.nesplab.com/papers/witkower-cang-bucci-maclean-tracy-emotion.pdf",
+      "https://api.osf.io/v2/nodes/mxfn2/files/osfstorage/?view_only=ae871379f67a451ea3734b3d3c3a3c6d"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Physiology + emotion self-report during robot touch, no attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "NO",
+      "N05": "PARTIAL",
+      "N06": "NO",
+      "note": "Subjective fear vs HR concordance; arousal/fear as competing constructs."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS014",
+    "name": "MultiPhysio-HRC (multimodal physiological signals in industrial HRC)",
+    "repository": "Zenodo",
+    "dataset_doi": "10.5281/zenodo.18668043",
+    "landing_url": "https://zenodo.org/records/18668043",
+    "download_files": [
+      {
+        "name": "features.zip",
+        "url": "https://zenodo.org/api/records/18668043/files/features.zip/content",
+        "size_bytes": 410583917,
+        "md5": "00ac3956455aa9061efb70f2fe7ec196"
+      },
+      {
+        "name": "physiological_data.zip",
+        "url": "https://zenodo.org/api/records/18668043/files/physiological_data.zip/content",
+        "size_bytes": 15329842648,
+        "md5": "75d97dc1327e5af49f9cce8d9e729867"
+      },
+      {
+        "name": "features_table.pdf",
+        "url": "https://zenodo.org/api/records/18668043/files/features_table.pdf/content",
+        "size_bytes": 39603,
+        "md5": "b1eb9896df055f6e19877a8f0989b732"
+      },
+      {
+        "name": "participants_task_overview.csv",
+        "url": "https://zenodo.org/api/records/18668043/files/participants_task_overview.csv/content",
+        "size_bytes": 4941,
+        "md5": "887165cda42dfa564b74c22f2802bbaf"
+      },
+      {
+        "name": "README.md",
+        "url": "https://zenodo.org/api/records/18668043/files/README.md/content",
+        "size_bytes": 5179,
+        "md5": "41de7cdb7ae2f24e4f2a0a690ba65f4f"
+      }
+    ],
+    "linked_publication_doi": "10.3390/robotics14120184",
+    "year_published": 2026,
+    "collection_period": "not reported",
+    "n_participants_independent": 58,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": "2 days (Day 1 cognitive/VR stress; Day 2 manual vs cobot disassembly)",
+    "n_observations": "participants_task_overview.csv: 58 IDs; cobot tasks 1-5 completed by 42/41/40/39/34 IDs (INSPECTED). README states 52 Day-1 and 42 Day-2 participants (gender 48 M / 7 F) - discrepancy to resolve.",
+    "n_features": "HRV/EDA/EMG/RESP feature families (features_table.pdf), EEG PSD/entropy, voice, facial AUs, text embeddings",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None (STAI-Y1, NASA-TLX, SAM, NARS)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "EEG 12-ch dry",
+        "sampling_rate_hz": 256,
+        "device": "Bitbrain Diadem"
+      },
+      {
+        "signal": "ECG",
+        "sampling_rate_hz": 256,
+        "device": "Bitbrain Versatile Bio"
+      },
+      {
+        "signal": "EDA",
+        "sampling_rate_hz": 256,
+        "device": "Bitbrain Versatile Bio"
+      },
+      {
+        "signal": "Respiration",
+        "sampling_rate_hz": 256,
+        "device": "chest band"
+      },
+      {
+        "signal": "EMG trapezius",
+        "sampling_rate_hz": 256,
+        "device": "Bitbrain Versatile Bio"
+      }
+    ],
+    "emotional": [
+      "SAM valence/arousal/dominance",
+      "STAI-Y1 state anxiety",
+      "NASA-TLX workload"
+    ],
+    "behavioral": [
+      "Voice features",
+      "Facial action units",
+      "Task performance (not verified)"
+    ],
+    "individual": [
+      "NARS",
+      "Age",
+      "Gender"
+    ],
+    "robot": [
+      "Fanuc CRX-20 cobot (voice commands); manual vs collaborative disassembly"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": true,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "ZIP of CSV (raw + filtered signals, features) + PDF/CSV/MD docs",
+    "total_size_bytes": 15740476288,
+    "version": "v1 (2026-02-17)",
+    "license": "CC BY 4.0",
+    "access": "OPEN",
+    "access_contact": "Zenodo record; raw video/audio by email request (README)",
+    "quality_notes": "Raw video/audio not shared (by request). Strong multimodal synchronised design; industrial (non-social) robot.",
+    "leakage_risks": "Many windows per participant/task: participant-level CV required.",
+    "cross_dataset_compatibility": "SAM/NARS + ECG/EDA/EEG features overlap SenseCobot (DS015).",
+    "storage_compute": "15.7 GB total; features.zip (411 MB) sufficient for feasibility.",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://zenodo.org/api/records/18668043"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Rich physiology + emotion + behaviour in HRC but no attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "PARTIAL",
+      "N05": "PARTIAL",
+      "N06": "PARTIAL",
+      "note": "Useful for SAM-physiology discordance methods and arousal/stress competing-construct models, not attraction."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS015",
+    "name": "SenseCobot / SenseCobotFusion (stress and workload during cobot programming)",
+    "repository": "Zenodo",
+    "dataset_doi": "10.5281/zenodo.10124005",
+    "landing_url": "https://zenodo.org/records/10124005",
+    "download_files": [
+      {
+        "name": "SenseCobot.rar",
+        "url": "https://zenodo.org/api/records/10124005/files/SenseCobot.rar/content",
+        "size_bytes": 1978236754,
+        "md5": "35aa48798ea9a29c86e9bbcc2b579bd9"
+      },
+      {
+        "name": "SenseCobotFusion.zip (record 14753191)",
+        "url": "https://zenodo.org/api/records/14753191/files/SenseCobotFusion.zip/content",
+        "size_bytes": 802644,
+        "md5": "7d8ba85472e238aad802b8a61bdea0ab"
+      },
+      {
+        "name": "Readme.txt (SenseCobotFusion)",
+        "url": "https://zenodo.org/api/records/14753191/files/Readme.txt/content",
+        "size_bytes": 5433,
+        "md5": "14caf39e49ba19bec15428a8e141c813"
+      },
+      {
+        "name": "SenseCobotFusion_Code.zip",
+        "url": "https://zenodo.org/api/records/14753191/files/SenseCobotFusion_Code.zip/content",
+        "size_bytes": 21061,
+        "md5": "cb5763ddb53f1774a9272c5cea93c6e7"
+      }
+    ],
+    "linked_publication_doi": "10.1145/3610977.3636440",
+    "year_published": 2024,
+    "collection_period": "not reported",
+    "n_participants_independent": 21,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": "Baseline + 5 programming tasks",
+    "n_observations": "Fusion feature tables: 126 rows = 21 participants x 6 tasks (ECG 18 cols, EEG 553, EMO 53, GSR 21) (INSPECTED)",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None (NASA-TLX only)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "ECG",
+        "sampling_rate_hz": "",
+        "device": "Shimmer3 ECG"
+      },
+      {
+        "signal": "GSR",
+        "sampling_rate_hz": "",
+        "device": "Shimmer3 GSR"
+      },
+      {
+        "signal": "EEG 20-ch",
+        "sampling_rate_hz": "",
+        "device": "Enobio 20"
+      },
+      {
+        "signal": "EDA/BVP/temperature",
+        "sampling_rate_hz": "",
+        "device": "Empatica E4"
+      }
+    ],
+    "emotional": [
+      "Facial emotion metrics (anger, contempt, disgust, fear, joy, sadness...)",
+      "NASA-TLX"
+    ],
+    "behavioral": [],
+    "individual": [],
+    "robot": [
+      "Collaborative robot programming"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": true,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "RAR of signal files; ZIP of CSV features + pickled models",
+    "total_size_bytes": 1979222769,
+    "version": "SenseCobot v2 (2024-01-18); SenseCobotFusion latest 14753191",
+    "license": "CC BY 4.0",
+    "access": "OPEN",
+    "access_contact": "Zenodo record",
+    "quality_notes": "Small N; labels are workload/stress only.",
+    "leakage_risks": "Task-level rows per participant.",
+    "cross_dataset_compatibility": "ECG/GSR/EEG features overlap DS014.",
+    "storage_compute": "~2 GB raw.",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://zenodo.org/api/records/10124005",
+      "https://zenodo.org/api/records/14753191"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Physiology + facial emotion in cobot work, no attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "NO",
+      "N05": "PARTIAL",
+      "N06": "PARTIAL",
+      "note": "Methodological comparator only."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS016",
+    "name": "HRI-SENSE (social and emotional responses to TIAGo robot behaviour)",
+    "repository": "Zenodo",
+    "dataset_doi": "10.5281/zenodo.14267885",
+    "landing_url": "https://zenodo.org/records/14267885",
+    "download_files": [
+      {
+        "name": "HRI-SENSE.zip",
+        "url": "https://zenodo.org/api/records/14267885/files/HRI-SENSE.zip/content",
+        "size_bytes": 3591954018,
+        "md5": "cc3919211f77c969dcc409622ea5684d"
+      }
+    ],
+    "linked_publication_doi": "10.1109/hri61500.2025.10973805",
+    "year_published": 2024,
+    "collection_period": "not reported",
+    "n_participants_independent": 18,
+    "n_participants_basis": "METADATA",
+    "n_sessions": "146 sessions (>6 h)",
+    "n_observations": "146 sessions x (facial landmarks/AUs, pose, depth video, transcripts, robot joints, event labels); pre-study and post-interaction questionnaires (17 items, 5-point)",
+    "n_features": "not reported",
+    "attraction": {
+      "present": "unclear",
+      "types": [],
+      "instrument": "Post-interaction questionnaire Q1-Q17 (e.g., frustration, satisfaction); item content in bundled PDF - not verified",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [],
+    "emotional": [
+      "Self-assessed frustration/satisfaction (post-interaction)"
+    ],
+    "behavioral": [
+      "OpenFace facial landmarks/AUs/head pose",
+      "MediaPipe body pose",
+      "Dialogue transcripts",
+      "Interaction event labels"
+    ],
+    "individual": [
+      "Age, occupation, pre-study items B1-B6, C1-C12"
+    ],
+    "robot": [
+      "TIAGo Steel, different behaviour models (Burger Assembly task)"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": true,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "ZIP (CSV features, MP4 depth, PDF questionnaires)",
+    "total_size_bytes": 3591954018,
+    "version": "v1 (2024-12-05)",
+    "license": "CC BY-NC 4.0",
+    "access": "OPEN",
+    "access_contact": "Zenodo record",
+    "quality_notes": "Single 3.6 GB zip - questionnaire PDFs cannot be read without full download (coordinator).",
+    "leakage_risks": "~8 sessions per participant; participant-level splits.",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "3.6 GB.",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://zenodo.org/api/records/14267885"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Behaviour + emotional self-report in HRI; no attraction instrument evident from metadata (re-check questionnaire PDF).",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Facial behaviour vs self-reported satisfaction discordance analogue."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS017",
+    "name": "MHHRI - Multimodal Human-Human-Robot Interactions dataset (personality and engagement)",
+    "repository": "University",
+    "dataset_doi": "10.17863/CAM.13433",
+    "landing_url": "https://www.cst.cam.ac.uk/research/rainbow/projects/mhhri/",
+    "download_files": [],
+    "linked_publication_doi": "10.1109/taffc.2017.2737019",
+    "year_published": 2017,
+    "collection_period": "not reported",
+    "n_participants_independent": 18,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "12 interaction sessions (7 extroverted, 5 introverted robot)",
+    "n_observations": "746 clips per modality (290 HHI, 456 HRI); 276 HHI physiological clips; 4 h 15 min synchronised",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None (self/acquaintance Big Five personality, perceived engagement)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "EDA, skin temperature, 3-axis wrist acceleration",
+        "sampling_rate_hz": "not reported",
+        "device": "Affectiva Q Sensor"
+      }
+    ],
+    "emotional": [
+      "Perceived engagement with partners"
+    ],
+    "behavioral": [
+      "First-person and static cameras (video)",
+      "Audio",
+      "Depth"
+    ],
+    "individual": [
+      "Big Five self and acquaintance ratings"
+    ],
+    "robot": [
+      "NAO (Wizard-of-Oz), extroverted vs introverted"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": true,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "tar files (labelled corpus)",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "CC BY-NC-SA 3.0",
+    "access": "REGISTRATION",
+    "access_contact": "Email agreement to Hatice Gunes and Nikhil Churamani (per project page) to obtain download password",
+    "quality_notes": "Largely raw media + Q-sensor; engagement not attraction.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.cst.cam.ac.uk/research/rainbow/projects/mhhri/",
+      "https://kclpure.kcl.ac.uk/ws/portalfiles/portal/102301477/MHHRI_accepted.pdf"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Physiology + behaviour + engagement in HRI; no attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Raw-media heavy; small N."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS018",
+    "name": "Multilevel dynamics of brain, hormones, mind and behaviour in social HRI (fNIRS + salivary oxytocin)",
+    "repository": "Zenodo",
+    "dataset_doi": "10.5281/zenodo.20942415",
+    "landing_url": "https://zenodo.org/records/20942415",
+    "download_files": [
+      {
+        "name": "Dataset-Multimodal-HRI.zip",
+        "url": "https://zenodo.org/api/records/20942415/files/Dataset-Multimodal-HRI.zip/content",
+        "size_bytes": 323510795,
+        "md5": "f1299b7759c686df0f02c1f8051fcafb"
+      }
+    ],
+    "linked_publication_doi": "10.1126/scirobotics.aec1762",
+    "year_published": 2026,
+    "collection_period": "not reported",
+    "n_participants_independent": 50,
+    "n_participants_basis": "METADATA",
+    "n_sessions": "3 parts (before, congruent robot, erroneous robot) x 2 decision tasks",
+    "n_observations": "Main study 50 (M100-M149) + separate validation study 24. fNIRS 16 optodes (raw .nir/.oxy + markers) for 50; behaviour for 50 (4 excluded video); oxytocin ELISA for 40; validation 24",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None (Rapport Questionnaire, MDMT trust, STAI-6, STAXI-S; trait IRI, PANAS, NEO-FFI, CFQ)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "fNIRS prefrontal 16 optodes (730/850 nm)",
+        "sampling_rate_hz": "not reported",
+        "device": "COBI Studio Modern v1.2"
+      },
+      {
+        "signal": "Salivary oxytocin (ELISA)",
+        "sampling_rate_hz": "",
+        "device": "ELISA"
+      }
+    ],
+    "emotional": [
+      "STAI-6 state anxiety",
+      "STAXI-S anger",
+      "Rapport",
+      "PANAS (trait)"
+    ],
+    "behavioral": [
+      "Eye-contact time",
+      "Talking time",
+      "Agreement/change/influence decisions"
+    ],
+    "individual": [
+      "IRI",
+      "NEO-FFI",
+      "CFQ",
+      "STAI-T",
+      "STAXI-T"
+    ],
+    "robot": [
+      "Embodied humanoid; animated vs stationary x congruent vs erroneous"
+    ],
+    "raw_media_only": false,
+    "participant_id": true,
+    "session_id": true,
+    "condition_labels": true,
+    "paired_same_participants": true,
+    "format": "ZIP (txt fNIRS, XLSX, SAV, R/SPSS scripts)",
+    "total_size_bytes": 323510795,
+    "version": "v1 (2026-06-26)",
+    "license": "CC BY 4.0",
+    "access": "OPEN",
+    "access_contact": "Zenodo record",
+    "quality_notes": "Rich documentation in Zenodo description; no attraction measure.",
+    "leakage_risks": "Repeated parts per participant.",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "324 MB.",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://zenodo.org/api/records/20942415"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Physiology (fNIRS, oxytocin) + emotion + behaviour paired in live HRI; no attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "PARTIAL",
+      "N05": "PARTIAL",
+      "N06": "NO",
+      "note": "Closest open analogue of the full multimodal design; rapport/trust replace attraction."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS019",
+    "name": "Oxytocin and affiliative relationships with LOVOT companion robots (Imamura et al. 2023)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1016/j.isci.2023.108562",
+    "download_files": [],
+    "linked_publication_doi": "10.1016/j.isci.2023.108562",
+    "year_published": 2023,
+    "collection_period": "not reported",
+    "n_participants_independent": 47,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "Owners n=24, non-owners n=23 (behaviour and STAI analyses)",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None (attachment to companion animals questionnaire adapted, WHO-SUBI, STAI)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "Urinary/salivary oxytocin",
+        "sampling_rate_hz": "",
+        "device": "assay"
+      },
+      {
+        "signal": "Salivary cortisol",
+        "sampling_rate_hz": "",
+        "device": "assay"
+      }
+    ],
+    "emotional": [
+      "STAI state anxiety",
+      "Subjective stress",
+      "Mental fatigue (WHO-SUBI)"
+    ],
+    "behavioral": [
+      "Video-coded behaviours during 15-min LOVOT contact (e.g., stroking time)"
+    ],
+    "individual": [],
+    "robot": [
+      "LOVOT (owners' own vs lab unit)"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "ON_REQUEST",
+    "access_contact": "[corresponding-author e-mail as printed in the article] (lead contact, as printed)",
+    "quality_notes": "DA: 'not deposited in a public repository but available from the corresponding author on request'.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10757042/fullTextXML"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Endocrine + behaviour + emotion with companion robot; attachment is not attraction.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": ""
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS020",
+    "name": "RIRS Arabic-speaking validation dataset (OSF 9qnct)",
+    "repository": "OSF",
+    "dataset_doi": "",
+    "landing_url": "https://osf.io/9qnct/",
+    "download_files": [
+      {
+        "name": "Database RIRS.sav",
+        "url": "https://osf.io/download/6dvfw/",
+        "size_bytes": 24171,
+        "md5": "613303d37849968bf6d10d189a9b1b8c"
+      }
+    ],
+    "linked_publication_doi": "",
+    "year_published": 2026,
+    "collection_period": "not reported",
+    "n_participants_independent": 421,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": 1,
+    "n_observations": "421 rows x 42 variables (INSPECTED)",
+    "n_features": "RIRS1-11 + total, UCLA-type loneliness (5), social support, FARAI (4), interpersonal trust (3), PHQ-4, socio-demographics",
+    "attraction": {
+      "present": true,
+      "types": [
+        "romantic",
+        "sexual",
+        "emotional"
+      ],
+      "instrument": "Robot Intimacy Receptivity Scale, 11 items (RIRS1-RIRS11, RIRS_total)",
+      "item_level": true,
+      "construct_validity": "Receptivity to intimacy with robots; validated in the source paper (DS012); Arabic adaptation psychometrics pending."
+    },
+    "physiological": [],
+    "emotional": [
+      "PHQ-4 anxiety/depression",
+      "Loneliness"
+    ],
+    "behavioral": [],
+    "individual": [
+      "Gender, age, education, marital status, household, living area, financial burden",
+      "Interpersonal trust",
+      "FARAI"
+    ],
+    "robot": [
+      "Generic robot"
+    ],
+    "raw_media_only": false,
+    "participant_id": false,
+    "session_id": false,
+    "condition_labels": false,
+    "paired_same_participants": "unclear",
+    "format": "SPSS .sav",
+    "total_size_bytes": 24171,
+    "version": "OSF node created 2026-06-01",
+    "license": "not stated",
+    "access": "OPEN",
+    "access_contact": "OSF project page",
+    "quality_notes": "Found via OSF title search; linked publication not located in Crossref. No participant ID column.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://api.osf.io/v2/nodes/9qnct/files/osfstorage/"
+    ],
+    "proposed_tier": "C",
+    "tier_rationale": "Item-level romantic/sexual intimacy-receptivity questionnaire only.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "PARTIAL",
+      "N05": "NO",
+      "N06": "PARTIAL",
+      "note": "Open item-level RIRS for measurement-invariance/harmonisation work."
+    },
+    "exclusion_reason": "",
+    "notes": "Added during seed verification (RIRS follow-up)."
+  },
+  {
+    "dataset_id": "DS021",
+    "name": "Sex robots and personality (Dube et al., CHB 2022; OSF x3pna)",
+    "repository": "OSF",
+    "dataset_doi": "",
+    "landing_url": "https://osf.io/x3pna/",
+    "download_files": [
+      {
+        "name": "SexRobots&Personality_DataAnonymizedOSF.sav",
+        "url": "https://osf.io/download/sr85w/",
+        "size_bytes": 248821,
+        "md5": "fa842be7f0692009317c40ef6031ba84"
+      }
+    ],
+    "linked_publication_doi": "10.1016/j.chb.2022.107403",
+    "year_published": 2022,
+    "collection_period": "not reported",
+    "n_participants_independent": 492,
+    "n_participants_basis": "INSPECTED",
+    "n_sessions": 1,
+    "n_observations": "492 rows x 134 variables (INSPECTED)",
+    "n_features": "Approach/use of sex robots items (HaveSxR1, LoveR2, MarryR3, ... ~20 items; Mean16_ApproUse), Sexual Opinion Survey (erotophilia), technology anxiety items, Brief Sensation Seeking, sexual sensation seeking, Mini-IPIP Big Five, demographics",
+    "attraction": {
+      "present": true,
+      "types": [
+        "sexual",
+        "romantic"
+      ],
+      "instrument": "Willingness to have sex with / love / marry a robot and related use-approach items (sex-robot approach/use scale)",
+      "item_level": true,
+      "construct_validity": "Desire for sexual/romantic relationship with robots (generic); author-defined scale."
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [
+      "Mini-IPIP Big Five",
+      "Erotophilia (SOS)",
+      "Sensation seeking",
+      "Technology attitudes",
+      "Religion, education, income, gender identity"
+    ],
+    "robot": [
+      "Generic sex robot"
+    ],
+    "raw_media_only": false,
+    "participant_id": false,
+    "session_id": false,
+    "condition_labels": false,
+    "paired_same_participants": "unclear",
+    "format": "SPSS .sav (labelled)",
+    "total_size_bytes": 248821,
+    "version": "OSF node created 2022-02-21",
+    "license": "not stated",
+    "access": "OPEN",
+    "access_contact": "OSF project page",
+    "quality_notes": "Same research group as DS002; anonymised export.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "SAMPLE_INSPECTED",
+    "evidence_urls": [
+      "https://api.osf.io/v2/nodes/x3pna/files/osfstorage/"
+    ],
+    "proposed_tier": "C",
+    "tier_rationale": "Survey-only sexual/romantic attraction to robots with personality predictors.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "PARTIAL",
+      "N05": "NO",
+      "N06": "PARTIAL",
+      "note": "Individual heterogeneity of sexual attraction to robots."
+    },
+    "exclusion_reason": "",
+    "notes": "Added during seed verification (OSF title search 'sex robot')."
+  },
+  {
+    "dataset_id": "DS022",
+    "name": "Active social touch and robot expressiveness (Mini robot touch game; Gamboa-Montero et al. 2025)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1038/s41598-025-01490-5",
+    "download_files": [],
+    "linked_publication_doi": "10.1038/s41598-025-01490-5",
+    "year_published": 2025,
+    "collection_period": "not reported",
+    "n_participants_independent": 83,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "User Engagement Scale (incl. aesthetic appeal of interface), Intrinsic Motivation Inventory, fun - not attraction",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [],
+    "emotional": [
+      "Fun, engagement"
+    ],
+    "behavioral": [
+      "Game play duration / touch-sequence performance"
+    ],
+    "individual": [],
+    "robot": [
+      "Social robot Mini; touch x expressiveness conditions"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "ON_REQUEST",
+    "access_contact": "[corresponding-author e-mail as printed in the article] (corresponding author, as printed)",
+    "quality_notes": "DA: 'For access to the data, please contact any of the authors'.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12117049/fullTextXML"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Behaviour + engagement in touch HRI without attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": ""
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS023",
+    "name": "Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",
+    "repository": "GitHub",
+    "dataset_doi": "",
+    "landing_url": "https://github.com/hcuve/ASAS",
+    "download_files": [
+      {
+        "name": "data_RDS_v1.RDS",
+        "url": "https://github.com/hcuve/ASAS/blob/main/data_RDS_v1.RDS",
+        "size_bytes": 384385,
+        "md5": ""
+      }
+    ],
+    "linked_publication_doi": "10.1111/psyp.14262",
+    "year_published": 2023,
+    "collection_period": "not reported",
+    "n_participants_independent": 51,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "56 IAPS images per participant; trial-level HR, SCR, pupil + valence/arousal ratings",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "None",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "ECG heart rate",
+        "sampling_rate_hz": "not reported",
+        "device": "not reported"
+      },
+      {
+        "signal": "Skin conductance (foot)",
+        "sampling_rate_hz": 2000,
+        "device": "processed in Ledalab (downsampled 10 Hz)"
+      },
+      {
+        "signal": "Pupil diameter / eye movements",
+        "sampling_rate_hz": 150,
+        "device": "Gazepoint GP3-HD"
+      }
+    ],
+    "emotional": [
+      "Valence and arousal ratings"
+    ],
+    "behavioral": [],
+    "individual": [],
+    "robot": [
+      "None"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "RDS + R Markdown scripts",
+    "total_size_bytes": 384385,
+    "version": "",
+    "license": "no licence file in repository",
+    "access": "OPEN",
+    "access_contact": "GitHub repository",
+    "quality_notes": "DA: 'Data and code ... available at https://github.com/hcuve/ASAS'. No licence - reuse terms unclear.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10909527/fullTextXML",
+      "https://api.github.com/repos/hcuve/ASAS"
+    ],
+    "proposed_tier": "E",
+    "tier_rationale": "Methodological comparator for subjective-autonomic coherence/divergence (no robots, no attraction).",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "PARTIAL",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Reference method for discordance index validation."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS024",
+    "name": "Robotic gaze aversion and human views (Pepper; Koller et al. 2023)",
+    "repository": "Other",
+    "dataset_doi": "10.48436/frswc-4dn44",
+    "landing_url": "https://researchdata.tuwien.ac.at/records/frswc-4dn44",
+    "download_files": [],
+    "linked_publication_doi": "10.3389/frobt.2023.1062714",
+    "year_published": 2023,
+    "collection_period": "not reported",
+    "n_participants_independent": 101,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "96 with self-report/interaction measures; 88 with usable eye tracking; 5 gaze-aversion-ratio conditions",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "Godspeed and BEHAVE-II attitude subscales (likeability etc.) - not attraction",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [
+      "Head-mounted eye tracking (human gaze aversion ratio)",
+      "Interaction duration",
+      "Word count"
+    ],
+    "individual": [],
+    "robot": [
+      "Pepper, gaze aversion ratio manipulation (WoZ)"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "not visible (files restricted)",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "CC BY 4.0 (record metadata)",
+    "access": "RESTRICTED",
+    "access_contact": "TU Wien Research Data repository access request",
+    "quality_notes": "Record metadata public, files access 'restricted'.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://researchdata.tuwien.ac.at/api/records/frswc-4dn44",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10123290/fullTextXML"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "Eye-tracking behaviour + attitudes in live HRI, no attraction label.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "PARTIAL",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": "Gaze behaviour vs attitude discordance analogue."
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS025",
+    "name": "Self-disclosure to a robot and liking/social attraction (Mou et al. 2023)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1080/10447318.2022.2163350",
+    "download_files": [],
+    "linked_publication_doi": "10.1080/10447318.2022.2163350",
+    "year_published": 2023,
+    "collection_period": "not reported",
+    "n_participants_independent": "not reported",
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": true,
+      "types": [
+        "social"
+      ],
+      "instrument": "Social attraction toward the robot (scale not verified; abstract lists likability, trustworthiness, social attraction)",
+      "item_level": "unclear",
+      "construct_validity": "Likability is not attraction; social attraction is."
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [],
+    "robot": [
+      "Social robot; intimate vs non-intimate disclosure x reciprocal disclosure"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "Closed T&F article (403); DA not read; no repository found via DataCite.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://api.openalex.org/works/doi:10.1080/10447318.2022.2163350"
+    ],
+    "proposed_tier": "C",
+    "tier_rationale": "Lab HRI with social-attraction questionnaire; no response modality reported in abstract; no public data.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": ""
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS026",
+    "name": "Lonely human and dominant robot: similarity vs complementary attraction (Yu & Fan 2024; six studies)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1002/mar.21975",
+    "download_files": [],
+    "linked_publication_doi": "10.1002/mar.21975",
+    "year_published": 2024,
+    "collection_period": "not reported",
+    "n_participants_independent": "not reported",
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "not reported",
+    "n_features": "not reported",
+    "attraction": {
+      "present": "unclear",
+      "types": [],
+      "instrument": "'Attraction theory' framing; outcomes described as attitudes toward adopting robotic companionship / inclination to bond",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [
+      "Loneliness"
+    ],
+    "robot": [
+      "Dominant vs submissive robot personality"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "Closed Wiley article; DA not read; no repository found.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://api.openalex.org/works/doi:10.1002/mar.21975"
+    ],
+    "proposed_tier": "X",
+    "tier_rationale": "No verifiable explicit attraction instrument and no public data.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": ""
+    },
+    "exclusion_reason": "Attraction used as theoretical framing; measured outcomes (adoption attitude, bonding inclination) are not attraction per construct rule; no data located. Re-evaluate if full text shows an attraction scale.",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS027",
+    "name": "Intimacy with socially interactive AI: preferences for physical robots vs virtual agents by relationship type (Liang & Ollier-Malaterre 2026)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.1080/10447318.2026.2676759",
+    "download_files": [],
+    "linked_publication_doi": "10.1080/10447318.2026.2676759",
+    "year_published": 2026,
+    "collection_period": "not reported",
+    "n_participants_independent": "not reported",
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "Relationship-type subsamples (e.g., N=127 pets, N=193/187 caregivers, N=274 mentors) - total N not verified",
+    "n_features": "not reported",
+    "attraction": {
+      "present": "unclear",
+      "types": [
+        "romantic",
+        "sexual"
+      ],
+      "instrument": "Preference for physical robot vs virtual agent for romantic/sexual partner roles (embodiment preference, not attraction intensity)",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [],
+    "emotional": [],
+    "behavioral": [],
+    "individual": [],
+    "robot": [],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": "unclear",
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "NOT_AVAILABLE",
+    "access_contact": "",
+    "quality_notes": "OA PDF (CC BY-NC-ND) blocked (403); details from search snippets; data availability not verified.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "METADATA_ONLY",
+    "evidence_urls": [
+      "https://www.tandfonline.com/doi/pdf/10.1080/10447318.2026.2676759 (search snippet)"
+    ],
+    "proposed_tier": "X",
+    "tier_rationale": "Embodiment-preference survey; no attraction instrument, no response modality.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": ""
+    },
+    "exclusion_reason": "Measures choice of embodiment per relationship type, not attraction toward a robot; no public data located.",
+    "notes": ""
+  },
+  {
+    "dataset_id": "DS028",
+    "name": "fNIRS neural correlates of human vs robot faces/voices and uncanniness (Frontiers 2022)",
+    "repository": "Other",
+    "dataset_doi": "",
+    "landing_url": "https://doi.org/10.3389/fnhum.2022.883905",
+    "download_files": [],
+    "linked_publication_doi": "10.3389/fnhum.2022.883905",
+    "year_published": 2022,
+    "collection_period": "not reported",
+    "n_participants_independent": 29,
+    "n_participants_basis": "PAPER",
+    "n_sessions": "not reported",
+    "n_observations": "35 recruited, 29 analysed",
+    "n_features": "not reported",
+    "attraction": {
+      "present": false,
+      "types": [],
+      "instrument": "Uncanniness ratings only",
+      "item_level": false,
+      "construct_validity": ""
+    },
+    "physiological": [
+      {
+        "signal": "fNIRS prefrontal 22 channels (760/850 nm)",
+        "sampling_rate_hz": "not reported",
+        "device": "NIRSport (NIRx)"
+      }
+    ],
+    "emotional": [
+      "Uncanniness ratings"
+    ],
+    "behavioral": [],
+    "individual": [],
+    "robot": [
+      "Robot vs human face/voice stimuli"
+    ],
+    "raw_media_only": false,
+    "participant_id": "unclear",
+    "session_id": "unclear",
+    "condition_labels": "unclear",
+    "paired_same_participants": true,
+    "format": "",
+    "total_size_bytes": "",
+    "version": "",
+    "license": "",
+    "access": "ON_REQUEST",
+    "access_contact": "[corresponding-author e-mail as printed in the article] (as printed in PMC XML)",
+    "quality_notes": "DA: raw data 'will be made available by the authors, without undue reservation'. Found during fNIRS robot-intimacy search; no fNIRS study of robot intimacy/romance located.",
+    "leakage_risks": "",
+    "cross_dataset_compatibility": "",
+    "storage_compute": "",
+    "evidence_level": "DOCUMENTATION_READ",
+    "evidence_urls": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9339604/fullTextXML"
+    ],
+    "proposed_tier": "D",
+    "tier_rationale": "fNIRS response to robot stimuli with uncanniness, no attraction.",
+    "novelty_support": {
+      "N01": "NO",
+      "N02": "NO",
+      "N03": "NO",
+      "N04": "NO",
+      "N05": "NO",
+      "N06": "NO",
+      "note": ""
+    },
+    "exclusion_reason": "",
+    "notes": ""
+  }
+]

@@ -1,0 +1,92 @@
+{
+ "n_candidates": 93,
+ "n_duplicates_removed": 10,
+ "duplicates": [
+  [
+   "DS200",
+   "DS002"
+  ],
+  [
+   "DS201",
+   "DS021"
+  ],
+  [
+   "DS202",
+   "DS003"
+  ],
+  [
+   "DS103",
+   "DS204"
+  ],
+  [
+   "DS104",
+   "DS205"
+  ],
+  [
+   "DS102",
+   "DS006"
+  ],
+  [
+   "DS213",
+   "DS006"
+  ],
+  [
+   "DS214",
+   "DS010"
+  ],
+  [
+   "DS018",
+   "DS100"
+  ],
+  [
+   "DS143",
+   "DS024"
+  ]
+ ],
+ "tiers": {
+  "B": 3,
+  "C": 9,
+  "D": 49,
+  "E": 15,
+  "X": 17
+ },
+ "access": {
+  "OPEN": 60,
+  "NOT_AVAILABLE": 13,
+  "REGISTRATION": 9,
+  "ON_REQUEST": 6,
+  "RESTRICTED": 5
+ },
+ "evidence_level": {
+  "SAMPLE_INSPECTED": 16,
+  "DOCUMENTATION_READ": 41,
+  "METADATA_ONLY": 36
+ },
+ "attraction_present": {
+  "yes": 22,
+  "unclear": 9,
+  "no": 62
+ },
+ "paired_same_participants": {
+  "yes": 21,
+  "unclear": 33,
+  "no": 39
+ },
+ "participants_by_tier_numeric": {
+  "A": 0,
+  "B": 418,
+  "C": 2258,
+  "D": 2748,
+  "E": 816,
+  "X": 1286
+ },
+ "datasets_in_window": 92,
+ "inspection_quota_used_bytes": 883042254,
+ "inspection_quota_bytes": 5000000000,
+ "downloads": {
+  "DOWNLOADED": 44,
+  "FAILED_curl_22": 1
+ },
+ "search_log_entries": 213,
+ "n_eligible_non_X": 76
+}
