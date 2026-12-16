@@ -1,0 +1,311 @@
+{
+  "passed": 61,
+  "total": 61,
+  "checks": [
+    {
+      "check": "DOCX exists",
+      "passed": true,
+      "detail": "manuscripts/01_PAPER_OUTLINE.docx"
+    },
+    {
+      "check": "DOCX zip integrity",
+      "passed": true,
+      "detail": "OK"
+    },
+    {
+      "check": "All XML parts well-formed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX opens with python-docx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Title paragraph uses Title style",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Top-level headings exact and ordered",
+      "passed": true,
+      "detail": "13 Heading 1"
+    },
+    {
+      "check": "Six main manuscript sections",
+      "passed": true,
+      "detail": "I. INTRODUCTION, II. LITERATURE REVIEW, III. RESEARCH METHODOLOGY, IV. RESULTS, V. DISCUSSION, VI. CONCLUSION"
+    },
+    {
+      "check": "Subsections ≤ 25",
+      "passed": true,
+      "detail": "25 subsections"
+    },
+    {
+      "check": "Subsection titles exact and ordered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Other heading levels unused",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Introduction has no subsections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Conclusion has no subsections",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All subsections contain the 7 required planning fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All six candidate novelties present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All six research questions present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Every RQ mapped to methodology",
+      "passed": true,
+      "detail": "missing []"
+    },
+    {
+      "check": "Every RQ mapped to planned results evidence",
+      "passed": true,
+      "detail": "missing []"
+    },
+    {
+      "check": "Every novelty mapped to methodology",
+      "passed": true,
+      "detail": "found ['N01', 'N02', 'N03', 'N04', 'N05', 'N06']"
+    },
+    {
+      "check": "Page budget table present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Page budget rows sum to 38",
+      "passed": true,
+      "detail": "sum=38, total row=38"
+    },
+    {
+      "check": "Page budget ≤ 40 ceiling",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Subsection pages sum to chapter budget (II. LITERATURE REVIEW)",
+      "passed": true,
+      "detail": "5/5"
+    },
+    {
+      "check": "Subsection pages sum to chapter budget (III. RESEARCH METHODOLOGY)",
+      "passed": true,
+      "detail": "9/9"
+    },
+    {
+      "check": "Subsection pages sum to chapter budget (IV. RESULTS)",
+      "passed": true,
+      "detail": "10/10"
+    },
+    {
+      "check": "Subsection pages sum to chapter budget (V. DISCUSSION)",
+      "passed": true,
+      "detail": "5/5"
+    },
+    {
+      "check": "No DOI strings",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "No numbered citations (no bibliography at STEP 01)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "No author–year citations",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "No numeric results in Results/Conclusion",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "No unsupported novelty/result claims",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HRA-DI marked provisional",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "A4 page size",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Margins 2.54 cm",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Style Normal: Times New Roman 12 pt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Style Title: Times New Roman 16 pt bold",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Style Heading 1: Times New Roman 14 pt bold",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Style Heading 2: Times New Roman 12 pt bold",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Normal line spacing 1.15",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "All explicit run fonts are Times New Roman",
+      "passed": true,
+      "detail": "{'Times New Roman'}"
+    },
+    {
+      "check": "Automatic page numbering (PAGE field in footer)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Captions use Caption style with SEQ fields",
+      "passed": true,
+      "detail": "6 captions"
+    },
+    {
+      "check": "No consecutive empty paragraphs",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "No manual page breaks",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Editable OMML equations ≥ 10",
+      "passed": true,
+      "detail": "10 equations"
+    },
+    {
+      "check": "Equation registry ≥ 10 entries (target 15–25)",
+      "passed": true,
+      "detail": "23 entries"
+    },
+    {
+      "check": "Rendered equation IDs exist in registry",
+      "passed": true,
+      "detail": "doc=['E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08', 'E09', 'E10', 'E11', 'E12', 'E14', 'E16', 'E17', 'E18', 'E19', 'E20', 'E21', 'E22', 'E23']"
+    },
+    {
+      "check": "All equation IDs cited in outline exist in registry",
+      "passed": true,
+      "detail": "unknown []"
+    },
+    {
+      "check": "Figures F01–F14 in registry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Tables T01–T14 in registry",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Figures F01–F14 referenced in outline",
+      "passed": true,
+      "detail": "missing []"
+    },
+    {
+      "check": "Tables T01–T14 referenced in outline",
+      "passed": true,
+      "detail": "missing []"
+    },
+    {
+      "check": "Only conceptual figures embedded (F01, F02)",
+      "passed": true,
+      "detail": "2 images"
+    },
+    {
+      "check": "Result figures marked pending experiments in registry",
+      "passed": true,
+      "detail": "17 pending"
+    },
+    {
+      "check": "No datasets, models, checkpoints, or results present",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "LibreOffice available for rendering",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "DOCX rendered to PDF",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Rendered page count recorded",
+      "passed": true,
+      "detail": "15 pages; 595.304 x 841.89 pts (A4)"
+    },
+    {
+      "check": "Rendered page size A4",
+      "passed": true,
+      "detail": "595.304 x 841.89 pts (A4)"
+    },
+    {
+      "check": "No blank or near-empty pages",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "Font used in render",
+      "passed": true,
+      "detail": "Times New Roman unavailable; substituted (metric-compatible) — verify in MS Word"
+    },
+    {
+      "check": "Page images",
+      "passed": true,
+      "detail": "reports/render"
+    }
+  ]
+}

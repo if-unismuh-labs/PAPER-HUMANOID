@@ -1,0 +1,62 @@
+[PASS] DOCX exists — manuscripts/01_PAPER_OUTLINE.docx
+[PASS] DOCX zip integrity — OK
+[PASS] All XML parts well-formed
+[PASS] DOCX opens with python-docx
+[PASS] Title paragraph uses Title style
+[PASS] Top-level headings exact and ordered — 13 Heading 1
+[PASS] Six main manuscript sections — I. INTRODUCTION, II. LITERATURE REVIEW, III. RESEARCH METHODOLOGY, IV. RESULTS, V. DISCUSSION, VI. CONCLUSION
+[PASS] Subsections ≤ 25 — 25 subsections
+[PASS] Subsection titles exact and ordered
+[PASS] Other heading levels unused
+[PASS] Introduction has no subsections
+[PASS] Conclusion has no subsections
+[PASS] All subsections contain the 7 required planning fields
+[PASS] All six candidate novelties present
+[PASS] All six research questions present
+[PASS] Every RQ mapped to methodology — missing []
+[PASS] Every RQ mapped to planned results evidence — missing []
+[PASS] Every novelty mapped to methodology — found ['N01', 'N02', 'N03', 'N04', 'N05', 'N06']
+[PASS] Page budget table present
+[PASS] Page budget rows sum to 38 — sum=38, total row=38
+[PASS] Page budget ≤ 40 ceiling
+[PASS] Subsection pages sum to chapter budget (II. LITERATURE REVIEW) — 5/5
+[PASS] Subsection pages sum to chapter budget (III. RESEARCH METHODOLOGY) — 9/9
+[PASS] Subsection pages sum to chapter budget (IV. RESULTS) — 10/10
+[PASS] Subsection pages sum to chapter budget (V. DISCUSSION) — 5/5
+[PASS] No DOI strings — []
+[PASS] No numbered citations (no bibliography at STEP 01) — []
+[PASS] No author–year citations — []
+[PASS] No numeric results in Results/Conclusion
+[PASS] No unsupported novelty/result claims
+[PASS] HRA-DI marked provisional
+[PASS] A4 page size
+[PASS] Margins 2.54 cm
+[PASS] Style Normal: Times New Roman 12 pt
+[PASS] Style Title: Times New Roman 16 pt bold
+[PASS] Style Heading 1: Times New Roman 14 pt bold
+[PASS] Style Heading 2: Times New Roman 12 pt bold
+[PASS] Normal line spacing 1.15
+[PASS] All explicit run fonts are Times New Roman — {'Times New Roman'}
+[PASS] Automatic page numbering (PAGE field in footer)
+[PASS] Captions use Caption style with SEQ fields — 6 captions
+[PASS] No consecutive empty paragraphs — 0
+[PASS] No manual page breaks
+[PASS] Editable OMML equations ≥ 10 — 10 equations
+[PASS] Equation registry ≥ 10 entries (target 15–25) — 23 entries
+[PASS] Rendered equation IDs exist in registry — doc=['E01', 'E02', 'E03', 'E04', 'E05', 'E06', 'E07', 'E08', 'E09', 'E10', 'E11', 'E12', 'E14', 'E16', 'E17', 'E18', 'E19', 'E20', 'E21', 'E22', 'E23']
+[PASS] All equation IDs cited in outline exist in registry — unknown []
+[PASS] Figures F01–F14 in registry
+[PASS] Tables T01–T14 in registry
+[PASS] Figures F01–F14 referenced in outline — missing []
+[PASS] Tables T01–T14 referenced in outline — missing []
+[PASS] Only conceptual figures embedded (F01, F02) — 2 images
+[PASS] Result figures marked pending experiments in registry — 17 pending
+[PASS] No datasets, models, checkpoints, or results present — []
+[PASS] LibreOffice available for rendering
+[PASS] DOCX rendered to PDF
+[PASS] Rendered page count recorded — 15 pages; 595.304 x 841.89 pts (A4)
+[PASS] Rendered page size A4 — 595.304 x 841.89 pts (A4)
+[PASS] No blank or near-empty pages — []
+[INFO] Render font: Times New Roman unavailable; substituted (metric-compatible) — verify in MS Word
+
+61/61 checks passed → reports/STEP_01_VALIDATION.json

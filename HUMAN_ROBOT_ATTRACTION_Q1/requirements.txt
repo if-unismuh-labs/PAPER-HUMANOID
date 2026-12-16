@@ -1,0 +1,5 @@
+# STEP 01 — manuscript outline generation and validation
+python-docx==1.1.2
+lxml>=5.0
+matplotlib>=3.8
+# System tools (not pip): LibreOffice >= 7.x (soffice), poppler-utils (pdfinfo, pdftoppm)
