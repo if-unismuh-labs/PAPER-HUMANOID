@@ -15,18 +15,26 @@ Output: manuscripts/03_PAPER_OUTLINE_V2.docx (+ .pdf if LibreOffice is available
         manuscripts/03_PAPER_OUTLINE_V2_CITATION_MAP.csv (IEEE number ↔ stable ID ↔ DOI).
 Citations are written as {STABLE_ID} in the outline text and numbered in order of first appearance.
 The script fails if any bibliography entry is uncited, any key is unknown, or a bullet has > 2 adjacent citations.
+Prose sources may contain LaTeX math: inline $...$ and numbered display equations written as a paragraph
+"$$ ... $$ (#label)", referenced in text as "(@label)". Math is converted to native, editable Word equations (OMML)
+with pandoc (required, run with --fail-if-warnings). A paragraph starting with "Table: caption" followed by
+"| a | b |" rows (first row = header) becomes a numbered table.
 """
 from __future__ import annotations
 
 import csv
 import re
+
+from lxml import etree
 import shutil
 import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_outline import TITLE, bullets, heading, note, set_run_font, setup_document  # noqa: E402
+from build_outline import TEXT_WIDTH_CM, TITLE, bullets, heading, note, set_run_font, setup_document, table  # noqa: E402
+from docx.oxml import parse_xml  # noqa: E402
+from docx.shared import Cm  # noqa: E402
 from docx.enum.text import WD_ALIGN_PARAGRAPH  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -213,7 +221,131 @@ PROSE = {
     ("II. LITERATURE REVIEW", "2.2 Physiological, Emotional, and Behavioral Responses to Robots"): SRC / "05_CHAPTER_II_2_2.src.md",
     ("II. LITERATURE REVIEW", "2.3 Cross-Modal Response Discordance and Attraction Measurement"): SRC / "05_CHAPTER_II_2_3.src.md",
     ("II. LITERATURE REVIEW", "2.4 Multimodal Explainable Learning and Research Gaps"): SRC / "05_CHAPTER_II_2_4.src.md",
+    **{("III. RESEARCH METHODOLOGY", sub): SRC / f"06_CHAPTER_III_{sub[:3].replace('.', '_')}.src.md" for sub in (
+        "3.1 Research Framework and Study Design",
+        "3.2 Data Sources, Eligibility, and Dataset Characteristics",
+        "3.3 Construct Validation and Cross-Study Harmonization",
+        "3.4 Physiological Signal Processing and Feature Engineering",
+        "3.5 Multimodal Human–Robot Attraction Modelling",
+        "3.6 Uncertainty-Aware Attraction Discordance Quantification",
+        "3.7 Explainable Learning and Statistical Analysis",
+        "3.8 Experimental Protocol, Robustness, and Generalization")},
 }
+DISPLAY = re.compile(r"^\$\$(.+?)\$\$\s*\(#([a-z0-9_]+)\)$", re.S)
+INLINE = re.compile(r"\$([^$]+)\$")
+EQREF = re.compile(r"\(@([a-z0-9_]+)\)")
+
+
+def strip_math(text: str) -> str:
+    """Remove LaTeX so that braces inside math are not mistaken for citation keys."""
+    return INLINE.sub(" ", re.sub(r"\$\$.+?\$\$", " ", text, flags=re.S))
+
+
+def bold_math(ch: str) -> str:
+    """Map a character to its Unicode mathematical bold form (upright Latin/Greek capitals, italic Greek lowercase)."""
+    o = ord(ch)
+    if "A" <= ch <= "Z":
+        return chr(0x1D400 + o - 65)
+    if "a" <= ch <= "z":
+        return chr(0x1D41A + o - 97)
+    if "0" <= ch <= "9":
+        return chr(0x1D7CE + o - 48)
+    if 0x391 <= o <= 0x3A9 and o != 0x3A2:
+        return chr(0x1D6A8 + o - 0x391)
+    if 0x3B1 <= o <= 0x3C9:
+        return chr(0x1D736 + o - 0x3B1)
+    return ch
+
+
+SCRIPT_EXC = {"B": "\u212C", "E": "\u2130", "F": "\u2131", "H": "\u210B", "I": "\u2110", "L": "\u2112", "M": "\u2133",
+              "R": "\u211B", "e": "\u212F", "g": "\u210A", "o": "\u2134"}
+DOUBLE_EXC = {"C": "\u2102", "H": "\u210D", "N": "\u2115", "P": "\u2119", "Q": "\u211A", "R": "\u211D", "Z": "\u2124"}
+
+
+def styled_math(ch: str, scr: str) -> str:
+    """Map an ASCII letter to its Unicode mathematical script or double-struck form."""
+    if scr == "script" and ch.isascii() and ch.isalpha():
+        return SCRIPT_EXC.get(ch) or chr((0x1D49C if ch.isupper() else 0x1D4B6) + ord(ch.lower()) - 97)
+    if scr == "double-struck" and ch.isascii() and ch.isalpha():
+        return DOUBLE_EXC.get(ch) or chr((0x1D538 if ch.isupper() else 0x1D552) + ord(ch.lower()) - 97)
+    return ch
+
+
+def polish_omml(el, ns) -> None:
+    """Make pandoc OMML render the same in Word and LibreOffice: bold, script, and double-struck symbols become
+    Unicode mathematical alphanumerics; upright words (e.g. \\mathrm{CI}, \\operatorname{tr}) become normal text;
+    asterisk and set-minus become proper operator characters."""
+    M = "{%s}" % ns["m"]
+
+    def style(r):
+        rpr = r.find("m:rPr", ns)
+        sty = rpr.find("m:sty", ns) if rpr is not None else None
+        scr = rpr.find("m:scr", ns) if rpr is not None else None
+        return rpr, sty, (sty.get(M + "val") if sty is not None else None), (scr.get(M + "val") if scr is not None else None)
+
+    def is_upright_word(r):
+        _, _, st, sc = style(r)
+        t = r.find("m:t", ns)
+        return st == "p" and sc is None and t is not None and t.text and re.fullmatch(r"[A-Za-z]+", t.text)
+
+    # merge runs of single upright letters produced for \mathrm{...}
+    for parent in list(el.iter()):
+        kids = list(parent)
+        i = 0
+        while i < len(kids) - 1:
+            a, b = kids[i], kids[i + 1]
+            if a.tag == M + "r" and b.tag == M + "r" and is_upright_word(a) and is_upright_word(b):
+                a.find("m:t", ns).text += b.find("m:t", ns).text
+                parent.remove(b)
+                kids.pop(i + 1)
+            else:
+                i += 1
+    for r in el.iter(M + "r"):
+        t = r.find("m:t", ns)
+        if t is None or not t.text:
+            continue
+        rpr, sty, st, sc = style(r)
+        t.text = t.text.replace("*", "\u2217").replace("\u2223", "|").replace("\\", "\u2216")
+        if sc in ("script", "double-struck"):
+            t.text = "".join(styled_math(c, sc) for c in t.text)
+            rpr.remove(rpr.find("m:scr", ns))
+        elif st in ("b", "bi"):
+            t.text = "".join(bold_math(c) for c in t.text)
+            sty.set(M + "val", "p")
+        elif st == "p" and re.fullmatch(r"[A-Za-z]+(?: [A-Za-z]+)*|\|", t.text):
+            rpr.remove(sty)  # m:nor and m:sty are alternatives in the OMML schema
+            etree.SubElement(rpr, M + "nor")
+
+
+def latex_to_omml(snippets: list[tuple[str, bool]]) -> list[str]:
+    """Convert LaTeX snippets (tex, is_display) to OMML XML strings in one pandoc call."""
+    import tempfile
+    import zipfile
+    if not snippets:
+        return []
+    if not shutil.which("pandoc"):
+        sys.exit("FAILED: pandoc is required to convert LaTeX equations (apt-get install pandoc)")
+    md = "\n\n".join(f"$${t}$$" if d else f"${t}$" for t, d in snippets)
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / "m.docx"
+        res = subprocess.run(["pandoc", "--fail-if-warnings", "-f", "markdown", "-o", str(out)],
+                             input=md, text=True, capture_output=True)
+        if res.returncode:
+            sys.exit("FAILED: LaTeX conversion: " + res.stderr.strip())
+        root = etree.fromstring(zipfile.ZipFile(out).read("word/document.xml"))
+    ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+          "m": "http://schemas.openxmlformats.org/officeDocument/2006/math"}
+    paras = root.findall(".//w:body/w:p", ns)
+    found = []
+    for (tex, disp), p in zip(snippets, paras):
+        el = p.find("m:oMathPara", ns) if disp else p.find("m:oMath", ns)
+        if el is None:
+            sys.exit(f"FAILED: no OMML produced for: {tex[:60]}")
+        polish_omml(el, ns)
+        found.append(etree.tostring(el, encoding="unicode"))
+    if len(found) != len(snippets):
+        sys.exit("FAILED: equation count mismatch after LaTeX conversion")
+    return found
 
 
 def prose_paragraphs(ch, sub):
@@ -231,7 +363,10 @@ def section_texts(ch, sub, items):
 
 def fingerprint(doc) -> str:
     import hashlib
-    return hashlib.sha256("\n".join(p.text for p in doc.paragraphs).encode("utf-8")).hexdigest()
+    from docx.oxml.ns import qn
+    body = doc.element.body
+    texts = [t.text or "" for t in body.iter(qn("w:t"), "{http://schemas.openxmlformats.org/officeDocument/2006/math}t")]
+    return hashlib.sha256("\n".join(texts).encode("utf-8")).hexdigest()
 
 
 def initials(given: str) -> str:
@@ -280,6 +415,7 @@ def main() -> int:
     order, problems = [], []
     for ch, sub, items in OUTLINE:
         for b in section_texts(ch, sub, items)[1]:
+            b = strip_math(b)
             keys = CITE.findall(b)
             if re.search(r"(\{[A-Z0-9\-]+\}\s*){3,}", b):
                 problems.append(f"> 2 adjacent citations: {b[:60]}")
@@ -298,7 +434,75 @@ def main() -> int:
     def render(text: str) -> str:
         text = re.sub(r"\}\s+\{", "}{", text)
         text = re.sub(r"\{([A-Z0-9\-]+)\}\{([A-Z0-9\-]+)\}", lambda m: ", ".join(f"[{n}]" for n in sorted((num[m.group(1)], num[m.group(2)]))), text)
-        return CITE.sub(lambda m: f"[{num[m.group(1)]}]", text)
+        text = CITE.sub(lambda m: f"[{num[m.group(1)]}]", text)
+        return EQREF.sub(lambda m: f"({eqnum[m.group(1)]})", text)
+
+    # Collect LaTeX in document order: numbered display equations and inline math.
+    snippets, eqnum = [], {}
+    for ch, sub, items in OUTLINE:
+        kind, texts = section_texts(ch, sub, items)
+        if kind != "prose":
+            continue
+        for b in texts:
+            m = DISPLAY.match(b)
+            if m:
+                if m.group(2) in eqnum:
+                    sys.exit(f"FAILED: duplicate equation label {m.group(2)}")
+                eqnum[m.group(2)] = len(eqnum) + 1
+                snippets.append((m.group(1).strip(), True))
+            elif not b.startswith("Table:"):
+                snippets.extend((t.strip(), False) for t in INLINE.findall(b))
+    for ch, sub, items in OUTLINE:
+        for b in section_texts(ch, sub, items)[1]:
+            for lab in EQREF.findall(b):
+                if lab not in eqnum:
+                    sys.exit(f"FAILED: reference to unknown equation label {lab}")
+    omml = dict(zip(snippets, latex_to_omml(snippets)))
+
+    def add_text_with_math(para, line):
+        pos = 0
+        for m in INLINE.finditer(line):
+            if m.start() > pos:
+                set_run_font(para.add_run(render(line[pos:m.start()])))
+            para._p.append(parse_xml(omml[(m.group(1).strip(), False)]))
+            pos = m.end()
+        if pos < len(line):
+            set_run_font(para.add_run(render(line[pos:])))
+
+    def add_equation(tex, label):
+        side = 1.4
+        t = doc.add_table(rows=1, cols=3)
+        t.autofit = False
+        for cell, w in zip(t.rows[0].cells, (side, TEXT_WIDTH_CM - 2 * side, side)):
+            cell.width = Cm(w)
+        for gc, w in zip(t._tbl.tblGrid.iterchildren(), (side, TEXT_WIDTH_CM - 2 * side, side)):
+            gc.set("{http://schemas.openxmlformats.org/wordprocessingml/2006/main}w", str(int(w / 2.54 * 1440)))
+        mid, right = t.rows[0].cells[1].paragraphs[0], t.rows[0].cells[2].paragraphs[0]
+        mid.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        mid._p.append(parse_xml(omml[(tex, True)]))
+        right.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+        set_run_font(right.add_run(f"({eqnum[label]})"))
+        for c in t.rows[0].cells:
+            pf = c.paragraphs[0].paragraph_format
+            pf.space_before, pf.space_after = Cm(0.1), Cm(0.1)
+            c.vertical_alignment = 1  # center
+
+    counters = {"table": 0}
+
+    def add_table(block):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        cap = lines[0][len("Table:"):].strip()
+        rows = [[render(c.strip()) for c in ln.strip("|").split("|")] for ln in lines[1:]]
+        counters["table"] += 1
+        para = doc.add_paragraph(style="Caption")
+        para.paragraph_format.keep_with_next = True
+        set_run_font(para.add_run(f"Table {counters['table']}. "), size=10, bold=True)
+        set_run_font(para.add_run(render(cap)), size=10)
+        lens = [max(len(r[i]) for r in rows) for i in range(len(rows[0]))]
+        lens = [min(max(L, 8), 40) for L in lens]
+        widths = [TEXT_WIDTH_CM * L / sum(lens) for L in lens]
+        table(doc, rows[0], rows[1:], widths)
+        doc.add_paragraph(style="Normal").paragraph_format.space_after = Cm(0.1)
 
     md = (ROOT / "manuscripts/02_ABSTRACT_KEYWORDS.md").read_text(encoding="utf-8")
     abstract = md.split("## Abstract")[1].split("## Keywords")[0].strip()
@@ -333,16 +537,24 @@ def main() -> int:
                 set_run_font(para.add_run(render(b)))
                 para.style.font.color.rgb = None
                 continue
+            m = DISPLAY.match(b)
+            if m:
+                add_equation(m.group(1).strip(), m.group(2))
+                continue
+            if b.startswith("Table:"):
+                add_table(b)
+                continue
             for line in b.splitlines():
-                line = render(line.strip())
+                line = line.strip()
                 para = doc.add_paragraph(style="Normal")
                 if re.match(r"RQ\d\.", line):
+                    line = render(line)
                     para.alignment = WD_ALIGN_PARAGRAPH.LEFT
                     rq, _, rest = line.partition(" ")
                     set_run_font(para.add_run(rq + " "), bold=True)
                     set_run_font(para.add_run(rest))
                 else:
-                    set_run_font(para.add_run(line))
+                    add_text_with_math(para, line)
     heading(doc, "REFERENCES", 1)
     for k in order:
         para = doc.add_paragraph(style="Normal")
@@ -356,7 +568,7 @@ def main() -> int:
         w = csv.writer(f)
         w.writerow(["IEEE number", "Stable ID", "DOI", "First cited in"])
         for k in order:
-            first = next(s or ch for ch, s, items in OUTLINE for b in section_texts(ch, s, items)[1] if "{" + k + "}" in b)
+            first = next(s or ch for ch, s, items in OUTLINE for b in section_texts(ch, s, items)[1] if "{" + k + "}" in strip_math(b))
             w.writerow([num[k], k, refs[k]["DOI"], first])
     soffice = shutil.which("soffice")
     if soffice:
@@ -366,7 +578,8 @@ def main() -> int:
     words = len(re.findall(r"[A-Za-z0-9’'\-–]+", abstract))
     prose = [f"{ch if not sub else sub}" for (ch, sub) in PROSE if prose_paragraphs(ch, sub)]
     print(f"Wrote {OUT.relative_to(ROOT)}: {len(order)} references cited, {n_sub} subsections, abstract {words} words, "
-          f"keywords {len(keywords.split(';'))}; prose sections: {prose}")
+          f"keywords {len(keywords.split(';'))}; {len(eqnum)} numbered equations, {counters['table']} tables; "
+          f"prose sections: {prose}")
     return 0
 
 

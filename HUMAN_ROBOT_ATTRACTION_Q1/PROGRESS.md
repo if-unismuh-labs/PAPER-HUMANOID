@@ -13,6 +13,7 @@
 | STEP 02b — Bullet-point outline v2 with IEEE-cited references + abstract | **Draft — awaiting review** (9 pages; 50/50 references cited) | 2026-12-17 | Pending |
 | STEP 02c — Chapter I Introduction draft v1 | **Draft — awaiting review; merged into the main file `manuscripts/03_PAPER_OUTLINE_V2.docx`** (1,239 words; refs [1]–[22]) | 2026-12-17 | Approved to start by Research Lead |
 | STEP 02d — Chapter II Literature Review draft v1 (2.1–2.4) | **Draft — awaiting review; merged into the main file** (≈2,000 words; refs [23]–[46] first cited, 0 runs >2 adjacent citations; 14 pages total) | 2026-12-17 | Approved to start by Research Lead |
+| STEP 02e — Chapter III Research Methodology draft v1 (3.1–3.8) | **Draft — awaiting review; merged into the main file** (≈3,000 words; 16 numbered LaTeX/OMML equations; Table 1 dataset inventory; 19 pages total) | 2026-12-17 | Approved to start by Research Lead |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
@@ -85,6 +86,14 @@
 - Claims checked against `references/audit/FULLTEXT_SCREENING_MATRIX.csv` and `ref03_screening.json`; METADATA_ONLY entries (R18, R36) cited only for statements supported by their titles; virtual-agent/VR studies framed as comparators, not robot studies.
 - Generator fix: two adjacent citations are now always rendered in ascending order (e.g. [25], [26]).
 - Chapter III not started — awaits Research Lead approval.
+
+## STEP 02e log — Chapter III Research Methodology
+
+- Prose sources `manuscripts/src/06_CHAPTER_III_3_1.src.md` … `06_CHAPTER_III_3_8.src.md`; equations written in LaTeX (`$$ … $$ (#label)`, cross-references `(@label)`), converted by pandoc into native, editable Word equations; OMML post-processed so LibreOffice PDF renders bold, script, double-struck, and upright symbols correctly.
+- 16 equations as planned (mapping in `docs/EQUATION_REGISTRY.md`); HRA-DI Eqs. (7)–(11) explicitly labelled a candidate computational index, with the validation and retention rule from `docs/HRA_DI_METHODOLOGICAL_REQUIREMENTS.md`.
+- Table 1 lists only datasets whose attraction–response pairing was verified from files (counts from `reports/DATASET_EXPANDED_SEARCH_AND_DOWNLOAD.md`); artificial-agent datasets are framed as comparators, pending the Research Lead's scope decision (O1–O4); requested datasets (N-P1, R28) are mentioned as conditional.
+- Build now requires pandoc (`apt-get install pandoc`); STIX fonts installed for the PDF preview.
+- Chapter IV not started — awaits Research Lead approval (and results).
 
 ## Deviations
 

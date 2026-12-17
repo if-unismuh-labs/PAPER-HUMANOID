@@ -43,3 +43,28 @@ Rendered in the outline DOCX as editable OMML: E02, E03, E06, E08, E09, E14, E17
 4. Must be tested against competing explanations (arousal, anxiety, novelty, engagement).
 5. Must be validated: test–retest/split-half stability, convergent/discriminant correlations, sensitivity to measurement error, comparison with simpler baselines (raw residual, z-difference).
 6. Must be labelled a *computational index*, not a validated psychological instrument.
+
+## Manuscript mapping (STEP 02e, main file `manuscripts/03_PAPER_OUTLINE_V2.docx`)
+
+Chapter III uses 16 numbered display equations, written in LaTeX in `manuscripts/src/06_CHAPTER_III_*.src.md` and converted to native Word equations (OMML) by `scripts/build_outline_v2.py` via pandoc.
+
+| Manuscript Eq. | Registry ID | Section | Status in manuscript |
+|---|---|---|---|
+| (1) | E06 coefficient omega | 3.3 | ESTABLISHED |
+| (2) | E14 correction for attenuation | 3.3 | ESTABLISHED |
+| (3) | E02 baseline correction | 3.4 | ESTABLISHED |
+| (4) | E03 training-fold standardisation | 3.4 | ESTABLISHED |
+| (5) | E08 elastic net | 3.5 | ESTABLISHED |
+| (6) | E07 late fusion | 3.5 | ADAPTED |
+| (7) | E10 shrinkage covariance | 3.6 | ADAPTED |
+| (8) | E11 reference distribution (Gaussian working assumption) | 3.6 | PROVISIONAL |
+| (9) | E12 directional discordance, reliability-weighted (covers part of E15) | 3.6 | PROVISIONAL |
+| (10) | E13 Mahalanobis-type magnitude (not claimed as novel) | 3.6 | PROVISIONAL |
+| (11) | E16 bootstrap exceedance probability | 3.6 | PROVISIONAL |
+| (12) | E09 linear mixed-effects model | 3.7 | ESTABLISHED |
+| (13) | E18 Shapley value | 3.7 | ESTABLISHED |
+| (14) | E23 grouped cross-validation | 3.8 | ESTABLISHED |
+| (15) | E20 incremental modality contribution | 3.8 | ADAPTED |
+| (16) | E17 participant-cluster bootstrap percentile CI | 3.8 | ESTABLISHED |
+
+Inline only: E01 (3.1). Described verbally, not numbered: E04 (3.4), E05 (3.3), E19 (3.7). Conditional, not used yet: E21 (needs ≥ 2 compatible studies), E22. HRA-DI equations (7)–(11) remain a candidate formulation pending dataset feasibility and the validation in `docs/HRA_DI_METHODOLOGICAL_REQUIREMENTS.md` §4.
