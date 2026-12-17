@@ -1,0 +1,66 @@
+{
+ "node": "3ae2k",
+ "dataset": "DS206_UncannyImplicit_Yamaguchi",
+ "files": [
+  {
+   "path": "Robot faces/robot faces.zip",
+   "size": 7091316,
+   "md5": "daf107012f7b2d152d4ec6999d3d5031"
+  },
+  {
+   "path": "Data and analysis/study2_data.csv",
+   "size": 2460066,
+   "md5": "fe7e49fee6e4c37463ba3227d857aaad"
+  },
+  {
+   "path": "Data and analysis/study1_data.csv",
+   "size": 154888,
+   "md5": "d4a8efec1c40b301b30c14216369c5dc"
+  },
+  {
+   "path": "Data and analysis/study3_data.csv",
+   "size": 3300757,
+   "md5": "36fe05c0c3f4085822413a7741c63f9f"
+  },
+  {
+   "path": "Data and analysis/Marthur_pubdata.csv",
+   "size": 3793,
+   "md5": "2ff28f26b267c47079eab1a6f394c188"
+  },
+  {
+   "path": "Data and analysis/study1_main.R",
+   "size": 3600,
+   "md5": "4e11c1afaa38e88f083a248fc88e0bb6"
+  },
+  {
+   "path": "Data and analysis/study1_supplemantary.R",
+   "size": 2186,
+   "md5": "7300f1a2c0334badb7904e8c5f1e7fa1"
+  },
+  {
+   "path": "Data and analysis/study2&3_supplementary.R",
+   "size": 9560,
+   "md5": "6808c3ac950101931dbf2862d359cbc5"
+  },
+  {
+   "path": "Data and analysis/study2&3_main_v2.R",
+   "size": 12170,
+   "md5": "cef0d6b0e6d5744927a39618558a7693"
+  },
+  {
+   "path": "Experimental programs/Affective Priming.zip",
+   "size": 4436368,
+   "md5": "476aad6dcd2e9cc96213da942e0fdb34"
+  },
+  {
+   "path": "Experimental programs/SC-IAT.zip",
+   "size": 4547936,
+   "md5": "c3aa194b76431a77e78362d1ed48a0a2"
+  },
+  {
+   "path": "Yamaguchi_IJHCS_2025.pdf",
+   "size": 3770389,
+   "md5": "f1a08742251cbfd1020b7f357faf2c5f"
+  }
+ ]
+}

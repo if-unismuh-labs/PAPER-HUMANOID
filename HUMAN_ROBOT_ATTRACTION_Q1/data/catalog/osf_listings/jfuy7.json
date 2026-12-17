@@ -1,0 +1,146 @@
+{
+ "node": "jfuy7",
+ "dataset": "DS400_RedRomanceRobots",
+ "files": [
+  {
+   "path": "data/dem_color2_ready_not_cleaned.xlsx",
+   "size": 13583,
+   "md5": "e5679edcd921cb07d7cc5c190c047656"
+  },
+  {
+   "path": "data/Gators_raw.xlsx",
+   "size": 15056,
+   "md5": "68c12ceb9a972d2e8c2d7377f4876370"
+  },
+  {
+   "path": "data/complete_data_color_final.csv",
+   "size": 140140,
+   "md5": "7cfc2e4a65f2a8ff7e0a5e7c6aa943b4"
+  },
+  {
+   "path": "data/color2_final_not_cleaned.xlsx",
+   "size": 1363672,
+   "md5": "7fd326dc636b8e9bc841e47d90e87ae8"
+  },
+  {
+   "path": "analysis_redattraction.R",
+   "size": 15910,
+   "md5": "816b44c603a1c74421a6a1ae008eff29"
+  },
+  {
+   "path": "stimuli/san_bot_red.png",
+   "size": 452840,
+   "md5": "a57b4b4f0bb1e5e14acfacdef3b72605"
+  },
+  {
+   "path": "stimuli/talk_torgue_2.png",
+   "size": 455509,
+   "md5": "020bdccf8f683bdfa3ffc05f77dee183"
+  },
+  {
+   "path": "stimuli/reem_c_m.png",
+   "size": 648107,
+   "md5": "728c894a7e243904195e88b2755bed25"
+  },
+  {
+   "path": "stimuli/gemenoid_h1_m.png",
+   "size": 807068,
+   "md5": "285da0cafc9afcec21f02d996094b748"
+  },
+  {
+   "path": "stimuli/nao_m.png",
+   "size": 947451,
+   "md5": "191e5047472ff4b8257207a83e48f2b1"
+  },
+  {
+   "path": "stimuli/romeo_m_red.png",
+   "size": 1089007,
+   "md5": "924f0f1cb18bab9abb8bc8a641bdc3d1"
+  },
+  {
+   "path": "stimuli/otonaroid.png",
+   "size": 1191974,
+   "md5": "99500bc38e5c0a3251f9aa0d21c28846"
+  },
+  {
+   "path": "stimuli/phillip_k_dick_m_red.png",
+   "size": 1310350,
+   "md5": "24f1cbcc859a255819165061a80d0832"
+  },
+  {
+   "path": "stimuli/gemenoid_h1_m_red.png",
+   "size": 792199,
+   "md5": "f521ce849e7db1609f906b8a557cef83"
+  },
+  {
+   "path": "stimuli/jules_m.png",
+   "size": 1514415,
+   "md5": "6f71546dd1df87c281170286280fd49f"
+  },
+  {
+   "path": "stimuli/robina.png",
+   "size": 486203,
+   "md5": "583014ed1e88cc900334b6ef8e049131"
+  },
+  {
+   "path": "stimuli/otonaroid_red.png",
+   "size": 1148551,
+   "md5": "b91bad5e05483c1fbfbc924a15e8a630"
+  },
+  {
+   "path": "stimuli/alia_red.png",
+   "size": 1184348,
+   "md5": "46a6b82e734eaa7df37977c83d6f6f4f"
+  },
+  {
+   "path": "stimuli/talk_torgue_2_red.png",
+   "size": 402627,
+   "md5": "3d055f310cdd525a1fc871565cf14e5a"
+  },
+  {
+   "path": "stimuli/sophia.png",
+   "size": 1140406,
+   "md5": "3750139430e3a5eed60c7e46a461844a"
+  },
+  {
+   "path": "stimuli/sophia_red.png",
+   "size": 1151862,
+   "md5": "fcab22e85df219a7b5f92d759cd41154"
+  },
+  {
+   "path": "stimuli/phillip_k_dick_m.png",
+   "size": 1310630,
+   "md5": "349910ff135c4337d4b0be4fa7a974d2"
+  },
+  {
+   "path": "stimuli/nao_m_red.png",
+   "size": 971951,
+   "md5": "d7f2aea42cf1dab8e0785b0475522a3e"
+  },
+  {
+   "path": "stimuli/kodomoroid.png",
+   "size": 820941,
+   "md5": "4f80269f421b87ab8572d85ef8820d9c"
+  },
+  {
+   "path": "stimuli/alia_white.png",
+   "size": 1227729,
+   "md5": "549d6431cd22fadb02217d2d01e42ebf"
+  },
+  {
+   "path": "stimuli/han_m_red.png",
+   "size": 668000,
+   "md5": "d45e09f65389d88369e563bd2b6d14d2"
+  },
+  {
+   "path": "stimuli/erica.png",
+   "size": 1478136,
+   "md5": "5b04cc51b378e1ca5caed00488ef04e2"
+  },
+  {
+   "path": "Scale of Trust in Automated Systems scale.pdf",
+   "size": 125084,
+   "md5": "58a405bc2b9ab86d4c89042b45adf302"
+  }
+ ]
+}

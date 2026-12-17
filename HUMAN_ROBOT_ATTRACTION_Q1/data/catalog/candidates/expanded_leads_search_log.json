@@ -1,0 +1,122 @@
+[
+  {
+    "query": "DOI:10.3389/fpsyg.2018.00774 -> PMCID; PMC5974161 fullTextXML",
+    "source": "OpenAlex works API; Europe PMC REST",
+    "date": "2026-12-16",
+    "n_results_screened": 1,
+    "n_kept": 1,
+    "note": "Europe PMC returned 503/500 first; succeeded later; XML: no data-availability section, supplement = Data_Sheet_1.docx only."
+  },
+  {
+    "query": "Frontiers article pages + /api/v4/articles/{361668,104983}/supplemental-data",
+    "source": "Frontiers",
+    "date": "2026-12-16",
+    "n_results_screened": 3,
+    "n_kept": 2,
+    "note": "Reuten: Data Sheet 1.docx; Destephe: Data Sheet 1.DOCX + Video 1.MP4 (video not downloaded)."
+  },
+  {
+    "query": "relatedIdentifiers.relatedIdentifier = each of 6 seed DOIs",
+    "source": "DataCite REST",
+    "date": "2026-12-16",
+    "n_results_screened": 0,
+    "n_kept": 0,
+    "note": "0 datasets for 10.3389/fpsyg.2018.00774, 10.3389/fpsyg.2015.00204, 10.1016/j.chb.2008.02.019, 10.3390/s20133807, 10.3389/fpsyg.2019.00693, 10.3390/mti1010003."
+  },
+  {
+    "query": "creators.name:\"Naber, Marnix\"",
+    "source": "DataCite REST",
+    "date": "2026-12-16",
+    "n_results_screened": 11,
+    "n_kept": 0,
+    "note": "Neglect, rPPG, covert attention, anxiety datasets; none on robots."
+  },
+  {
+    "query": "OSF nodes filter[title]= pupil robot | robot pupil | uncanny valley pupil | media equation | robot attractiveness | attractive robot | robot face attractiveness",
+    "source": "OSF API v2",
+    "date": "2026-12-16",
+    "n_results_screened": 2,
+    "n_kept": 0,
+    "note": "Only 2 'media equation' nodes (robot abuse, JODs) - not relevant."
+  },
+  {
+    "query": "\"uncanny valley\" pupil",
+    "source": "Zenodo records API (web_fetch)",
+    "date": "2026-12-16",
+    "n_results_screened": 20,
+    "n_kept": 0,
+    "note": "No Reuten/Naber data."
+  },
+  {
+    "query": "Reuten van Dam Naber 2018 pupillary responses robotic data OSF repository; Naber pupillometry robot faces attractiveness dataset",
+    "source": "web search",
+    "date": "2026-12-16",
+    "n_results_screened": 4,
+    "n_kept": 0,
+    "note": "Only article copies (UU research portal PDF, Frontiers)."
+  },
+  {
+    "query": "Destephe WABIAN-2R emotional walking uncanny valley data figshare/zenodo/thesis",
+    "source": "web search",
+    "date": "2026-12-16",
+    "n_results_screened": 2,
+    "n_kept": 0,
+    "note": "GitHub yuchango/wabian_experiments = robot locomotion sensor data, not human responses."
+  },
+  {
+    "query": "Green MacDorman Ho Vasudevan 2008 sensitivity proportions faces; MacDorman 'Exploring the Uncanny Valley' data",
+    "source": "web search; macdorman.com author PDF",
+    "date": "2026-12-16",
+    "n_results_screened": 4,
+    "n_kept": 1,
+    "note": "Article text read; no data or supplement."
+  },
+  {
+    "query": "filter=cites:{W2803929137,W2032389101,W1991405702,W3039272465,W2941703603,W2588460137} + referenced_works of each",
+    "source": "OpenAlex",
+    "date": "2026-12-16",
+    "n_results_screened": 642,
+    "n_kept": 7,
+    "note": "642 unique works; regex screen (attraction AND physio/behaviour AND robot/agent) -> 44, plus manual title screen of 374 other robot/agent titles; 19 abstracts read; shortlisted Strait 2015, Li 2022, Guo 2019/2021, Schwind 2016, Xue 2022, Diel 2022-2024, Cheetham 2015; most excluded (no attraction item or already catalogued: DS002, DS006, DS010, DS300, DS301, DS302, DS313, DS318, DS328, DS229)."
+  },
+  {
+    "query": "17 free-text queries e.g. 'robot attractiveness pupil', 'android attractiveness eye tracking', 'sex robot eye tracking', 'robot attractiveness reaction time' (25 results each)",
+    "source": "OpenAlex search",
+    "date": "2026-12-16",
+    "n_results_screened": 425,
+    "n_kept": 0,
+    "note": "Very noisy (educational robotics, e-skin)."
+  },
+  {
+    "query": "title_and_abstract.search: {robot,android} attractiveness x {pupil, eye tracking, gaze, skin conductance, electrodermal, heart rate, EEG, ERP, fNIRS, EMG, reaction time, interpersonal distance, approach avoidance, implicit association}",
+    "source": "OpenAlex",
+    "date": "2026-12-16",
+    "n_results_screened": 0,
+    "n_kept": 0,
+    "note": "Counts retrieved for 26 combos (e.g., robot attractiveness pupil 30, ERP 34, approach avoidance 148) but run aborted when the shared anonymous OpenAlex daily budget was exhausted; results not saved/screened. Re-run after 05:00 UTC reset recommended."
+  },
+  {
+    "query": "references of Diel, Weigelt & MacDorman 2021 UV meta-analysis (10.1145/3470742)",
+    "source": "Crossref",
+    "date": "2026-12-16",
+    "n_results_screened": 155,
+    "n_kept": 0,
+    "note": "4 refs flagged (Cheetham 2013 eye tracking, MacDorman 2005 eye contact, Sansoni 2015 prosthetic aesthetics); none robot attraction + physiology."
+  },
+  {
+    "query": "robot attractiveness eye tracking | android attractiveness eye tracking | robot attractiveness facial electromyography | sex doll gaze attractiveness | gynoid robot attractiveness | android robot attractiveness ratings physiological | robot face attractiveness fixation | robot attractiveness skin conductance | robot attractiveness fNIRS",
+    "source": "Semantic Scholar Graph API",
+    "date": "2026-12-16",
+    "n_results_screened": 324,
+    "n_kept": 2,
+    "note": "Kept Dong et al. 2023 (Milo, DS503) and Suzuki & Nomura 2025 (DS504); 11 other queries failed (HTTP 429 rate limit)."
+  },
+  {
+    "query": "Strait 2015 Too much humanness measures; Xue 2022 pupillary changes robots; Yuan 2026 embodied cognition VR humanoid; Diel & Lewis 2024; beauty bias androids; Milo HFES 2023",
+    "source": "web search / web_fetch",
+    "date": "2026-12-16",
+    "n_results_screened": 8,
+    "n_kept": 3,
+    "note": "Strait 2015 = likability not attraction (D); Yuan 2026 uses 'visual attraction' in eye-tracking sense only; Diel 2023/2024 = uncanniness/eeriness only; Xue 2022 paywalled, no abstract."
+  }
+]

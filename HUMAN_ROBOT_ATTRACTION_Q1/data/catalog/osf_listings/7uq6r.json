@@ -1,0 +1,16 @@
+{
+ "node": "7uq6r",
+ "dataset": "DS301_UncannyVR_sIgA",
+ "files": [
+  {
+   "path": "DiekhofEtAl.UncannyProject_Preregistraction.pdf",
+   "size": 714702,
+   "md5": "63302a0bff62b20f05dd98925c984d00"
+  },
+  {
+   "path": "DiekhofEtAl.Data.UncannyVR_FINAL.sav",
+   "size": 15847,
+   "md5": "f46dce4af9859ce416568a07d162b45e"
+  }
+ ]
+}

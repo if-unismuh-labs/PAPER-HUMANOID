@@ -1,0 +1,36 @@
+{
+ "node": "9dhfm",
+ "dataset": "DS203_FiveMinutesToLove",
+ "files": [
+  {
+   "path": "Study 1 - USPhysio/RawData/Session_Times_NL_US_Sept 2023.xlsx",
+   "size": 113275,
+   "md5": "75bd9691b98b9a4dd0c9b15600af19a9"
+  },
+  {
+   "path": "Study 1 - USPhysio/RawData/MASTER_NL_US_CN_Speed_dates_Sept_2023_During_Survey.sav",
+   "size": 148479,
+   "md5": "d00a7a9751350379b5da6b6253d049e7"
+  },
+  {
+   "path": "Study 1 - USPhysio/RawData/readme.txt",
+   "size": 306,
+   "md5": "2feb07b6a9b826ac5f3ba904a65780d9"
+  },
+  {
+   "path": "Study 1 - USPhysio/RawData/0.RawData.zip",
+   "size": 179013939,
+   "md5": "5f07c3295486e04f160cd74d34fc7f81"
+  },
+  {
+   "path": "Study 1 - USPhysio/Scripts&Tools/1.Scripts&Tools.zip",
+   "size": 13274,
+   "md5": "9193e9e2be39c9253e751186b88e3cd5"
+  },
+  {
+   "path": "Study 1 - USPhysio/ProcessedData/2.ProcessedData.zip",
+   "size": 192982976,
+   "md5": "4a892ce934a680e9e2abc8fea382707c"
+  }
+ ]
+}

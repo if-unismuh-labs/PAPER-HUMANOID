@@ -1,0 +1,51 @@
+{
+ "node": "3rjnk",
+ "dataset": "DS217_MathurReichling2016",
+ "files": [
+  {
+   "path": "[component wdz8e]/Replication stimuli/face_5.jpg",
+   "size": 74988,
+   "md5": "94ba5ab81b35a32bffbad0ca1aed41af"
+  },
+  {
+   "path": "[component wdz8e]/Replication stimuli/face_1.jpg",
+   "size": 89235,
+   "md5": "13427e83cc02e5335dd7069b135219cb"
+  },
+  {
+   "path": "[component wdz8e]/Replication stimuli/face_2.jpg",
+   "size": 48946,
+   "md5": "318e95f2c1d3181fc7f1cc12a7b384e1"
+  },
+  {
+   "path": "[component wdz8e]/Replication stimuli/face_4.jpg",
+   "size": 60382,
+   "md5": "89d7af474adb4d6f0db1081a540b9b5f"
+  },
+  {
+   "path": "[component wdz8e]/Replication stimuli/face_3.jpg",
+   "size": 61996,
+   "md5": "e554bf14543283b617d7a88bf7140002"
+  },
+  {
+   "path": "[component wdz8e]/Replication stimuli/face_6.jpg",
+   "size": 89918,
+   "md5": "483c719ca6f177397fa01c27ea9e05b1"
+  },
+  {
+   "path": "[component wdz8e]/2015-08-26 Preregistered replication protocol.docx",
+   "size": 7472565,
+   "md5": "bbf81b7bf3144176940d8de7a37d6ebb"
+  },
+  {
+   "path": "[component wdz8e]/2015-08-27_manipulation_check_results.csv",
+   "size": 4670,
+   "md5": "c6805ee5a1a190e62c566d59f2aedce3"
+  },
+  {
+   "path": "[component wdz8e]/2015-08-27 Update documentation.docx",
+   "size": 35964,
+   "md5": "2ce7032dfc20c0de20c40b290427d324"
+  }
+ ]
+}

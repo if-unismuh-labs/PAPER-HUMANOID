@@ -1,6 +1,6 @@
 # DATA REQUEST EMAIL DRAFTS (NOT SENT)
 
-Status: **drafts only — not sent.** Sending requires approval from the Research Lead. Updated in DATA-01B: all drafts are now signed by Muh Khaidir Nur, and drafts G–H were added for data owners identified during targeted recovery.
+Status: drafts **B and G have been SENT by the Research Lead (2026-12-16) and are awaiting a reply**; all other drafts are **not sent**. Sending requires approval from the Research Lead. Updated in DATA-01B: all drafts are now signed by Muh Khaidir Nur, and drafts G–H were added for data owners identified during targeted recovery.
 
 Before sending:
 - Insert the corresponding author's address exactly as printed in the article (addresses are not reproduced here).
@@ -20,12 +20,13 @@ Before sending:
 | Draft | Dataset | Owner route (as printed) | Data requested | Priority |
 |---|---|---|---|---|
 | A | DS012 RIRS validation | Corresponding author per article (Balazadeh & Kajonius) | Item-level RIRS + demographics | Medium |
-| B | DS006 + DS010 (Szczuka & Krämer) | Corresponding author per article, University of Duisburg-Essen | Eye-tracking dwell times + appeal ratings (2019); explicit ratings + priming RTs (2017, Study 1b) | **High** |
+| B ✉ SENT, awaiting reply | DS006 + DS010 (Szczuka & Krämer) | Corresponding author per article, University of Duisburg-Essen | Eye-tracking dwell times + appeal ratings (2019); explicit ratings + priming RTs (2017, Study 1b) | **High** |
 | C | DS025 self-disclosure → social attraction | Corresponding author per article | Social attraction, likability, trust, condition codes | Medium |
 | D | DS211 speed-dating EDA | Corresponding author per article | Per-date attraction + EDA (derived) | Low (human target) |
 | E | DS009 EEG romantic attraction | Corresponding author per article | Per-trial ratings + EEG features | Low (human target) |
 | F | DS212 MatchNMingle | 4TU licence form (institutional signatory) | Speed-date ratings + accelerometer/proximity | Low (human target) |
-| G | DS302 companion-robot gaze + physical attractiveness | Corresponding author per article (Oh & Ju), Kookmin University | Fixation metrics per AOI + BEHAVE physical-attractiveness items | **High** |
+| G ✉ SENT, awaiting reply | DS302 companion-robot gaze + physical attractiveness | Corresponding author per article (Oh & Ju), Kookmin University | Fixation metrics per AOI + BEHAVE physical-attractiveness items | **High** |
+| I | DS500 Reuten et al. 2018 (pupil + robot attractiveness 0–100) | Dr. Marnix Naber (corresponding author per article), Utrecht University | Trial-level pupil data + neutral-face attractiveness ratings with participant and robot IDs | **Highest** (not sent) |
 | H | DS305 virtual dating-game agents | Corresponding author per article (Koike, Loughnan & Stanton; affiliation to be confirmed from the article); OSF project private | Desire-for-relationship items + behavioural measures | Medium |
 
 ---
@@ -126,6 +127,26 @@ Subject: Data request — romantic anthropomorphism and desire for a relationshi
 Dear Dr. [Name],
 
 My name is Muh Khaidir Nur. Your study on romantic anthropomorphism and the desire for a real-world relationship with virtual agents is relevant to our work on attraction toward artificial agents. The OSF project linked in the article is private. Would you consider sharing the participant-level questionnaire data and behavioural measures, or granting view access to the project?
+
+[Common block]
+
+Kind regards,
+[Signature block]
+
+## I. DS500 — Reuten, van Dam & Naber (2018), *Front. Psychol.* 9:774 (10.3389/fpsyg.2018.00774)
+
+Subject: Data request — pupil responses and attractiveness ratings of robot faces (Reuten et al., 2018)
+
+Dear Dr. Naber,
+
+My name is Muh Khaidir Nur. I am working on a study of how self-reported attraction toward robots relates to physiological and behavioural responses. Your 2018 study is, to our knowledge, the only one that recorded pupil size and 0–100 attractiveness ratings of robot faces in the same participants.
+
+Would you be willing to share, for the 40 participants:
+1. trial-level pupil size (or your preprocessed pupil-response measures) with participant ID, robot/face ID and expression condition;
+2. the attractiveness ratings ("How attractive is the robot's appearance?", 0–100) of the neutral robot faces, with the same participant and robot IDs;
+3. any codebook describing the variables?
+
+We would analyse only pupil responses to the neutral-expression robot faces linked to the same participants' ratings. We will not interpret pupil responses as evidence of hidden attraction.
 
 [Common block]
 

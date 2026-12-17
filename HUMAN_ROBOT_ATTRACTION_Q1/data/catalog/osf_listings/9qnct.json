@@ -1,0 +1,11 @@
+{
+ "node": "9qnct",
+ "dataset": "DS020_RIRS_Arabic",
+ "files": [
+  {
+   "path": "Database RIRS.sav",
+   "size": 24171,
+   "md5": "613303d37849968bf6d10d189a9b1b8c"
+  }
+ ]
+}

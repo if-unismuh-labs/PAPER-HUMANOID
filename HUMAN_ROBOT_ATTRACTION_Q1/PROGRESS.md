@@ -7,6 +7,7 @@
 | REF-02 — Reference refinement, verification, bibliography lock (≤ 50) | **CONDITIONAL_PASS** | 2026-12-16 | Authorized by Muh Khaidir Nur (ChatGPT audit); 6 discretionary swaps await review |
 | DATA-01 — Dataset discovery & feasibility audit | **Completed — decision NO-GO for main objective; partial-scope options O1–O4** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision before DATA-02 |
 | DATA-01B — Targeted dataset recovery | **Completed — CONDITIONAL GO (partial scope); robot attraction × physiology remains NO-GO** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision |
+| DATA-01C — Expanded search and download | **Completed** — 156 candidates; robot attraction × physiology still 0 verified in files (DS500 Reuten on request) | 2026-12-16 | Awaiting replies (DS006, DS010, DS302) and Research Lead review |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
@@ -56,6 +57,16 @@
 - Robot attraction × physiology: 0 datasets. Artificial-agent attraction × physiology: DS301, DS401.
 - Email drafts A–H signed by Muh Khaidir Nur (not sent); O3/O4 numbering corrected.
 - Quota 885,433,117 / 5,000,000,000 bytes. Report: `reports/DATASET_RECOVERY_REPORT.md`; validation 17/17.
+
+## DATA-01C log — expanded search and download
+
+- Local integrity: 56 earlier files SHA-256 verified; 2,246/2,246 files on disk open correctly; DS013 identifiable export deliberately not re-downloaded.
+- Completed analysis files for DS005, DS301, DS401 (+ small files for DS003, DS203, DS207, DS400); DS002, DS300, DS303 already complete.
+- New downloads: Mathur & Reichling 2016 (DS217, OSF Dropbox; prepped data, codebook, questionnaires, R code), Fromberger 2015 (DS550), Reuten/Destephe supplements (no participant data).
+- Leads: Reuten 2018 → DS500 Tier B on request (40 participants, pupil + 0–100 attractiveness; draft I not sent); Destephe 2015 and Green 2008 → Tier C, no data.
+- Verified paired participants from files: DS005 47, DS002 316, DS300 257, DS301 66, DS303 72, DS401 41, DS550 45.
+- DS006/DS010/DS302 marked REQUEST_SENT — awaiting reply. Data protection: Mathur raw Qualtrics (IP/geolocation) shredded; DS206 stimulus image archives deleted.
+- Session download 34,254,386 B; cumulative 919,687,503 / 5,000,000,000 B. Report: `reports/DATASET_EXPANDED_SEARCH_AND_DOWNLOAD.md`; catalog validation 17/17.
 
 ## Deviations
 

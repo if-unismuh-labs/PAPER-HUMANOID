@@ -1,0 +1,36 @@
+{
+ "node": "kgq67",
+ "dataset": "DS401_FallingInLoveAIAgents",
+ "files": [
+  {
+   "path": "study 1 behavioral data.sav",
+   "size": 22867,
+   "md5": "0deb8c39e8fdb299f2bd723daf628c8f"
+  },
+  {
+   "path": "study 2 beta data.sav",
+   "size": 38590,
+   "md5": "92eeadcdfd3dbc3c891aa883b14a3cec"
+  },
+  {
+   "path": "study 2 behavioral data.sav",
+   "size": 6099,
+   "md5": "967782274aa1af41de863b9a044f09a6"
+  },
+  {
+   "path": "study 2 behavioral data.xlsx",
+   "size": 10269,
+   "md5": "dab883ad88f4b5fabe767ea4ec144328"
+  },
+  {
+   "path": "study 1 behavioral data.xlsx",
+   "size": 33044,
+   "md5": "3fc31fbe6ba0bea92a9b9437704a838e"
+  },
+  {
+   "path": "study 2 beta data.xlsx",
+   "size": 36698,
+   "md5": "8c61723d86683948ed5df4549087c68d"
+  }
+ ]
+}

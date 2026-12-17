@@ -1,0 +1,235 @@
+{
+ "DS001_AFFECT-HRI": {
+  "files": 880,
+  "bytes": 2280454321,
+  "opened_ok": 880,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS002_HotForRobots": {
+  "files": 1,
+  "bytes": 24483,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS003_TechnicallyInLove": {
+  "files": 12,
+  "bytes": 361154,
+  "opened_ok": 12,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS004_RobotTrustDynamics": {
+  "files": 4,
+  "bytes": 152924,
+  "opened_ok": 4,
+  "open_failed": 0,
+  "failed": [],
+  "note": "xlsx readable with calamine engine (invalid workbook sheet spec for openpyxl)"
+ },
+ "DS005_RobotTouchPersuasion": {
+  "files": 2,
+  "bytes": 103706,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS013_BreathingRobotHR": {
+  "files": 1,
+  "bytes": 1327696,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS014_MultiPhysio-HRC": {
+  "files": 3,
+  "bytes": 49723,
+  "opened_ok": 3,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS015_SenseCobot": {
+  "files": 2,
+  "bytes": 808077,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS020_RIRS_Arabic": {
+  "files": 1,
+  "bytes": 24171,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS021_SexRobotsPersonality": {
+  "files": 1,
+  "bytes": 248821,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS103_LonelyHumanLikeness": {
+  "files": 1,
+  "bytes": 323257,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS104_UVEEG_Yamaguchi": {
+  "files": 1,
+  "bytes": 2744,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS109_AnchoredAppearanceEMG": {
+  "files": 1,
+  "bytes": 1628,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS111_UVEyeTrackingFaces": {
+  "files": 1,
+  "bytes": 2240,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS200_HotForRobots": {
+  "files": 1,
+  "bytes": 24483,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS201_SexRobotsPersonality": {
+  "files": 1,
+  "bytes": 248821,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS202_TechnicallyInLove": {
+  "files": 2,
+  "bytes": 355801,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS203_FiveMinutesToLove": {
+  "files": 1235,
+  "bytes": 1215701978,
+  "opened_ok": 1235,
+  "open_failed": 0,
+  "failed": [],
+  "note": "112 Empatica tags.csv are empty (0 bytes; no event-button presses) \u2014 valid by design"
+ },
+ "DS204_LonelyYoungAdultsHumanLikeness": {
+  "files": 2,
+  "bytes": 350700,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS205_UncannyEEG_Yamaguchi": {
+  "files": 1,
+  "bytes": 79251,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS206_UncannyImplicit_Yamaguchi": {
+  "files": 9,
+  "bytes": 9717409,
+  "opened_ok": 9,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS207_SynchronyRomantic_Cohen": {
+  "files": 6,
+  "bytes": 122331,
+  "opened_ok": 6,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS208_FaceAttractivenessGaze_OSF": {
+  "files": 2,
+  "bytes": 1752889,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS209_BeautyEyesHand_Mendeley": {
+  "files": 0,
+  "bytes": 0,
+  "opened_ok": 0,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS217_MathurReichling2016": {
+  "files": 51,
+  "bytes": 3106264,
+  "opened_ok": 51,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS300_FlirtingVoiceAssistant": {
+  "files": 2,
+  "bytes": 90426,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS301_UncannyVR_sIgA": {
+  "files": 2,
+  "bytes": 730549,
+  "opened_ok": 2,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS303_SexualAttractionVR_AAT": {
+  "files": 3,
+  "bytes": 669801,
+  "opened_ok": 3,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS400_RedRomanceRobots": {
+  "files": 6,
+  "bytes": 1673445,
+  "opened_ok": 6,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS401_FallingInLoveAIAgents": {
+  "files": 6,
+  "bytes": 147567,
+  "opened_ok": 6,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS500_Reuten2018_PupilRobotFaces": {
+  "files": 1,
+  "bytes": 1785573,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS501_Destephe2015_WABIAN2R": {
+  "files": 1,
+  "bytes": 43920,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS550_Fromberger2015_ViVT": {
+  "files": 4,
+  "bytes": 497244,
+  "opened_ok": 4,
+  "open_failed": 0,
+  "failed": []
+ }
+}

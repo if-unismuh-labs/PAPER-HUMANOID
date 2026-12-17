@@ -10,7 +10,8 @@
   "DS213": "DS006",
   "DS214": "DS010",
   "DS018": "DS100",
-  "DS143": "DS024"
+  "DS143": "DS024",
+  "DS559": "DS505"
  },
  "override": {
   "DS006": {
@@ -32,7 +33,8 @@
    "n_participants_independent": 45,
    "n_participants_basis": "PAPER",
    "access_contact": "Corresponding author per article (Szczuka, University of Duisburg-Essen)",
-   "target_agent": "robot images (gynoid photographs)"
+   "target_agent": "robot images (gynoid photographs)",
+   "request_status": "REQUEST_SENT — awaiting reply (per Research Lead, 2026-12-16)"
   },
   "DS203": {
    "evidence_level": "SAMPLE_INSPECTED",
@@ -104,7 +106,8 @@
     "affective priming reaction times (48 prime-target trials; Study 1b)"
    ],
    "tier_rationale": "B (verified in full text, DATA-01B): Study 1b's 41 heterosexual men completed the affective-priming task and then the Study 1a survey with explicit (sexual) attractiveness ratings of women and female robots — explicit attraction + implicit RT from the same participants. Behavioural (RT) channel only, no physiology. No data availability statement — request needed.",
-   "target_agent": "robot images (female robots)"
+   "target_agent": "robot images (female robots)",
+   "request_status": "REQUEST_SENT — awaiting reply (per Research Lead, 2026-12-16)"
   },
   "DS002": {
    "target_agent": "generic robot (imagined, no stimulus)"
@@ -139,7 +142,8 @@
    "paired_same_participants": true,
    "access": "ON_REQUEST",
    "access_contact": "Corresponding author per article (Oh & Ju, Kookmin University)",
-   "tier_rationale": "B (verified in full text, DATA-01B): 31 older + 31 younger adults; Tobii Pro Glasses 2 (50 Hz) gaze on a physical bear-like companion-robot mockup for 15 s, then BEHAVE physical attractiveness (4 of 5 McCroskey items; 'very sexy looking' dropped) and social likeability — same participants. No data availability statement → request needed. Only physical-robot dataset with attraction + gaze identified."
+   "tier_rationale": "B (verified in full text, DATA-01B): 31 older + 31 younger adults; Tobii Pro Glasses 2 (50 Hz) gaze on a physical bear-like companion-robot mockup for 15 s, then BEHAVE physical attractiveness (4 of 5 McCroskey items; 'very sexy looking' dropped) and social likeability — same participants. No data availability statement → request needed. Only physical-robot dataset with attraction + gaze identified.",
+   "request_status": "REQUEST_SENT — awaiting reply (per Research Lead, 2026-12-16)"
   },
   "DS303": {
    "target_agent": "virtual human avatars in VR",
@@ -221,6 +225,63 @@
   },
   "DS216": {
    "target_agent": "romantic chatbot partner"
+  },
+  "DS500": {
+   "request_status": "DRAFT_PREPARED — not sent (draft I)",
+   "target_agent": "robot photos (faces of 8 physical robots; neutral and emotional expressions)",
+   "proposed_tier": "B",
+   "access": "ON_REQUEST",
+   "access_contact": "Dr. Marnix Naber (corresponding author per article), Utrecht University",
+   "tier_rationale": "B (full text, DATA-01C): 40 participants; EyeLink 1000 Hz pupil size while viewing robot (and human) face photos with emotional/neutral expressions, then rated neutral robot faces on \"How attractive is the robot's appearance?\" 0–100 — same participants, same session. Paper analyses per participant × robot (8 robots); linkage by participant and robot ID plausible in the authors' files but not verifiable — no data availability statement or repository."
+  },
+  "DS217": {
+   "evidence_level": "SAMPLE_INSPECTED",
+   "proposed_tier": "E",
+   "target_agent": "robot face photos (80 real robot faces)",
+   "n_participants_independent": "Exp 1A 66 (human-/mechanical-likeness); Exp 1B 342 (likeability); Exp 1C 334 (trust wagering); replication 105 — separate samples (0 ID overlap 1B/1C)",
+   "n_participants_basis": "INSPECTED",
+   "n_observations": "INSPECTED prepped long files: 1A 5,280; 1B 5,093; 1C 5,008 face-level ratings; 80 faces; codebook present",
+   "access": "OPEN",
+   "license": "not stated on OSF node",
+   "total_size_bytes": "",
+   "quality_notes": "Data on OSF Dropbox add-on (3rjnk). Seven raw Qualtrics exports contained IP addresses / geolocation and were securely deleted after inspection; prepped data, codebook, questionnaires (.qsf/.docx) and R code retained locally (git-ignored).",
+   "tier_rationale": "E comparator (DATA-01C): likeability (-100..100) and trust behaviour (investment wagering 0..100) toward 80 robot faces in separate large samples; no attraction item; useful as a likability–trust behaviour comparator and robot-face stimulus norms.",
+   "attraction": {
+    "present": false,
+    "types": [],
+    "instrument": "none (likeability and trust)",
+    "item_level": true,
+    "construct_validity": "Likeability is not attraction"
+   }
+  },
+  "DS550": {
+   "evidence_level": "SAMPLE_INSPECTED",
+   "proposed_tier": "B",
+   "n_participants_independent": 45,
+   "n_participants_basis": "INSPECTED",
+   "paired_same_participants": true,
+   "access": "OPEN",
+   "target_agent": "virtual human characters (CG; 2D monitor, 3D, 3D-HMD)",
+   "n_observations": "INSPECTED: 2,720 rating rows; 45/45 participants have both sexual-attraction rating (0–5) and viewing time; 20 stimuli × 3 presentation modes",
+   "quality_notes": "Sample file contains special-category health/sexual-behaviour variables (psychiatric/neurological history, sexual activity) under pseudonymous SubjCode — keep local, never commit or redistribute.",
+   "tier_rationale": "B (verified in files, DATA-01C): per-trial sexual attractiveness ratings and viewing time (behaviour) from the same 45 men; targets are computer-generated virtual humans, not robots."
+  },
+  "DS551": {
+   "proposed_tier": "A",
+   "access": "OPEN",
+   "evidence_level": "DOCUMENTATION_READ",
+   "target_agent": "virtual agents in immersive VR (touching the participant's avatar)",
+   "tier_rationale": "A per article only (DATA-01C): 0–100 attractiveness of each touching agent + skin conductance + heart rate + touch pleasantness/disgust + approach distance, 96 participants (48 men, 48 women). Data via a figshare share link printed in the article — scripted access returned an empty bot-check page; not verified in files. Targets are virtual agents, not robots."
+  },
+  "DS556": {
+   "attraction": {
+    "present": false,
+    "types": [],
+    "instrument": "attractiveness ratings obtained from a separate pilot sample (not the physiological participants)",
+    "item_level": "unclear",
+    "construct_validity": "Not paired — different participants"
+   },
+   "paired_same_participants": false
   }
  }
 }

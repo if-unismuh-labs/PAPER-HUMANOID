@@ -1,0 +1,11 @@
+{
+ "node": "x3pna",
+ "dataset": "DS021_SexRobotsPersonality",
+ "files": [
+  {
+   "path": "SexRobots&Personality_DataAnonymizedOSF.sav",
+   "size": 248821,
+   "md5": "fa842be7f0692009317c40ef6031ba84"
+  }
+ ]
+}

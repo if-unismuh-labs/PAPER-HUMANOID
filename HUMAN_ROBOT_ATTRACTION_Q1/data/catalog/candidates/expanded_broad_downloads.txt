@@ -1,0 +1,59 @@
+{
+ "downloads": [
+  {
+   "dataset_id": "DS550_Fromberger2015_ViVT",
+   "file": "Sample_ViVT.txt",
+   "url": "https://ndownloader.figshare.com/files/3323477",
+   "size_bytes": 18976,
+   "md5": "e292d2e8f49fabf052437937c7875887",
+   "checksum": "MATCH",
+   "local_path": "/workspaces/PAPER-HUMANOID/HUMAN_ROBOT_ATTRACTION_Q1/data/raw/DS550_Fromberger2015_ViVT/Sample_ViVT.txt",
+   "tool": "scripts/dataset_download.py",
+   "date": "2026-12-16",
+   "purpose": "Participant-level sexual attractiveness ratings of virtual human characters + viewing time (Fromberger et al. 2015 PLoS One) - verify n with both measures"
+  },
+  {
+   "dataset_id": "DS550_Fromberger2015_ViVT",
+   "file": "IPQ_ViVT.txt",
+   "url": "https://ndownloader.figshare.com/files/3323480",
+   "size_bytes": 19553,
+   "md5": "87a1169feed38ca2fa1ac50fa5119d36",
+   "checksum": "MATCH",
+   "local_path": "/workspaces/PAPER-HUMANOID/HUMAN_ROBOT_ATTRACTION_Q1/data/raw/DS550_Fromberger2015_ViVT/IPQ_ViVT.txt",
+   "tool": "scripts/dataset_download.py",
+   "date": "2026-12-16",
+   "purpose": "Participant-level sexual attractiveness ratings of virtual human characters + viewing time (Fromberger et al. 2015 PLoS One) - verify n with both measures"
+  },
+  {
+   "dataset_id": "DS550_Fromberger2015_ViVT",
+   "file": "RatingViewingTimeTurnArounds_ViVT.txt",
+   "url": "https://ndownloader.figshare.com/files/3323483",
+   "size_bytes": 335355,
+   "md5": "29d6e199ba6842515477441cb9b71006",
+   "checksum": "MATCH",
+   "local_path": "/workspaces/PAPER-HUMANOID/HUMAN_ROBOT_ATTRACTION_Q1/data/raw/DS550_Fromberger2015_ViVT/RatingViewingTimeTurnArounds_ViVT.txt",
+   "tool": "scripts/dataset_download.py",
+   "date": "2026-12-16",
+   "purpose": "Participant-level sexual attractiveness ratings of virtual human characters + viewing time (Fromberger et al. 2015 PLoS One) - verify n with both measures"
+  },
+  {
+   "dataset_id": "DS550_Fromberger2015_ViVT",
+   "file": "SSQ_ViVT.txt",
+   "url": "https://ndownloader.figshare.com/files/3323486",
+   "size_bytes": 123360,
+   "md5": "fe26efc78f0609ce7e3bce9a8a543e94",
+   "checksum": "MATCH",
+   "local_path": "/workspaces/PAPER-HUMANOID/HUMAN_ROBOT_ATTRACTION_Q1/data/raw/DS550_Fromberger2015_ViVT/SSQ_ViVT.txt",
+   "tool": "scripts/dataset_download.py",
+   "date": "2026-12-16",
+   "purpose": "Participant-level sexual attractiveness ratings of virtual human characters + viewing time (Fromberger et al. 2015 PLoS One) - verify n with both measures"
+  }
+ ],
+ "total_bytes_this_agent": 497244,
+ "not_downloaded": [
+  {
+   "dataset_id": "DS551_Lisi2026_SurrogateBias",
+   "reason": "figshare share link returned HTTP 202 empty body (bot-protection challenge) to scripted requests; Figshare public API has no record; not bypassed"
+  }
+ ]
+}

@@ -1,0 +1,1411 @@
+[
+ {
+  "dataset_id": "DS550",
+  "name": "Virtual Viewing Time: sexual attractiveness ratings of virtual human characters + unobtrusive viewing time in 2D/3D/3D+ VR (Fromberger et al. 2015, PLoS One)",
+  "repository": "Figshare",
+  "dataset_doi": "10.6084/m9.figshare.1383090",
+  "landing_url": "https://doi.org/10.6084/m9.figshare.1383090",
+  "download_files": [
+   {
+    "name": "Sample_ViVT.txt",
+    "url": "https://ndownloader.figshare.com/files/3323477",
+    "size_bytes": 18976,
+    "md5": "e292d2e8f49fabf052437937c7875887"
+   },
+   {
+    "name": "IPQ_ViVT.txt",
+    "url": "https://ndownloader.figshare.com/files/3323480",
+    "size_bytes": 19553,
+    "md5": "87a1169feed38ca2fa1ac50fa5119d36"
+   },
+   {
+    "name": "RatingViewingTimeTurnArounds_ViVT.txt",
+    "url": "https://ndownloader.figshare.com/files/3323483",
+    "size_bytes": 335355,
+    "md5": "29d6e199ba6842515477441cb9b71006"
+   },
+   {
+    "name": "SSQ_ViVT.txt",
+    "url": "https://ndownloader.figshare.com/files/3323486",
+    "size_bytes": 123360,
+    "md5": "fe26efc78f0609ce7e3bce9a8a543e94"
+   }
+  ],
+  "linked_publication_doi": "10.1371/journal.pone.0127156",
+  "year_published": 2015,
+  "collection_period": "not reported",
+  "n_participants_independent": 45,
+  "n_participants_basis": "INSPECTED",
+  "n_sessions": "1 session, 3 within-subject presentation modes (2D monitor, 3D HMD, 3DPlus HMD+interaction)",
+  "n_observations": "2,720 trial rows = 45 participants x 3 modes x ~20 virtual characters (10 male, 10 female adult characters); INSPECTED",
+  "n_features": "16 columns in main trial file; IPQ 43 cols; SSQ 81 cols; sample/demographics 29 cols (INSPECTED)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual",
+    "attractiveness"
+   ],
+   "instrument": "Per-character sexual attractiveness rating, 6-point scale 0 (not sexually attractive at all) - 5 (very sexually attractive), given while viewing each virtual character; column SexAttractionRating",
+   "item_level": true,
+   "construct_validity": "Explicit single-item sexual attractiveness rating of each stimulus; standard viewing-time paradigm; targets are computer-generated adult human characters (not robots)"
+  },
+  "physiological": [],
+  "emotional": [
+   "Igroup Presence Questionnaire (IPQ; presence/involvement/realism) per mode",
+   "Simulator Sickness Questionnaire pre/post"
+  ],
+  "behavioral": [
+   "Unobtrusive viewing time during sexual-attractiveness rating (ms; ViewingTime_SEX)",
+   "Viewing time during realism rating",
+   "Number of turn-arounds (head turning around the 3D character) during rating"
+  ],
+  "individual": [
+   "age",
+   "sexual orientation group (gynephilic n=25 / androphilic n=20) and Kinsey values",
+   "nationality, relationship, education, sexual history items (German variable names)"
+  ],
+  "robot": [
+   "computer-generated virtual human characters (adult male/female), presented on monitor (2D) or HMD (3D, 3DPlus)"
+  ],
+  "raw_media_only": false,
+  "participant_id": true,
+  "session_id": false,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "format": "whitespace-delimited text (.txt), German variable names",
+  "total_size_bytes": 497244,
+  "version": "v1",
+  "license": "not stated in Figshare API metadata (license field null); PLoS One article CC BY",
+  "access": "OPEN",
+  "access_contact": "[corresponding-author e-mail as printed in the article] (corresponding author, as printed)",
+  "quality_notes": "Clean long format; every row has both rating and viewing time. Male participants only. Rating-task viewing time is not independent of the rating act (VT measured during rating). Realism rating also present.",
+  "leakage_risks": "Repeated measures within participant x mode x character; split by SubjCode.",
+  "cross_dataset_compatibility": "Same Goettingen VR sexual-interest paradigm family as DS303 (interpersonal distance toward virtual agents); compatible rating scale 0-5.",
+  "storage_compute": "trivial (<0.5 MB)",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://doi.org/10.1371/journal.pone.0127156",
+   "https://api.figshare.com/v2/articles/1383090",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4436365"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Explicit sexual attractiveness ratings + behavioral viewing time (and head turn-arounds) + presence questionnaire from the same 45 participants; no physiology. Target is artificial (CG) humans rather than robots, so relevance is as an artificial-human comparator.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "PARTIAL",
+   "N06": "PARTIAL",
+   "note": "Trial-level attraction label with an implicit behavioral response; usable for attraction-vs-behavior coupling on artificial humans, not robots."
+  },
+  "exclusion_reason": "",
+  "notes": "Previous registry passes did not include this dataset (pre-2017).",
+  "target_seen": "virtual agent (computer-generated virtual human characters; desktop monitor and HMD stereoscopic VR)",
+  "attraction_item_wording": "'rate the virtual characters regarding their sexual attractiveness ... on a 6-point Likert scale (0 = not sexually attractive at all ... 5 = very sexually attractive)'",
+  "signal_type": [
+   "viewing time (behavioral)",
+   "head turn-arounds (behavioral)",
+   "self-report presence"
+  ],
+  "n_with_both_measures": 45,
+  "linkable_by_participant_id": true,
+  "evidence_from_article": "Data Availability: 'All relevant data are available via Figshare (http://dx.doi.org/10.6084/m9.figshare.1383090)'. Methods: 25 gynephilic and 20 androphilic men rated ten male and ten female virtual human characters for sexual attractiveness while viewing time was assessed.",
+  "archive_availability": "Public Figshare item, 4 files, direct download",
+  "file_inspection": "Downloaded all 4 files (checksums matched). Main file: 2,720 rows x 16 cols; 45 unique SubjCode; 3 modes per participant (45/45); all rows non-missing for SexAttractionRating and ViewingTime_SEX; rating mean 1.6 (SD 1.7, range 0-5); VT median 3,377 ms. IPQ and SSQ files link on SubjCode (45/45 overlap). Stimuli: adult characters only.",
+  "corresponding_author": "Peter Fromberger, University Medical Center Goettingen",
+  "data_owner_route": "Public Figshare deposit; corresponding author per article",
+  "target_agent": "virtual agent (computer-generated virtual human characters; desktop monitor and HMD stereoscopic VR)"
+ },
+ {
+  "dataset_id": "DS551",
+  "name": "Surrogate bias: attractiveness of touching virtual agents, SCR/HR, touch evaluations and interpersonal distance in IVR (Lisi, Giometti, Fusaro & Aglioti 2026)",
+  "repository": "Figshare",
+  "dataset_doi": "",
+  "landing_url": "https://figshare.com/s/477b07386822de1f7d36",
+  "download_files": [],
+  "linked_publication_doi": "10.1016/j.chbr.2026.101273",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 96,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 session per participant; Exp1 men n=48, Exp2 women n=48",
+  "n_observations": "4 blocks (one per touching avatar: light/dark-skinned x male/female) x virtual caresses on intimate/social/neutral body areas; SCR & HR per touch; VAS ratings per touch; per-avatar attractiveness/trustworthiness VAS; per-avatar interpersonal-distance trial (PAPER)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness",
+    "physical"
+   ],
+   "instrument": "VAS (0-100) at the end of each block: question about the attractiveness of the touching avatar (exact wording in Supplementary Table S1, not read)",
+   "item_level": true,
+   "construct_validity": "Explicit rated attractiveness of each virtual agent; single VAS item per avatar; used as covariate/mediator in analyses"
+  },
+  "physiological": [
+   {
+    "signal": "skin conductance response",
+    "sampling_rate_hz": 1000,
+    "device": "ADInstruments PowerLab 8/35 + ML116 GSR amplifier"
+   },
+   {
+    "signal": "ECG-derived heart rate",
+    "sampling_rate_hz": 1000,
+    "device": "ADInstruments PowerLab, LabChart 7"
+   }
+  ],
+  "emotional": [
+   "VAS pleasantness, appropriateness, disgust, erogeneity of each vicarious touch",
+   "trustworthiness of avatar",
+   "Intergroup Disgust Sensitivity Scale",
+   "embodiment/ownership VAS"
+  ],
+  "behavioral": [
+   "interpersonal distance (participant stops approaching avatar at comfortable distance; Meta Quest 2 IVR)",
+   "Race IAT (D score)"
+  ],
+  "individual": [
+   "gender (separate experiments)",
+   "age",
+   "Kinsey sexual orientation",
+   "political orientation",
+   "touch avoidance",
+   "SDO",
+   "RWA",
+   "implicit racial bias"
+  ],
+  "robot": [
+   "IVR virtual agents (humanlike avatars) of two ethnicities x two genders touching participant's embodied avatar"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "not inspected (raw data and analysis scripts per article)",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "OPEN",
+  "access_contact": "[corresponding-author e-mail as printed in the article]; [corresponding-author e-mail as printed in the article] (corresponding authors, as printed)",
+  "quality_notes": "Heterosexual Caucasian samples only; attractiveness is one VAS per avatar (4 per participant), physiology per touch trial; trials with bad signal removed (0% Exp1, 6.33% Exp2) plus +/-2SD outliers.",
+  "leakage_risks": "Repeated measures per participant; split by participant.",
+  "cross_dataset_compatibility": "Same Aglioti-lab IVR touch paradigm as Fusaro et al. 2021 (Mendeley 8kxs53fhj4; no attractiveness item).",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1016/j.chbr.2026.101273",
+   "https://pubmed.ncbi.nlm.nih.gov/42746225/",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13576381"
+  ],
+  "proposed_tier": "A",
+  "tier_rationale": "Rated attractiveness of each virtual agent + SCR/HR + affective VAS (pleasantness/disgust/erogeneity) + interpersonal-distance behavior from the same 96 participants. Target is humanlike virtual agents, not robots.",
+  "novelty_support": {
+   "N01": "SUPPORTS",
+   "N02": "PARTIAL",
+   "N03": "SUPPORTS",
+   "N04": "NO",
+   "N05": "PARTIAL",
+   "N06": "PARTIAL",
+   "note": "Attractiveness, autonomic responses, affect and proxemic behavior co-recorded; allows attraction vs disgust/pleasantness discrimination for artificial agents."
+  },
+  "exclusion_reason": "",
+  "notes": "Not in registry. Data not downloaded: figshare share page returned HTTP 202 with empty body (bot-protection challenge) to scripted access and the Figshare public API has no record; not bypassed. A human browser visit to the share link should work.",
+  "target_seen": "virtual agent (immersive VR, Meta Quest 2 HMD; agents touch participant's embodied avatar)",
+  "attraction_item_wording": "'two questions about the attractiveness and trustworthiness of the touching avatar' on a 0-100 VAS (exact text in Supplementary Table S1)",
+  "signal_type": [
+   "SCR",
+   "heart rate (ECG)",
+   "interpersonal distance",
+   "IAT",
+   "affective VAS"
+  ],
+  "n_with_both_measures": "96 per paper (48+48); per-trial physiological exclusions apply; not verified from files",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "Data availability: 'Raw data and analysis scripts are available at: https://figshare.com/s/477b07386822de1f7d36'. Methods: 'At the end of each of the four blocks, participants were asked to answer, using an identical VAS, ... two questions about the attractiveness and trustworthiness of the touching avatar.' SCR and ECG sampled at 1 kHz.",
+  "archive_availability": "Figshare private/share link published in the article (not indexed in Figshare public API)",
+  "file_inspection": "not inspected (scripted access blocked by HTTP 202 challenge; no bypass attempted)",
+  "corresponding_author": "Matteo P. Lisi / Salvatore M. Aglioti, Sapienza University of Rome",
+  "data_owner_route": "Open via the figshare share link in a browser; otherwise corresponding authors",
+  "target_agent": "virtual agent (immersive VR, Meta Quest 2 HMD; agents touch participant's embodied avatar)"
+ },
+ {
+  "dataset_id": "DS552",
+  "name": "The Uncanny Valley and the Importance of Eye Contact: eye tracking + attractiveness/likeability/realism ratings of robots, CGI, wax, cartoon and human faces (Schwind & Jaeger 2016, i-com)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "https://vali.de/pdfs/Schwind2016.pdf",
+  "download_files": [],
+  "linked_publication_doi": "10.1515/icom-2016-0001",
+  "year_published": 2016,
+  "collection_period": "not reported",
+  "n_participants_independent": 53,
+  "n_participants_basis": "PAPER",
+  "n_sessions": 1,
+  "n_observations": "Eye-tracking (Tobii X2-30, 30 Hz) on a set of portraits across categories (ordinary human, cartoon, cosmetic surgery, robots, post-mortem, CGI, wax sculpture, hyper-real, doubles); post-session 1-10 ratings per image",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Post-eye-tracking questionnaire: numeric rating scale 1-10 for realism, human-likeness, likeability and attractiveness of each figure",
+   "item_level": true,
+   "construct_validity": "Single-item attractiveness per image; attractiveness and likeability correlate r=.92 across stimuli (N=55 stimuli), so discriminant validity vs likeability is weak"
+  },
+  "physiological": [],
+  "emotional": [
+   "likeability rating",
+   "multiple-choice matrix of 30 characteristics (e.g., repulsive, aggressive)"
+  ],
+  "behavioral": [
+   "eye tracking: number/duration of fixations, dwell time on AOIs (eyes, nose, mouth, hair...)",
+   "response time for artificial-vs-real buzzer decision"
+  ],
+  "individual": [
+   "age, gender, nationality, gaming/film habits, professional background"
+  ],
+  "robot": [
+   "photographs of robots/androids among other artificial human figures (CGI, wax, dolls/cartoon)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "[corresponding-author e-mail as printed in the article] (author copy address, as printed; author now Frankfurt UAS)",
+  "quality_notes": "Correlations in the paper are stimulus-level (N=55 images); participant-level linkage of ratings and gaze not reported. Attractiveness ~ likeability collinear.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1515/icom-2016-0001",
+   "https://vali.de/pdfs/Schwind2016.pdf"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Explicit attractiveness ratings + eye-tracking/RT behavior from the same 53 participants on photos that include robots; no physiology; no public data.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "PARTIAL",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Attraction-gaze coupling for robot/android images; data would need to be requested."
+  },
+  "exclusion_reason": "",
+  "notes": "",
+  "target_seen": "photo (static portraits of robots/androids, CGI characters, wax figures, cartoons, humans)",
+  "attraction_item_wording": "'On a numeric rating scale from 1 to 10, participants were asked to state subjective value for realism, human-likeness, likeability, and attractiveness'",
+  "signal_type": [
+   "eye tracking (fixations, dwell time)",
+   "response time"
+  ],
+  "n_with_both_measures": "53 per paper (ratings given by eye-tracked participants after each session); not verified",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'we recorded the number and duration of fixations of participants (N = 53) ... In a subsequent questionnaire, we grasped subjective ratings'; 'Attractiveness correlates weakly with the response time (r = 0.383, p = 0.004, N = 55)'. No data availability statement.",
+  "archive_availability": "none found (no repository; author GitHub has no matching dataset)",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Valentin Schwind (then University of Stuttgart / Stuttgart Media University)",
+  "data_owner_route": "Request from first author",
+  "target_agent": "photo (static portraits of robots/androids, CGI characters, wax figures, cartoons, humans)"
+ },
+ {
+  "dataset_id": "DS553",
+  "name": "Subjective responses of gynephilic men and women to real vs artificial (AI, CGI, doll, hentai) female nudes (Zakreski et al. 2026, Arch Sex Behav)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1007/s10508-025-03357-2",
+  "year_published": 2026,
+  "collection_period": "not reported",
+  "n_participants_independent": 649,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 online survey",
+  "n_observations": "Ratings of nude images across categories (real, surgically enhanced, CGI, AI-generated, sex doll, hentai)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual",
+    "attractiveness"
+   ],
+   "instrument": "Slider ratings (default 0) of realism, aesthetic value and sexual attractiveness per image",
+   "item_level": true,
+   "construct_validity": "Explicit sexual-attractiveness rating; includes images of sex dolls as artificial-human targets"
+  },
+  "physiological": [],
+  "emotional": [
+   "SAM valence (pleasantness) per image"
+  ],
+  "behavioral": [],
+  "individual": [
+   "gender (604 men, 45 women)",
+   "age",
+   "sexual experience",
+   "pornography exposure",
+   "Kinsey-type attraction screening"
+  ],
+  "robot": [
+   "photos of life-like sex dolls among other artificial nude categories"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "ON_REQUEST",
+  "access_contact": "first author Ellen Zakreski (contact as printed in article)",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1007/s10508-025-03357-2",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12917057"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Sexual attractiveness ratings of doll/CGI/AI images plus self-report valence only; no physiology or behavior (could be argued weak B by analogy with DS002, kept C).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Large-n norms of sexual attractiveness of doll images vs humans."
+  },
+  "exclusion_reason": "",
+  "notes": "",
+  "target_seen": "photo (static nude images incl. sex dolls)",
+  "attraction_item_wording": "ratings of 'subjective realism, aesthetic value, subjective sexual attractiveness, and valence' via slider (0 = not at all ... very sexually attractive) plus SAM valence",
+  "signal_type": [
+   "self-report only"
+  ],
+  "n_with_both_measures": "649 (attraction + SAM valence; no physio/behavior)",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "Data Availability: 'Data and statistical analysis code can be obtained by contacting the first author (EZ).' Final sample 649 (604 men, 45 women).",
+  "archive_availability": "none (on request)",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Ellen Zakreski (Czech team; Charles University / NIMH CZ)",
+  "data_owner_route": "Request from first author",
+  "target_agent": "photo (static nude images incl. sex dolls)"
+ },
+ {
+  "dataset_id": "DS554",
+  "name": "Can robots manifest personality? AIBO personality, complementarity attraction and social attraction (Lee, Peng, Jin & Yan 2006, J Communication)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1111/j.1460-2466.2006.00318.x",
+  "year_published": 2006,
+  "collection_period": "not reported",
+  "n_participants_independent": 48,
+  "n_participants_basis": "PAPER",
+  "n_sessions": 1,
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "social"
+   ],
+   "instrument": "Social attraction of AIBO, 3-item index (alpha=.92), 10-point scale",
+   "item_level": "unclear",
+   "construct_validity": "Social-attraction items about wanting to spend time / establish a relationship with the robot; face-valid social attraction"
+  },
+  "physiological": [],
+  "emotional": [
+   "enjoyment of interaction",
+   "social presence"
+  ],
+  "behavioral": [],
+  "individual": [
+   "participant extroversion (Wiggins adjectives)",
+   "tendency to parasocial relationships"
+  ],
+  "robot": [
+   "Sony AIBO (live robot dog) with introvert vs extrovert personality"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "[corresponding-author e-mail as printed in the article] (as printed, 2006)",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1111/j.1460-2466.2006.00318.x",
+   "https://effetsdepresence.uqam.ca/upload/files/articles/can-robots-manifest-personality.pdf"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Explicit social-attraction index toward a live robot; questionnaire-only (no physiological/behavioral measure reported); no data deposit.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "",
+  "notes": "",
+  "target_seen": "live robot (Sony AIBO)",
+  "attraction_item_wording": "'(a) I think I could spend a good time with this AIBO, (b) I could establish a personal relationship with this AIBO, (c) I would like to spend more time with this AIBO'",
+  "signal_type": [
+   "self-report only"
+  ],
+  "n_with_both_measures": "0 (no second modality)",
+  "linkable_by_participant_id": false,
+  "evidence_from_article": "2x2 between-subject experiment (N=48); 'Social attraction of AIBO was an index composed of three items ... (a = .92)'. No data availability statement.",
+  "archive_availability": "none",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Kwan Min Lee (then USC Annenberg)",
+  "data_owner_route": "author (2006 data; availability unlikely)",
+  "target_agent": "live robot (Sony AIBO)"
+ },
+ {
+  "dataset_id": "DS555",
+  "name": "Blame my telepresence robot: joint effect of proxemics and attribution on interpersonal attraction (van Houwelingen-Snippe, Vroon, Englebienne & Haselager 2017, RO-MAN)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1109/roman.2017.8172296",
+  "year_published": 2017,
+  "collection_period": "not reported",
+  "n_participants_independent": 40,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "social",
+    "other"
+   ],
+   "instrument": "Interpersonal attraction toward the remote person operating a telepresence robot (scale wording not read; full text blocked)",
+   "item_level": "unclear",
+   "construct_validity": "Interpersonal attraction toward the human operator (mediated by the robot), not toward the robot itself"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "robot approach distance manipulated (personal space invasion) - independent variable, not a measured response"
+  ],
+  "individual": [],
+  "robot": [
+   "telepresence robot (two robot units used after breakdown)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.1109/roman.2017.8172296",
+   "https://research.utwente.nl/en/publications/blame-my-telepresence-robot-joint-effect-of-proxemics-and-attribu"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Interpersonal attraction measured after a live telepresence-robot interaction with manipulated proxemics; no physiological or measured behavioral response reported in abstract.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "",
+  "notes": "",
+  "target_seen": "live robot (telepresence robot; attraction targets the remote operator)",
+  "attraction_item_wording": "not verified (full text at repository.ubn.ru.nl returned HTTP 403)",
+  "signal_type": [
+   "self-report only"
+  ],
+  "n_with_both_measures": "0 (no second measured modality reported)",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "Abstract: 'We found a significant (p=0.007) joint effect of the manipulations on interpersonal attraction. After these first 20 participants our robot broke down, and we had to continue with another robot (n=20).' Related 2016 Twente/Radboud thesis 'Joint Effect of Attribution and Proxemics on Interpersonal Attraction: Study on Personal Space Invasion by a Telepresence robot'.",
+  "archive_availability": "none found",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Josca van Houwelingen-Snippe (University of Twente)",
+  "data_owner_route": "authors",
+  "target_agent": "live robot (telepresence robot; attraction targets the remote operator)"
+ },
+ {
+  "dataset_id": "DS556",
+  "name": "Arousal, valence and the uncanny valley: facial EMG, LPP and SAM to avatar-human morphs (Cheetham, Wu, Pauli & Jancke 2015)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.3389/fpsyg.2015.00981",
+  "year_published": 2015,
+  "collection_period": "not reported",
+  "n_participants_independent": 30,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Pilot study (N=18) rated facial attractiveness (1 very unattractive - 5 very attractive) of avatar and human parent images only",
+   "item_level": true,
+   "construct_validity": "Attractiveness used only to match stimuli in a separate pilot sample"
+  },
+  "physiological": [
+   {
+    "signal": "facial EMG (corrugator, zygomaticus)",
+    "sampling_rate_hz": "",
+    "device": "not read"
+   },
+   {
+    "signal": "EEG LPP",
+    "sampling_rate_hz": "",
+    "device": "not read"
+   }
+  ],
+  "emotional": [
+   "SAM valence/arousal",
+   "familiarity ratings"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "CG avatar faces morphed with human faces"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": false,
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.3389/fpsyg.2015.00981",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4502535"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physiology + SAM in the main sample, but attractiveness was rated only by a separate pilot sample (not the same participants).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "attraction not paired with physiology in the same participants",
+  "notes": "",
+  "target_seen": "photo (CG avatar/human morph faces)",
+  "attraction_item_wording": "'5-point bipolar Likert rating scale ranging from very unattractive (1) to very attractive (5)' (pilot N=18 only)",
+  "signal_type": [
+   "facial EMG",
+   "EEG/LPP"
+  ],
+  "n_with_both_measures": 0,
+  "linkable_by_participant_id": false,
+  "evidence_from_article": "'Another pilot study (N = 18) was used to judge the facial attractiveness of avatar and human endpoints of all continua before these were morphed.'",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Marcus Cheetham (University of Zurich)",
+  "data_owner_route": "authors",
+  "target_agent": "photo (CG avatar/human morph faces)"
+ },
+ {
+  "dataset_id": "DS557",
+  "name": "In the shades of the uncanny valley: EMG/ECG/RSP/EDA during text vs avatar chatbot interaction (Ciechanowski et al. 2019, FGCS)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1016/j.future.2018.01.055",
+  "year_published": 2019,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [],
+   "instrument": "post-interaction questionnaires yielding 'uncanny valley', 'negative affect' and 'competence' factors; no attraction factor reported",
+   "item_level": "unclear",
+   "construct_validity": "unclear"
+  },
+  "physiological": [
+   {
+    "signal": "EMG (zygomaticus, corrugator)",
+    "sampling_rate_hz": 2000,
+    "device": "BIOPAC MP150"
+   },
+   {
+    "signal": "ECG",
+    "sampling_rate_hz": 2000,
+    "device": "BIOPAC MP150"
+   },
+   {
+    "signal": "EDA",
+    "sampling_rate_hz": 2000,
+    "device": "BIOPAC MP150"
+   },
+   {
+    "signal": "respiration",
+    "sampling_rate_hz": 2000,
+    "device": "BIOPAC MP150"
+   }
+  ],
+  "emotional": [
+   "negative affect factor",
+   "uncanny valley factor"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "text chatbot vs animated avatar chatbot"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1016/j.future.2018.01.055"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Rich physiology during virtual-agent interaction but no explicit attraction measure identified (full text closed; snippets show only UV/negative affect/competence factors).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "no verified attraction instrument",
+  "notes": "",
+  "target_seen": "virtual agent (avatar chatbot on screen)",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "EMG",
+   "ECG/HR",
+   "EDA",
+   "RSP"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "Abstract/snippets: BIOPAC MP150 EMG/ECG/RSP/EDA at 2000 Hz; questionnaire factors 'uncanny valley', 'negative affect', 'competence'. Unpaywall: closed access.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Leon Ciechanowski / Aleksandra Przegalinska (Kozminski University)",
+  "data_owner_route": "authors",
+  "target_agent": "virtual agent (avatar chatbot on screen)"
+ },
+ {
+  "dataset_id": "DS558",
+  "name": "Attractive agents are more persuasive: agent attractiveness manipulation, advice-listening counts and opinion change (Khan & Sutcliffe 2014, IJHCI)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1080/10447318.2013.839904",
+  "year_published": 2014,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [
+    "physical",
+    "attractiveness"
+   ],
+   "instrument": "Agent attractiveness manipulated between groups (attractive vs unattractive 'Alex'); whether participants themselves rated agent attractiveness not verified (full text 403)",
+   "item_level": "unclear",
+   "construct_validity": "manipulation"
+  },
+  "physiological": [],
+  "emotional": [
+   "attributed personality traits"
+  ],
+  "behavioral": [
+   "number of times participants replayed the agent's advice (interaction log)",
+   "ranking change in Desert Survival task (persuasion)"
+  ],
+  "individual": [],
+  "robot": [
+   "on-screen embodied virtual agent"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1080/10447318.2013.839904"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Behavioral persuasion measures with an attractiveness manipulation; participant-level attractiveness ratings not confirmed. Upgrade to B if a same-participant attractiveness manipulation check is confirmed.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "attraction label is a manipulation, participant ratings unverified",
+  "notes": "",
+  "target_seen": "virtual agent (web-based embodied agent)",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "interaction log (advice replays)",
+   "decision change"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'The agents' attractiveness (unattractive vs. attractive) was manipulated in a between-subjects design' ; 'the attractive agent's advice was listened to a greater number of times (M=14.73 vs 10.53)'.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Alistair Sutcliffe (University of Manchester)",
+  "data_owner_route": "authors",
+  "target_agent": "virtual agent (web-based embodied agent)"
+ },
+ {
+  "dataset_id": "DS559",
+  "name": "Too much humanness for HRI: eeriness ratings, encounter termination and eye-tracking avoidance of humanlike robots (Strait et al. 2015, CHI)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1145/2702123.2702415",
+  "year_published": 2015,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "human-likeness and eeriness ratings",
+   "item_level": true,
+   "construct_validity": "no attraction item"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "eye-tracking fixation duration",
+   "voluntary termination of encounters"
+  ],
+  "individual": [],
+  "robot": [
+   "photos of robots low/moderate/high human-likeness and humans"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1145/2702123.2702415"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Behavioral/gaze avoidance + eeriness, but eeriness is not attraction.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "no attraction measure",
+  "notes": "",
+  "target_seen": "photo",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "eye tracking",
+   "avoidance behavior"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'not only do people rate highly humanlike robots as uncanny, but moreover, they exhibit greater avoidance'.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Megan Strait (Tufts University at the time)",
+  "data_owner_route": "authors",
+  "target_agent": "photo"
+ },
+ {
+  "dataset_id": "DS560",
+  "name": "Socially anxious and confident men interact with a forward virtual woman: SC/ECG in CAVE (Pan et al. 2012, PLoS One)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1371/journal.pone.0032931",
+  "year_published": 2012,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "virtual woman designed as 'attractive' by researchers; no participant attraction rating found",
+   "item_level": false,
+   "construct_validity": "none"
+  },
+  "physiological": [
+   {
+    "signal": "skin conductance",
+    "sampling_rate_hz": 128,
+    "device": "Mindmedia Nexus 4"
+   },
+   {
+    "signal": "ECG",
+    "sampling_rate_hz": 1024,
+    "device": "Mindmedia Nexus 4"
+   }
+  ],
+  "emotional": [
+   "social anxiety questionnaires"
+  ],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "virtual woman 'Christina' in CAVE"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1371/journal.pone.0032931",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3324473"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physiology toward a flirtatious virtual agent, but attractiveness was a design property, not a participant rating.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "no participant-level attraction measure",
+  "notes": "",
+  "target_seen": "virtual agent (CAVE VR)",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "SC",
+   "ECG"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'Christina was modelled to be an attractive female'; SC 128 Hz, ECG 1024 Hz; supporting info only questionnaire PDFs.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Xueni Pan (UCL)",
+  "data_owner_route": "authors",
+  "target_agent": "virtual agent (CAVE VR)"
+ },
+ {
+  "dataset_id": "DS561",
+  "name": "Physiological reactions to uncanny stimuli (Ballion 2012, UCF MSc thesis; STARS etd/2182)",
+  "repository": "University",
+  "dataset_doi": "",
+  "landing_url": "https://stars.library.ucf.edu/etd/2182/",
+  "download_files": [],
+  "linked_publication_doi": "",
+  "year_published": 2012,
+  "collection_period": "not reported",
+  "n_participants_independent": 22,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "categorization as uncanny/neutral/pleasant; HEXACO; anthropomorphic tendencies",
+   "item_level": "unclear",
+   "construct_validity": "no attraction item in abstract"
+  },
+  "physiological": [
+   {
+    "signal": "biophysical measures (unspecified in abstract)",
+    "sampling_rate_hz": "",
+    "device": "not read"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "eye tracking"
+  ],
+  "individual": [],
+  "robot": [],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://stars.library.ucf.edu/etd/2182/"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physiology + eye tracking to uncanny images; no attraction construct in abstract (PDF download returned 403).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "no attraction measure",
+  "notes": "",
+  "target_seen": "photo",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "physiology",
+   "eye tracking"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'In Study 2, physiological and eye-tracking data was collected from twenty two adults as they viewed uncanny, neutral and pleasant images'.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Tatiana Ballion (advisor Matthew Chin)",
+  "data_owner_route": "UCF thesis author",
+  "target_agent": "photo"
+ },
+ {
+  "dataset_id": "DS562",
+  "name": "Making social robots more attractive: voice pitch, humor and empathy (Niculescu et al. 2013, IJSR)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1007/s12369-012-0171-x",
+  "year_published": 2013,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [],
+   "instrument": "ratings of interaction quality, robot's appeal, enjoyment, user feelings (exact items not read)",
+   "item_level": "unclear",
+   "construct_validity": "'appeal' is not explicit attraction"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "live robot with manipulated voice pitch/humor/empathy"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.1007/s12369-012-0171-x"
+  ],
+  "proposed_tier": "X",
+  "tier_rationale": "Questionnaire-only; construct is appeal/interaction quality; no physiology/behavior.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "attraction not explicit; no paired modality",
+  "notes": "",
+  "target_seen": "live robot",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "self-report only"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "Abstract: 'voice pitch seemed to have a strong influence on the way users rated the overall interaction quality, as well as the robot's appeal and overall enjoyment'.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Andreea Niculescu (A*STAR I2R)",
+  "data_owner_route": "authors",
+  "target_agent": "live robot"
+ },
+ {
+  "dataset_id": "DS563",
+  "name": "Children and adults use attractiveness as a social cue in real people and avatars (Principe & Langlois 2013, JECP)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1016/j.jecp.2012.12.002",
+  "year_published": 2013,
+  "collection_period": "not reported",
+  "n_participants_independent": "Study 2: 46 adults + 42 children",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "facial attractiveness ratings of Mii avatars (Study 1 raters)",
+   "item_level": true,
+   "construct_validity": "attractiveness norms from separate raters; Study 2 partner choice"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "choice of avatar as social partner (Study 2)"
+  ],
+  "individual": [],
+  "robot": [
+   "Nintendo Mii avatars (cartoon humans)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.1016/j.jecp.2012.12.002",
+   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=3654018"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Avatar attractiveness as social cue with a behavioral choice, but attractiveness norms come from separate raters; cartoon human avatars, not robots.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "",
+  "notes": "",
+  "target_seen": "photo (static avatar faces)",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "partner choice"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'Study 1 found that the facial attractiveness ratings of real people strongly predicted the attractiveness ratings of avatar faces ... Study 2 revealed that adults (n = 46) and children (n = 42) prefer attractive avatars as social partners.'",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Judith H. Langlois (UT Austin)",
+  "data_owner_route": "authors",
+  "target_agent": "photo (static avatar faces)"
+ },
+ {
+  "dataset_id": "DS564",
+  "name": "Human-robot proxemics: physical and psychological distancing (Mumm & Mutlu 2011, HRI)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1145/1957656.1957786",
+  "year_published": 2011,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "robot likability (manipulated and rated)",
+   "item_level": "unclear",
+   "construct_validity": "likability, not attraction"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "physical distance to robot",
+   "self-disclosure"
+  ],
+  "individual": [],
+  "robot": [
+   "live robot with mutual vs averted gaze"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://pages.cs.wisc.edu/~bilge/pubs/2011/HRI11-Mumm.pdf"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Proxemic behavior paired with likability (not attraction).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "likability is not attraction",
+  "notes": "DOI Crossref-verified (title Human-robot proxemics, HRI 2011).",
+  "target_seen": "live robot",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "interpersonal distance"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'Results confirmed that the likability manipulation had a significant effect on how much participants liked the robot'.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Bilge Mutlu (UW-Madison)",
+  "data_owner_route": "authors",
+  "target_agent": "live robot"
+ },
+ {
+  "dataset_id": "DS565",
+  "name": "Interpersonal distance in immersive virtual environments (Bailenson, Blascovich, Beall & Loomis 2003, PSPB)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "",
+  "download_files": [],
+  "linked_publication_doi": "10.1177/0146167203029007002",
+  "year_published": 2003,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "not reported",
+  "n_observations": "not reported",
+  "n_features": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "liking of virtual human, social presence",
+   "item_level": "unclear",
+   "construct_validity": "liking, not attraction"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "minimum interpersonal distance to virtual humans (head tracking)"
+  ],
+  "individual": [],
+  "robot": [
+   "virtual humans (agents/avatars) with/without mutual gaze"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not reported",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://vhil.stanford.edu/publications/avatars-and-agents/interpersonal-distance-immersive-virtual-environments"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Proxemic behavior + liking/social presence; no attraction item.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": ""
+  },
+  "exclusion_reason": "liking is not attraction",
+  "notes": "DOI Crossref-verified (title match).",
+  "target_seen": "virtual agent (IVE HMD)",
+  "attraction_item_wording": "",
+  "signal_type": [
+   "interpersonal distance"
+  ],
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": "unclear",
+  "evidence_from_article": "'Positive numbers indicated that participants liked the virtual human' ; distances ~0.45-0.51 m.",
+  "archive_availability": "",
+  "file_inspection": "not inspected",
+  "corresponding_author": "Jeremy Bailenson (Stanford VHIL)",
+  "data_owner_route": "authors",
+  "target_agent": "virtual agent (IVE HMD)"
+ }
+]

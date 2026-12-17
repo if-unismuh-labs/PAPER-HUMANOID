@@ -1,0 +1,631 @@
+[
+ {
+  "dataset_id": "DS500",
+  "name": "Pupillary responses to robotic and human emotions (Reuten, van Dam & Naber 2018): pupil size + 0-100 attractiveness ratings of robot faces",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00774/full",
+  "download_files": [
+   {
+    "name": "Data_Sheet_1.docx",
+    "url": "https://public-pages-files-2025.frontiersin.org/articles/361668/file/Data_Sheet_1.docx/361668_supplementary-materials_datasheets_1_docx/1",
+    "size_bytes": 1785573,
+    "md5": "2ff5ca6c4547108de289d35919a33a06"
+   }
+  ],
+  "linked_publication_doi": "10.3389/fpsyg.2018.00774",
+  "year_published": 2018,
+  "collection_period": "not reported",
+  "n_participants_independent": 40,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 session per participant (3 blocks: pupil/emotion-recognition block, appearance-rating block, interaction-comfort block)",
+  "n_observations": "PAPER: block 1 = 228 trials per participant (8 robots + 8 KDEF humans x up to 5 emotions x 3 repeats), EyeLink 1000 Hz pupil; block 2 = 4 ratings (0-100) per neutral face (8 robots + 8 humans); block 3 = 5 comfort ratings per neutral robot face. GLM used 8 robots x 40 participants = 320 participant-robot points.",
+  "n_features": "not reported (no data file)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness",
+    "physical"
+   ],
+   "instrument": "Single item Q3 'How attractive is the robot's appearance?' slider 0 = unattractive .. 100 = attractive (neutral-expression faces only, block 2)",
+   "item_level": true,
+   "construct_validity": "Single-item rated physical attractiveness of the robot's appearance; in PCA it loaded 0.856 on a 'canniness' factor with the eeriness item (Q4), so the paper's main analyses use the composite, not attractiveness alone."
+  },
+  "physiological": [
+   {
+    "signal": "pupil size (baseline-corrected, z-scored; mean 1-3 s after onset) + gaze",
+    "sampling_rate_hz": 1000,
+    "device": "EyeLink 1000/2000 (SR Research), chin rest"
+   }
+  ],
+  "emotional": [
+   "Emotion recognition (5-AFC: happy/neutral/sad/angry/fearful) per trial",
+   "Eeriness item (0 eerie .. 100 reassuring)",
+   "Comfort with robot in 5 future contexts (0-100)"
+  ],
+  "behavioral": [
+   "Emotion classification responses and timeout (>2 s) per trial (keypad)",
+   "Recognition accuracy per robot/emotion"
+  ],
+  "individual": [
+   "Age (M 21.17)",
+   "Gender (30 F)",
+   "Dutch university students"
+  ],
+  "robot": [
+   "8 physical robots shown as greyscale, luminance-equalised face photos: iCat, Flobi, WE-4RII, FACE, Sophia, Diego-san, Saya, Einstein/Albert HUBO",
+   "8 KDEF human faces (comparator)",
+   "5 emotional expressions per agent (4 for some robots)"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "Article + DOCX supplement (aggregate tables/figures only)",
+  "total_size_bytes": "",
+  "version": "Published 2018-05-23",
+  "license": "CC BY 4.0 (article)",
+  "access": "ON_REQUEST",
+  "access_contact": "Corresponding author Marnix Naber (e-mail printed in article: [corresponding-author e-mail as printed in the article]), Experimental Psychology, Helmholtz Institute, Utrecht University",
+  "quality_notes": "Within-subject: the same 40 participants provided pupil data (block 1) and attractiveness ratings (block 2). Attractiveness only for neutral expressions; pupil available for all expressions incl. neutral, so neutral-robot pupil x attractiveness linkage is design-feasible. 22% of trials removed (misrecognised). Strong low-level image control. No data availability statement; no repository; supplement contains only ANOVA/post-hoc tables and figures.",
+  "leakage_risks": "Stimulus-level effects dominate (8 robots); any model must split by participant and stimulus; pupil per robot partly driven by emotion-recognition success.",
+  "cross_dataset_compatibility": "Robot set overlaps with Mathur & Reichling-type robot-face corpora (DS217) and ABOT (DS219) only at stimulus-identity level; 0-100 attractiveness compatible with VAS ratings elsewhere.",
+  "storage_compute": "Unknown; trial-level pupil traces at 1000 Hz for 40 participants x 228 trials would be ~100s of MB if obtained.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2018.00774/full",
+   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5974161/fullTextXML",
+   "https://www.frontiersin.org/api/v4/articles/361668/supplemental-data",
+   "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier:%2210.3389/fpsyg.2018.00774%22"
+  ],
+  "proposed_tier": "B",
+  "tier_rationale": "Explicit rated attractiveness (0-100) of robot faces + physiological pupil response + behavioural emotion classification from the SAME participants; no affect self-report scale beyond eeriness/comfort and no physiology besides pupil -> B, not A. Data not public.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "PARTIAL",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "Best-matching design found for explicit-attractiveness vs pupil discordance on robot faces (paper reports canniness ratings unrelated to pupil, r(318)=0.01), but requires author data."
+  },
+  "exclusion_reason": "",
+  "notes": "Data Availability: none stated (2018 Frontiers article, no DAS section in Europe PMC XML or Frontiers HTML). Europe PMC XML lists only Data_Sheet_1.docx (1,785,573 B; same MD5 prefix as PMC cloud path). DataCite: 0 datasets relating to the DOI; Naber has 11 DataCite records, none on robots. OSF title searches: none. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data. Design-level linkage: per paper, ratings and pupil were analysed per participant x robot (8 x 40), so the authors' data should link participant ID and robot ID; neutral-expression pupil trials exist (each neutral picture shown 3x in block 1), but no public file allows verification -> 'unclear'.",
+  "evidence_from_article": "40 Dutch students (M age 21.17, 30 F). Block 1: robot and human face photos (8 robots, 8 KDEF humans; happy/neutral/sad/angry/fearful; greyscale, cut-out, luminance/contrast equalised) shown 3 s each while EyeLink recorded pupil at 1000 Hz; participants classified the emotion. Block 2: each NEUTRAL robot and human face re-shown 3 s, then 4 slider ratings 0-100 (naturalness, human-looking, attractiveness, eeriness). Block 3: neutral robots only, 5 comfort-with-interaction items. GLMs used participant x robot data (8 x 40 points).",
+  "archive_availability": "No repository (OSF/YODA/DataverseNL/Figshare/Zenodo) found; only Frontiers/PMC supplement Data_Sheet_1.docx with aggregate statistics. Participant-level data not public.",
+  "file_inspection": "Opened Data_Sheet_1.docx (text of word/document.xml): Appendix with Fig. S1 (stimulus examples per robot, embedded images not extracted), Tables S1-S10 (ANOVA and post-hoc t/p per robot pair for human likeness, canniness, interaction, recognition, pupil size), emotion-recognition stats and Figs S2-S5. No participant-level rows, no codebook, no data link.",
+  "target_seen": "robot photo (still face images of physical robots)",
+  "attraction_item_wording": "Q3 'How attractive is the robot's appearance?' 0 = unattractive, 100 = attractive (mouse slider; neutral-expression faces)",
+  "signal_type": "pupillometry (pupil diameter, EyeLink 1000 Hz) + emotion-classification responses",
+  "n_independent": 40,
+  "n_with_both_measures": 40,
+  "linkable_by_participant_id": "unclear",
+  "linkable_by_stimulus_id": "unclear",
+  "corresponding_author": "Marnix Naber (Utrecht University)",
+  "data_owner_route": "Dr. Marnix Naber (corresponding author per article)",
+  "target_agent": "robot photo (still face images of physical robots)"
+ },
+ {
+  "dataset_id": "DS501",
+  "name": "Walking in the uncanny valley: attractiveness of an emotionally walking humanoid robot WABIAN-2R (Destephe et al. 2015)",
+  "repository": "Supplementary",
+  "dataset_doi": "",
+  "landing_url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00204/full",
+  "download_files": [
+   {
+    "name": "Data_Sheet_1.DOCX (questionnaire)",
+    "url": "https://public-pages-files-2025.frontiersin.org/articles/104983/file/Data_Sheet_1.DOCX/104983_supplementary-materials_datasheets_1_docx/1",
+    "size_bytes": 43920,
+    "md5": "7a57c987934540ee04775bdbd3542e41"
+   },
+   {
+    "name": "Video_1.MP4 (stimulus video; NOT downloaded)",
+    "url": "https://public-pages-files-2025.frontiersin.org/articles/104983/file/Video_1.MP4/104983_supplementary-materials_videos_1_mp4/1",
+    "size_bytes": "",
+    "md5": ""
+   }
+  ],
+  "linked_publication_doi": "10.3389/fpsyg.2015.00204",
+  "year_published": 2015,
+  "collection_period": "not reported",
+  "n_participants_independent": 69,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 online questionnaire",
+  "n_observations": "PAPER: 69 participants (47 French, 22 Japanese) x 3 gait videos (neutral reference + happy + sad; intensity natural vs exaggerated between-subjects)",
+  "n_features": "not reported (no data file)",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness",
+    "physical"
+   ],
+   "instrument": "Ho & MacDorman (2010) attractiveness index, 5 bipolar 5-point items: Unattractive-Attractive, Ugly-Beautiful, Repulsive-Agreeable, Crude-Stylish, Messy-Sleek ('What do you think of the robot's appearance?')",
+   "item_level": true,
+   "construct_validity": "Validated Ho & MacDorman attractiveness index; rated after each emotional-gait video."
+  },
+  "physiological": [],
+  "emotional": [
+   "Emotion recognition of gait (Anger/Happiness/Sadness/No emotion/Other)",
+   "Eeriness index (8 items)",
+   "Perceived humanness (6 items)"
+  ],
+  "behavioral": [
+   "Occupation/environment choice for the robot (school, police, office reception, hospital, nowhere) - questionnaire choice, not observed behaviour"
+  ],
+  "individual": [
+   "Sex, age, nationality, education, occupation",
+   "Robot-related experience (MacDorman 2008)",
+   "Attitudes toward robots",
+   "AQ-10 autism screen"
+  ],
+  "robot": [
+   "WABIAN-2R humanoid (Waseda), videos of emotional walking (happy/sad, natural-high vs exaggerated intensity) + neutral gait"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "Article + DOCX questionnaire + MP4 stimulus video",
+  "total_size_bytes": "",
+  "version": "Published 2015-02-25",
+  "license": "CC BY 4.0 (article)",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "Corresponding author Matthieu Destephe (e-mail printed in article: [corresponding-author e-mail as printed in the article]), Waseda University",
+  "quality_notes": "Self-report only; robot seen in short videos online. Questionnaire supplement enables item-level harmonisation but no response data.",
+  "leakage_risks": "n/a (no data)",
+  "cross_dataset_compatibility": "Ho & MacDorman attractiveness/eeriness/humanness indices shared with other UV studies.",
+  "storage_compute": "n/a",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2015.00204/full",
+   "https://www.frontiersin.org/api/v4/articles/104983/supplemental-data",
+   "https://github.com/yuchango/wabian_experiments"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Validated robot attractiveness index from the same participants as eeriness/humanness/emotion recognition, but no physiological or observed behavioural measure; no participant-level data.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Self-report only, no response data released."
+  },
+  "exclusion_reason": "",
+  "notes": "Only supplements: questionnaire DOCX and Video 1 (stimulus). GitHub 'wabian_experiments' contains robot locomotion/sensor data, not human responses. No DataCite dataset related to the DOI. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data.",
+  "evidence_from_article": "69 participants (online), videos 5-10 s of WABIAN-2R walking; rated perceived humanness, eeriness, attractiveness (Ho & MacDorman) and chose environment/occupation. Attractiveness predicted occupation acceptability.",
+  "archive_availability": "No participant-level data in Frontiers supplements, figshare, DataCite, or lab pages found.",
+  "file_inspection": "Opened Data_Sheet_1.DOCX: English questionnaire (demographics, robot experience/attitudes, AQ-10, emotion recognition, environment choice, humanness/eeriness/attractiveness items). No data.",
+  "target_seen": "robot video (online)",
+  "attraction_item_wording": "'What do you think of the robot's appearance?' Unattractive-Attractive, Ugly-Beautiful, Repulsive-Agreeable, Crude-Stylish, Messy-Sleek (5-point)",
+  "signal_type": "none (self-report questionnaire only)",
+  "n_independent": 69,
+  "n_with_both_measures": 0,
+  "linkable_by_participant_id": false,
+  "linkable_by_stimulus_id": false,
+  "corresponding_author": "Matthieu Destephe (Waseda University)",
+  "data_owner_route": "Dr. Matthieu Destephe / Takanishi Lab, Waseda University (corresponding author per article)",
+  "target_agent": "robot video (online)"
+ },
+ {
+  "dataset_id": "DS502",
+  "name": "Sensitivity to the proportions of faces that vary in human likeness (Green, MacDorman, Ho & Vasudevan 2008)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.1016/j.chb.2008.02.019",
+  "download_files": [],
+  "linked_publication_doi": "10.1016/j.chb.2008.02.019",
+  "year_published": 2008,
+  "collection_period": "not reported",
+  "n_participants_independent": 208,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 web session (4 sequential tasks)",
+  "n_observations": "PAPER: 208 participants x 44 adjustable faces (11 characters x 4 proportions) for best point (Task 1) and acceptable range limits (Tasks 2-3) + 6 Likert ratings x 11 base faces (Task 4)",
+  "n_features": "not reported",
+  "attraction": {
+   "present": true,
+   "types": [
+    "sexual",
+    "attractiveness"
+   ],
+   "instrument": "7-point agreement: 'This figure looks sexy.' and 'This figure looks ugly.' (plus female, creepy, alive, humanlike)",
+   "item_level": true,
+   "construct_validity": "Single items; 'sexy' = sexual attractiveness, 'ugly' = reverse attractiveness; no validated scale."
+  },
+  "physiological": [],
+  "emotional": [
+   "'This figure looks creepy' (7-point)"
+  ],
+  "behavioral": [
+   "Face-proportion adjustment task: participant-selected 'best' frame (21-frame warps of cheek width, eye separation, face height, jaw width)",
+   "Acceptable-range limits (Tasks 2-3)"
+  ],
+  "individual": [
+   "Gender, age, country of birth/residence, education"
+  ],
+  "robot": [
+   "3 robot photos (Anthrobot, Barthoc Jr., Robosapien), 3D CG robot, 2D drawn robot; human photos and 2D/3D human characters as comparators"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "Article only",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "Elsevier (author PDF on macdorman.com)",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "Corresponding author Karl F. MacDorman, Indiana University School of Informatics (IUPUI)",
+  "quality_notes": "Web study (2007-ish, Flash); adjustment task is an explicit aesthetic judgment rather than an independent behavioural/physiological channel; no response times reported.",
+  "leakage_risks": "n/a (no data)",
+  "cross_dataset_compatibility": "Robot photo stimuli comparable to robot-face corpora only qualitatively.",
+  "storage_compute": "n/a",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "http://www.macdorman.com/kfm/writings/pubs/Green2008CHBsensitivity.pdf",
+   "https://doi.org/10.1016/j.chb.2008.02.019"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Sexual attractiveness ('sexy') and ugliness ratings plus face-proportion choices from the same participants, but the choice task is itself an explicit preference judgment (no physiology, no RT/gaze); no data released.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "No released data; explicit-only measures."
+  },
+  "exclusion_reason": "",
+  "notes": "No supplementary data, no repository; study website experiment.informatics.iupui.edu is defunct. Searches of DataCite (relatedIdentifier) and web returned no data. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data.",
+  "evidence_from_article": "208 participants (126 M/81 F, mean age 31.9) on 'Exploring the Uncanny Valley' website; 11 stimuli (incl. 3 robot photos); Task 1 best proportion, Tasks 2-3 acceptable limits, Task 4 Likert ratings female/creepy/sexy/ugly/alive/humanlike. Sensitivity increased with 'sexy' ratings.",
+  "archive_availability": "None found (no supplement, thesis data or lab archive).",
+  "file_inspection": "Read author-posted article PDF text only (not a data file; not stored in repository).",
+  "target_seen": "robot photo (plus CG/drawn robot faces)",
+  "attraction_item_wording": "'This figure looks sexy.' / 'This figure looks ugly.' (7-point strongly disagree..strongly agree)",
+  "signal_type": "behavioural choice (face-proportion adjustment: best point and acceptable range); no physiology",
+  "n_independent": 208,
+  "n_with_both_measures": 208,
+  "linkable_by_participant_id": false,
+  "linkable_by_stimulus_id": false,
+  "corresponding_author": "Karl F. MacDorman (Indiana University)",
+  "data_owner_route": "Prof. Karl F. MacDorman (corresponding author per article)",
+  "target_agent": "robot photo (plus CG/drawn robot faces)"
+ },
+ {
+  "dataset_id": "DS503",
+  "name": "Facial expressions improve warmth and attractiveness of humanoid robot Milo (Dong, Santiago-Anaya & Jeon 2023)",
+  "repository": "University",
+  "dataset_doi": "",
+  "landing_url": "https://hdl.handle.net/10919/117601",
+  "download_files": [],
+  "linked_publication_doi": "10.1177/21695067231192427",
+  "year_published": 2023,
+  "collection_period": "not reported",
+  "n_participants_independent": 28,
+  "n_participants_basis": "PAPER",
+  "n_sessions": "1 lab session (2 stories, within-subjects)",
+  "n_observations": "PAPER: 28 participants x 2 expression conditions x 7 emotions; perception ANOVAs df (1,25)",
+  "n_features": "",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Single 'attractiveness' perception rating per condition (Likert, exact wording not reported)",
+   "item_level": "unclear",
+   "construct_validity": "Single item, wording/anchors not reported."
+  },
+  "physiological": [],
+  "emotional": [
+   "Emotion recognition (7 emotions), clarity and suitability ratings",
+   "Warmth, likeability, comfortableness"
+  ],
+  "behavioral": [],
+  "individual": [
+   "Age, gender, prior robot interaction"
+  ],
+  "robot": [
+   "Robokind Milo humanoid (live, physically present), facial expression vs no facial expression"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "Proceedings paper (submitted version DOCX on VTechWorks)",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "Corresponding author Myounghoon Jeon, Virginia Tech",
+  "quality_notes": "Attractiveness and emotion-recognition answers are both questionnaire responses; no physiology or observed behaviour.",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://vtechworks.lib.vt.edu/items/9339151d-5b19-496a-970b-bb1f1ea24802",
+   "https://doi.org/10.1177/21695067231192427"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Rated attractiveness of a live robot, but other measures are self-report questionnaire answers; no data.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Self-report only."
+  },
+  "exclusion_reason": "",
+  "notes": "Found via Semantic Scholar search 'robot attractiveness eye tracking'. No data availability statement in submitted version. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data.",
+  "evidence_from_article": "28 students read stories to Milo with/without facial expressions; questionnaires measured emotion recognition and perceptions (likeability, attractiveness, warmth, naturalness, uncomfortableness). Attractiveness higher with facial expressions F(1,25)=7.69.",
+  "archive_availability": "None.",
+  "file_inspection": "Read VTechWorks submitted-version text (article only).",
+  "target_seen": "live robot",
+  "attraction_item_wording": "'attractiveness' perception rating (wording not reported)",
+  "signal_type": "none (questionnaire only)",
+  "n_independent": 28,
+  "n_with_both_measures": 0,
+  "linkable_by_participant_id": false,
+  "linkable_by_stimulus_id": false,
+  "corresponding_author": "Myounghoon Jeon (Virginia Tech)",
+  "data_owner_route": "Prof. Myounghoon Jeon (corresponding author)",
+  "target_agent": "live robot"
+ },
+ {
+  "dataset_id": "DS504",
+  "name": "What is beautiful is good: robot beauty bias toward android-type robots (Suzuki & Nomura 2025)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "https://link.springer.com/article/10.1007/s00146-025-02218-9",
+  "download_files": [],
+  "linked_publication_doi": "10.1007/s00146-025-02218-9",
+  "year_published": 2025,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "",
+  "n_observations": "PAPER (snippet): Study 1 online survey n = 567; attractive-robot group n = 450 in another study (illustrations A-D); exact totals not verified",
+  "n_features": "",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness"
+   ],
+   "instrument": "Manipulated attractiveness of android illustrations; 6-point Likert evaluations; preference among robots",
+   "item_level": "unclear",
+   "construct_validity": "unclear (full text not read)"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [],
+  "individual": [],
+  "robot": [
+   "Illustrations of attractive vs less attractive android-type robots"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "format": "Article",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "Corresponding author per article (Suzuki T. / Nomura T., Ryukoku University) - not verified",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://link.springer.com/article/10.1007/s00146-025-02218-9",
+   "https://rd.springer.com/content/pdf/10.1007/s00146-025-02218-9.pdf"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Survey-only beauty-bias study with manipulated robot attractiveness; no physiology/behaviour.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Survey only."
+  },
+  "exclusion_reason": "",
+  "notes": "Found via web/Semantic Scholar screening; Springer page blocked (406) so details from search snippets only. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data.",
+  "evidence_from_article": "Search snippets: online survey, 567 adults, illustrations of attractive android robots; attractive robots preferred as communication partners.",
+  "archive_availability": "Unknown; none found.",
+  "file_inspection": "None.",
+  "target_seen": "robot illustration (image)",
+  "attraction_item_wording": "not verified",
+  "signal_type": "none (survey)",
+  "n_independent": "not reported",
+  "n_with_both_measures": 0,
+  "linkable_by_participant_id": false,
+  "linkable_by_stimulus_id": "unclear",
+  "corresponding_author": "not verified (Tomohiro Suzuki / Tatsuya Nomura)",
+  "data_owner_route": "Corresponding author per article (not verified)",
+  "target_agent": "robot illustration (image)"
+ },
+ {
+  "dataset_id": "DS505",
+  "name": "Too much humanness: aversive responding to highly humanlike robots (Strait et al. 2015, CHI) - gaze, corrugator EMG, HR, SCR, avoidance",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.1145/2702123.2702415",
+  "download_files": [],
+  "linked_publication_doi": "10.1145/2702123.2702415",
+  "year_published": 2015,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "",
+  "n_observations": "",
+  "n_features": "",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Likability, eeriness, human-likeness ratings (no attractiveness item found)",
+   "item_level": "unclear",
+   "construct_validity": "Likability is not attraction per construct rule."
+  },
+  "physiological": [
+   {
+    "signal": "corrugator EMG",
+    "sampling_rate_hz": "",
+    "device": "not verified"
+   },
+   {
+    "signal": "heart rate",
+    "sampling_rate_hz": "",
+    "device": "not verified"
+   },
+   {
+    "signal": "skin conductance",
+    "sampling_rate_hz": "",
+    "device": "not verified"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "Eye gaze / fixation (attentional deployment)",
+   "Voluntary ending of encounters (avoidance)"
+  ],
+  "individual": [],
+  "robot": [
+   "Images/videos of agents low/moderate/high human likeness incl. androids, and humans"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://dl.acm.org/doi/epdf/10.1145/2702123.2702415"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Rich paired physiology + behaviour toward robots but no explicit attraction/attractiveness measure.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "No attraction label."
+  },
+  "exclusion_reason": "No attraction instrument (likability/eeriness only).",
+  "notes": "Found via OpenAlex refs/cites of Reuten 2018; snippets from ACM ePDF via web search. DUPLICATE ALERT: a parallel agent records the same study as DS559_Strait2015_TooMuchHumanness (data01c/broad_candidates.json) - merge, keep one. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data.",
+  "evidence_from_article": "Subjective ratings plus eye gaze, corrugator activity, heart rate and skin conductance; avoidance of highly humanlike robots.",
+  "archive_availability": "None found.",
+  "file_inspection": "None.",
+  "target_seen": "robot photo/video (screen)",
+  "attraction_item_wording": "n/a",
+  "signal_type": "EMG, HR, SCR, eye tracking, avoidance behaviour",
+  "n_independent": "not reported",
+  "n_with_both_measures": 0,
+  "linkable_by_participant_id": false,
+  "linkable_by_stimulus_id": false,
+  "corresponding_author": "Megan Strait (then Tufts University)",
+  "data_owner_route": "Dr. Megan Strait (first author)",
+  "target_agent": "robot photo/video (screen)"
+ },
+ {
+  "dataset_id": "DS506",
+  "name": "Humanoid robot appearance x voice: affective preference and eye tracking (Li, Guo, Fang & Li 2022, BIT)",
+  "repository": "Other",
+  "dataset_doi": "",
+  "landing_url": "https://doi.org/10.1080/0144929x.2022.2125830",
+  "download_files": [],
+  "linked_publication_doi": "10.1080/0144929x.2022.2125830",
+  "year_published": 2022,
+  "collection_period": "not reported",
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_sessions": "",
+  "n_observations": "",
+  "n_features": "",
+  "attraction": {
+   "present": "unclear",
+   "types": [],
+   "instrument": "'Affective preference' rating (wording not verified; may be liking rather than attractiveness)",
+   "item_level": "unclear",
+   "construct_validity": "unclear"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "Eye tracking: average fixation duration"
+  ],
+  "individual": [],
+  "robot": [
+   "Humanoid robot appearances (images) combined with voices"
+  ],
+  "raw_media_only": false,
+  "participant_id": "unclear",
+  "session_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "",
+  "quality_notes": "",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://api.openalex.org/works/W4296369271"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Paired preference + eye tracking; attraction construct not confirmed (paywalled).",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "Attraction construct unverified."
+  },
+  "exclusion_reason": "",
+  "notes": "Same group (Fu Guo, Northeastern University) also: Guo et al. 2019 IJHCI 10.1080/10447318.2019.1587938 (valence/arousal + pupil + EEG, no attractiveness) and Guo et al. 2021 BIT 10.1080/0144929x.2021.1876763 (preference categorisation + ERP). Already catalogued related: DS318, DS328. | linkable_by_participant_id/stimulus_id refer to publicly obtainable data.",
+  "evidence_from_article": "Abstract: mixed-design eye-tracking experiment; preferred voice-appearance combinations attracted more affective preference and shorter fixation durations.",
+  "archive_availability": "None found.",
+  "file_inspection": "None.",
+  "target_seen": "robot photo + voice audio",
+  "attraction_item_wording": "not verified",
+  "signal_type": "eye tracking",
+  "n_independent": "not reported",
+  "n_with_both_measures": "not reported",
+  "linkable_by_participant_id": false,
+  "linkable_by_stimulus_id": false,
+  "corresponding_author": "Fu Guo (Northeastern University, China) - per typical authorship, not verified",
+  "data_owner_route": "Corresponding author per article (not verified)",
+  "target_agent": "robot photo + voice audio"
+ }
+]

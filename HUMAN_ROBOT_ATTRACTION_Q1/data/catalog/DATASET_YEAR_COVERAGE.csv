@@ -1,4 +1,5 @@
 ﻿dataset_id,name,proposed_tier,year_published,collection_period,in_window_2017_2026
+DS551,"Surrogate bias: attractiveness of touching virtual agents, SCR/HR, touch evaluations and interpersonal distance in IVR (Lisi, Giometti, Fusaro & Aglioti 2026)",A,2026,not reported,yes
 DS002,Hot for Robots! (state sexual arousal and willingness to engage erotically with robots),B,2022,not reported,yes
 DS005,Persuasive power of robot touch (NAO; Hoffmann & Kraemer 2021) - S1 Dataset,B,2021,not reported,yes
 DS006,Gaze behaviour toward women vs gynoid robots (Szczuka & Kraemer 2019),B,2019,not reported,yes
@@ -8,6 +9,9 @@ DS301,Uncanny valley and mucosal immune activation (sIgA) in VR with cartoon/unc
 DS302,Age-related differences in fixation pattern on a companion robot (Oh & Ju 2020),B,2020,not reported,yes
 DS303,Sexual attraction modulates interpersonal distance and approach-avoidance toward virtual persons in VR (Welsch et al. 2020),B,2020,not reported,yes
 DS401,"Falling in love with AI virtual agents: physical attractiveness, perceived interactivity and parasocial romantic relationships - behavioral + fNIRS beta data (OSF kgq67)",B,2026,not reported,yes
+DS500,"Pupillary responses to robotic and human emotions (Reuten, van Dam & Naber 2018): pupil size + 0-100 attractiveness ratings of robot faces",B,2018,not reported,yes
+DS550,"Virtual Viewing Time: sexual attractiveness ratings of virtual human characters + unobtrusive viewing time in 2D/3D/3D+ VR (Fromberger et al. 2015, PLoS One)",B,2015,not reported,no
+DS552,"The Uncanny Valley and the Importance of Eye Contact: eye tracking + attractiveness/likeability/realism ratings of robots, CGI, wax, cartoon and human faces (Schwind & Jaeger 2016, i-com)",B,2016,not reported,no
 DS003,Technically in Love (individual differences and sexual/platonic relationships with robots),C,2024,not reported,yes
 DS012,Robot Intimacy Receptivity Scale (RIRS) validation (Balazadeh & Kajonius 2025),C,2025,not reported,yes
 DS020,RIRS Arabic-speaking validation dataset (OSF 9qnct),C,2026,not reported,yes
@@ -22,6 +26,13 @@ DS308,"Agent vs avatar ECAs: humanness, eeriness and attractiveness (Thaler et a
 DS309,"Give me space: sex, attractiveness and mind perception and comfort distance for humans vs humanoid robots (Pazhoohi et al. 2023)",C,2023,not reported,yes
 DS310,"Team robot identification theory: robot attractiveness, social attraction and team performance (You & Robert 2022)",C,2022,not reported,yes
 DS400,No Red Romance for Robots? Investigating the Red Attraction Effect in Humanlike Robots (OSF jfuy7),C,2026,not reported,yes
+DS501,Walking in the uncanny valley: attractiveness of an emotionally walking humanoid robot WABIAN-2R (Destephe et al. 2015),C,2015,not reported,no
+DS502,"Sensitivity to the proportions of faces that vary in human likeness (Green, MacDorman, Ho & Vasudevan 2008)",C,2008,not reported,no
+DS503,"Facial expressions improve warmth and attractiveness of humanoid robot Milo (Dong, Santiago-Anaya & Jeon 2023)",C,2023,not reported,yes
+DS504,What is beautiful is good: robot beauty bias toward android-type robots (Suzuki & Nomura 2025),C,2025,not reported,yes
+DS553,"Subjective responses of gynephilic men and women to real vs artificial (AI, CGI, doll, hentai) female nudes (Zakreski et al. 2026, Arch Sex Behav)",C,2026,not reported,yes
+DS554,"Can robots manifest personality? AIBO personality, complementarity attraction and social attraction (Lee, Peng, Jin & Yan 2006, J Communication)",C,2006,not reported,no
+DS555,"Blame my telepresence robot: joint effect of proxemics and attribution on interpersonal attraction (van Houwelingen-Snippe, Vroon, Englebienne & Haselager 2017, RO-MAN)",C,2017,not reported,yes
 DS001,AFFECT-HRI: physiological data for affective computing in HRI with anthropomorphic service robots,D,2024,not reported in readme (folder snapshot anonymized 2023-10-23),yes
 DS004,"Dynamics of human-robot trust attitude and behaviour (anthropomorphism x failure type), Exp. 1-2",D,2023,not reported,yes
 DS007,Amygdala activation in controlled vs automatic evaluations of humanoid robots (fMRI),D,2024,not reported,yes
@@ -88,6 +99,15 @@ DS326,Hybrid-face robot: EEG responses to expressions (Wairagkar et al. 2021),D,
 DS327,Global eye-tracking metrics for humanoid robot design (Li et al. 2020) and attention/decision-making in robot appearance selection (Khoo et al. 2022),D,2020,not reported,yes
 DS328,"Robot gaze and voice human-likeness: subjective perception, visual attention (Li & Guo 2022)",D,2022,not reported,yes
 DS402,EEG Data for Emotive Response to Robot Facial Expressions (Miko robot; Wairagkar et al.),D,2021,not reported,yes
+DS505,"Too much humanness: aversive responding to highly humanlike robots (Strait et al. 2015, CHI) - gaze, corrugator EMG, HR, SCR, avoidance",D,2015,not reported,no
+DS506,"Humanoid robot appearance x voice: affective preference and eye tracking (Li, Guo, Fang & Li 2022, BIT)",D,2022,not reported,yes
+DS556,"Arousal, valence and the uncanny valley: facial EMG, LPP and SAM to avatar-human morphs (Cheetham, Wu, Pauli & Jancke 2015)",D,2015,not reported,no
+DS557,"In the shades of the uncanny valley: EMG/ECG/RSP/EDA during text vs avatar chatbot interaction (Ciechanowski et al. 2019, FGCS)",D,2019,not reported,yes
+DS558,"Attractive agents are more persuasive: agent attractiveness manipulation, advice-listening counts and opinion change (Khan & Sutcliffe 2014, IJHCI)",D,2014,not reported,no
+DS560,"Socially anxious and confident men interact with a forward virtual woman: SC/ECG in CAVE (Pan et al. 2012, PLoS One)",D,2012,not reported,no
+DS561,"Physiological reactions to uncanny stimuli (Ballion 2012, UCF MSc thesis; STARS etd/2182)",D,2012,not reported,no
+DS564,"Human-robot proxemics: physical and psychological distancing (Mumm & Mutlu 2011, HRI)",D,2011,not reported,no
+DS565,"Interpersonal distance in immersive virtual environments (Bailenson, Blascovich, Beall & Loomis 2003, PSPB)",D,2003,not reported,no
 DS009,"EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",E,2022,not reported,yes
 DS023,"Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",E,2023,not reported,yes
 DS111,Uncanny valley and hierarchy of facial features along human-likeness continua: eye-tracking (avatar-human morphs),E,2020,not reported,yes
@@ -107,6 +127,7 @@ DS304,Differential gaze patterns in facial attractiveness and beauty evaluation 
 DS306,"Avatar facial anthropomorphism: body ownership, attractiveness, social presence and collaborative performance (Dubosc et al. 2021; Gorisse et al. 2020)",E,2021,not reported,yes
 DS311,Generative brain-computer interface for personally attractive GAN faces (Spapé et al. 2021),E,2021,not reported,yes
 DS312,Biting the forbidden fruit: flirting with a virtual agent and attraction to real alternatives (Birnbaum et al. 2022),E,2022,not reported,yes
+DS563,"Children and adults use attractiveness as a social cue in real people and avatars (Principe & Langlois 2013, JECP)",E,2013,not reported,no
 DS026,Lonely human and dominant robot: similarity vs complementary attraction (Yu & Fan 2024; six studies),X,2024,not reported,yes
 DS027,Intimacy with socially interactive AI: preferences for physical robots vs virtual agents by relationship type (Liang & Ollier-Malaterre 2026),X,2026,not reported,yes
 DS124,UE-HRI: user engagement in spontaneous HRI with Pepper,X,2017,not reported,yes
@@ -133,13 +154,14 @@ DS334,Enhancement of handshake attraction through multimodal stimulation (Kumaga
 DS335,Perceptions and responsiveness to intimacy with robots (Edirisinghe & Cheok 2018),X,2018,not reported,yes
 DS336,Digital coach for low-literate learners (Schouten et al. 2017),X,2017,not reported,yes
 DS337,Physical attractiveness as equalizer for virtual vs human influencers (Kuo & Le 2025),X,2025,not reported,yes
-YEAR_2017,6 datasets published in 2017,B:1; D:2; X:3,2017,,yes
-YEAR_2018,8 datasets published in 2018,D:3; E:1; X:4,2018,,yes
-YEAR_2019,7 datasets published in 2019,B:1; D:2; E:2; X:2,2019,,yes
+DS562,"Making social robots more attractive: voice pitch, humor and empathy (Niculescu et al. 2013, IJSR)",X,2013,not reported,no
+YEAR_2017,7 datasets published in 2017,B:1; C:1; D:2; X:3,2017,,yes
+YEAR_2018,9 datasets published in 2018,B:1; D:3; E:1; X:4,2018,,yes
+YEAR_2019,8 datasets published in 2019,B:1; D:3; E:2; X:2,2019,,yes
 YEAR_2020,11 datasets published in 2020,B:2; C:1; D:5; E:1; X:2,2020,,yes
 YEAR_2021,11 datasets published in 2021,B:1; D:5; E:4; X:1,2021,,yes
-YEAR_2022,13 datasets published in 2022,B:2; C:3; D:3; E:4; X:1,2022,,yes
-YEAR_2023,11 datasets published in 2023,C:2; D:6; E:1; X:2,2023,,yes
+YEAR_2022,14 datasets published in 2022,B:2; C:3; D:4; E:4; X:1,2022,,yes
+YEAR_2023,12 datasets published in 2023,C:3; D:6; E:1; X:2,2023,,yes
 YEAR_2024,17 datasets published in 2024,C:2; D:11; E:1; X:3,2024,,yes
-YEAR_2025,20 datasets published in 2025,B:1; C:3; D:13; E:1; X:2,2025,,yes
-YEAR_2026,29 datasets published in 2026,B:1; C:3; D:16; E:3; X:6,2026,,yes
+YEAR_2025,21 datasets published in 2025,B:1; C:4; D:13; E:1; X:2,2025,,yes
+YEAR_2026,31 datasets published in 2026,A:1; B:1; C:4; D:16; E:3; X:6,2026,,yes

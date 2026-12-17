@@ -1,0 +1,86 @@
+{
+ "node": "df79m",
+ "dataset": "DS300_FlirtingVoiceAssistant",
+ "files": [
+  {
+   "path": "Anna1.mp4",
+   "size": 1204377,
+   "md5": "f2f70018a45a816296073965a8cbe791"
+  },
+  {
+   "path": "Anna4.mp4",
+   "size": 2003541,
+   "md5": "a2055795a3baaf66e22f2add886272d5"
+  },
+  {
+   "path": "Anna6.mp4",
+   "size": 1734460,
+   "md5": "0b9352e34493eeccaff96269b77a7eba"
+  },
+  {
+   "path": "Anna2.mp4",
+   "size": 2112955,
+   "md5": "8d922ab1307d9d6804915c0d72dc49c2"
+  },
+  {
+   "path": "Anna5.mp4",
+   "size": 1324844,
+   "md5": "74eaf555bf07f541f912da8c51a3dc4c"
+  },
+  {
+   "path": "Anna3.mp4",
+   "size": 2000208,
+   "md5": "84de68ae68734217396542bc4dc46650"
+  },
+  {
+   "path": "Ada1.mp4",
+   "size": 4118127,
+   "md5": "3f26a4addc5e14f0e40c75ecb111e80c"
+  },
+  {
+   "path": "Ada6.mp4",
+   "size": 6068620,
+   "md5": "166b4226e6f5d80773ba41cd9bdce389"
+  },
+  {
+   "path": "Ada5.mp4",
+   "size": 5047521,
+   "md5": "c1bce594dcd0f45923e6d00fbfd568f0"
+  },
+  {
+   "path": "Ada3.mp4",
+   "size": 7182049,
+   "md5": "393bc2de16200a80176879d993bf148e"
+  },
+  {
+   "path": "Ada2.mp4",
+   "size": 7364469,
+   "md5": "729f664fa6a94273b4afcb2b23245bfd"
+  },
+  {
+   "path": "Ada4.mp4",
+   "size": 5038019,
+   "md5": "72fee3a0ebbe1f946b238fcb91985126"
+  },
+  {
+   "path": "Measures_Flirtingwithorthroughmedia_Szczuka.pdf",
+   "size": 74857,
+   "md5": "98a32c239da76c45488b17bac65a1098"
+  },
+  {
+   "path": "Emample_of_stimuli_used_to_induce_sexual_arousal_dainis-graveris.jpg",
+   "size": 1442556,
+   "md5": "0a0365ce22ebaa8e854aef013c04c917"
+  },
+  {
+   "path": "Emample_of_stimuli_used_to_induce_sexual_arousal_by_dainis-graveris.jpg",
+   "size": 1233823,
+   "md5": "3846d3afe7c1a3e2588adf952fdde46a"
+  },
+  {
+   "path": "Flirtingwithorthrough_SPSSDatasheet.sav",
+   "size": 15569,
+   "md5": "5e76901d229ea4d7a7c36352a3572562"
+  }
+ ]
+}

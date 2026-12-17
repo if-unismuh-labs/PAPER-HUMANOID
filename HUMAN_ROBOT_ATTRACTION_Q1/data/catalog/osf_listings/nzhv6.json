@@ -1,0 +1,36 @@
+{
+ "node": "nzhv6",
+ "dataset": "DS207_SynchronyRomantic_Cohen",
+ "files": [
+  {
+   "path": "Codings_Cohen et al.xlsx",
+   "size": 14813,
+   "md5": "1422f416971fab5d75304d513226b867"
+  },
+  {
+   "path": "Data_dates_Cohen et al.xlsx",
+   "size": 12841,
+   "md5": "ea7c75ffa772e47a3c05164f219e2be4"
+  },
+  {
+   "path": "Data_online_Cohen et al.xlsx",
+   "size": 15470,
+   "md5": "777b31a09e33d84cbb4ca85df3dee27d"
+  },
+  {
+   "path": "Data_subjects_Cohen et al.xlsx",
+   "size": 9943,
+   "md5": "e5e9cde610bdac1a18252c117699c55f"
+  },
+  {
+   "path": "EDA_online_Cohen et al.xlsx",
+   "size": 24012,
+   "md5": "bde47ddc480a440a71d3f726178f2184"
+  },
+  {
+   "path": "analyses.R",
+   "size": 45252,
+   "md5": "ab41d032c769b274847536e44f2fc4ac"
+  }
+ ]
+}

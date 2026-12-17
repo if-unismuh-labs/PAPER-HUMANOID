@@ -1,0 +1,171 @@
+{
+ "node": "rv8xg",
+ "dataset": "DS003_TechnicallyInLove",
+ "files": [
+  {
+   "path": "R Script and Data/.RData",
+   "size": 2917960,
+   "md5": "11004c6f6bb1bbe14e54b9774f959fc1"
+  },
+  {
+   "path": "R Script and Data/Participant Data.csv",
+   "size": 321131,
+   "md5": "8d1cd5f9caa23cbbcd332d7e4a66c3c6"
+  },
+  {
+   "path": "R Script and Data/.Rhistory",
+   "size": 22844,
+   "md5": "381c2056a34718d00871d65916a4abcf"
+  },
+  {
+   "path": "R Script and Data/R Script for Replication.R",
+   "size": 34670,
+   "md5": "aa2c75ba4079e19b4ec57094fe939eab"
+  },
+  {
+   "path": "Data Output/Results_HostileSexismbyGender.csv",
+   "size": 450,
+   "md5": "e3ff719c7ea308b093a4a48934e88873"
+  },
+  {
+   "path": "Data Output/Gender by Social Dominance Orientation Output.csv",
+   "size": 445,
+   "md5": "c51383fdcc18527e1d496e70e33ddf73"
+  },
+  {
+   "path": "Data Output/Results_Gender by Hostile Sexism Output.csv",
+   "size": 442,
+   "md5": "e9d58e8c121f2e3d8ab389829c9cdc1e"
+  },
+  {
+   "path": "Data Output/Results_Hostile Sexism by Interest in Friendship with a Robot.csv",
+   "size": 617,
+   "md5": "3cf633fa97afc812d250745330bba876"
+  },
+  {
+   "path": "Data Output/Results_Gender by Sociosexual Orientation Output.csv",
+   "size": 449,
+   "md5": "e9eabac8770f7d004941fba050b153a8"
+  },
+  {
+   "path": "Data Output/Results_Hostile Sexism and Gender predicting Interest in Sex with a Robot.csv",
+   "size": 525,
+   "md5": "5763ef4103eb9d064e104dc5f7d304e8"
+  },
+  {
+   "path": "Data Output/Results_Hostile Sexism x Gender Interaction Predicting Interest in Sex with a Robot.csv",
+   "size": 608,
+   "md5": "0673f964d00b2a0b0eb32b5bf1e29b76"
+  },
+  {
+   "path": "Data Output/Results_Test of the interaction of social dominance orientation and gender on interest in friendship with a robot at higher levels on Social Dominance Orientation.csv",
+   "size": 610,
+   "md5": "0d65793fa7ab73b5847e72977f8898c9"
+  },
+  {
+   "path": "Data Output/Results_Test of the interaction using gender and social dominance orientation on interest in sex with a robot below the midpoint of social dominance orientation.csv",
+   "size": 608,
+   "md5": "141c6a295dc0c7df0c8176d845a4d913"
+  },
+  {
+   "path": "Data Output/Results_Test of the interaction of social dominance orientation and gender on interest in friendship with a robot at lower levels on Social Dominance Orientation.csv",
+   "size": 610,
+   "md5": "2341247011b5d249d3d792ff6832a568"
+  },
+  {
+   "path": "Data Output/Results_Test of the interaction using gender and social dominance orientation on interest in sex with a robot above the midpoint of social dominance orientation.csv.csv",
+   "size": 606,
+   "md5": "4a839f465f0cd5135955cd5ba2aa18a4"
+  },
+  {
+   "path": "Data Output/Results_depicting the nonsig interaction effect of sociosexual orientation and gender on interest in friendship with a robot.csv",
+   "size": 601,
+   "md5": "3e5fcd1f71be0277d60a8cec498780fd"
+  },
+  {
+   "path": "Data Output/Results_Depicting the nonsignificant interaction effect of sociosexual orientation and gender on interest in sex with a robot.csv",
+   "size": 606,
+   "md5": "5296e7f41768bcf1cdb03a4465db901b"
+  },
+  {
+   "path": "Graph and Visualizations Output/Mediation Effect with Gender predicting robosexuality mediated by hostile sexism.pptx",
+   "size": 38777,
+   "md5": "588603246bc72763796fa4406eb52da6"
+  },
+  {
+   "path": "Graph and Visualizations Output/Interaction Effect for Hostile Sexism by Friendship Interest with a Robot.png",
+   "size": 63449,
+   "md5": "51bd171c6dae9aeec8c72cd8ec1336b2"
+  },
+  {
+   "path": "Graph and Visualizations Output/Interaction Plot Examining the Relationship Between Hostile Sexism and Robosexuality.png",
+   "size": 64995,
+   "md5": "4f3bb541fe2cb2ae25e6a67a5df6d0df"
+  },
+  {
+   "path": "Graph and Visualizations Output/Alternative Graph Depicting the Main Effect of Friendship with a Robot by Hostile Sexism.png",
+   "size": 48370,
+   "md5": "c071ad17a4f81635309625f3d828a83b"
+  },
+  {
+   "path": "Graph and Visualizations Output/Main Effect of Interest in Friendship with a Robot by Hostile Sexism.png",
+   "size": 64995,
+   "md5": "4f3bb541fe2cb2ae25e6a67a5df6d0df"
+  },
+  {
+   "path": "Graph and Visualizations Output/Main Effect of Hostile Sexism by Robosexuality separated by Gender.png",
+   "size": 61253,
+   "md5": "a1ef17485589be33c0576f71a134893f"
+  },
+  {
+   "path": "Graph and Visualizations Output/Graph depicting average interest in friendship with a robot by gender.png",
+   "size": 62008,
+   "md5": "0bbff51a440e01793c4fd02cea34a092"
+  },
+  {
+   "path": "Graph and Visualizations Output/Graph examining social dominance orientation x gender relationship on interest in friendship with a robot.png",
+   "size": 65429,
+   "md5": "2d12bea52f02adb77926fecdfc4388c6"
+  },
+  {
+   "path": "Graph and Visualizations Output/Graph depicting the main effect of social dominance orientation x gender on interest in friendship with a robot.png",
+   "size": 68966,
+   "md5": "e890e825d1fce59fef54f66d889db799"
+  },
+  {
+   "path": "Graph and Visualizations Output/Graph depicting interest in sex with a robot by gender.png",
+   "size": 62847,
+   "md5": "36d4622c52895fd8af7c22d950cc987d"
+  },
+  {
+   "path": "Graph and Visualizations Output/Graph depicting interaction between gender and social dominance orientation on interest in sex with a robot.png",
+   "size": 68966,
+   "md5": "e890e825d1fce59fef54f66d889db799"
+  },
+  {
+   "path": "Graph and Visualizations Output/Graph depicting the main effect of social dominance orientation and gender on interest in sex with a robot.png",
+   "size": 67063,
+   "md5": "4855ceb9587c21af83fa44d7016b81e7"
+  },
+  {
+   "path": "Graph and Visualizations Output/Interaction around Sociosexual Orientation by Gender on Interest in Sex with a Robot.png",
+   "size": 74539,
+   "md5": "c4f312059af9863c8c402bfb10adf48d"
+  },
+  {
+   "path": "Graph and Visualizations Output/Sociosexual Orientation by Gender on Interest in Sex with a Robot main effect.png",
+   "size": 73531,
+   "md5": "09125cc3a37ec8e86028ee96d80558f4"
+  },
+  {
+   "path": "Graph and Visualizations Output/Interaction Graph examining Sociosexual Orientation by Gender on Interest in Friendship with a Robot.png",
+   "size": 66345,
+   "md5": "9a24bfde1c1f429a4cb44614442d5d80"
+  },
+  {
+   "path": "Graph and Visualizations Output/Sociosexual Orientation by Gender on Interest in Friendship with a Robot.png",
+   "size": 74539,
+   "md5": "c4f312059af9863c8c402bfb10adf48d"
+  }
+ ]
+}

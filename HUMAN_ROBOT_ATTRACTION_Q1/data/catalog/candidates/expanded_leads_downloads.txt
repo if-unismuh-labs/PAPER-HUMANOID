@@ -1,0 +1,24 @@
+[
+  {
+    "dataset_id": "DS500_Reuten2018_PupilRobotFaces",
+    "file": "Reuten2018_Data_Sheet_1.docx",
+    "path": "HUMAN_ROBOT_ATTRACTION_Q1/data/raw/DS500_Reuten2018_PupilRobotFaces/Reuten2018_Data_Sheet_1.docx",
+    "url": "https://public-pages-files-2025.frontiersin.org/articles/361668/file/Data_Sheet_1.docx/361668_supplementary-materials_datasheets_1_docx/1",
+    "size_bytes": 1785573,
+    "md5": "2ff5ca6c4547108de289d35919a33a06",
+    "sha256": "0fb5d6ad102d61330d97d32a32b64ddddfdc741bad2356e186792f7113391067",
+    "purpose": "Supplementary tables (ANOVA/post hoc) to verify whether any participant-level pupil/rating data or data-availability info is provided",
+    "result": "Aggregate statistics only; contains embedded stimulus-example figure images (not extracted or used)."
+  },
+  {
+    "dataset_id": "DS501_Destephe2015_WABIAN2R",
+    "file": "Destephe2015_Data_Sheet_1.docx",
+    "path": "HUMAN_ROBOT_ATTRACTION_Q1/data/raw/DS501_Destephe2015_WABIAN2R/Destephe2015_Data_Sheet_1.docx",
+    "url": "https://public-pages-files-2025.frontiersin.org/articles/104983/file/Data_Sheet_1.DOCX/104983_supplementary-materials_datasheets_1_docx/1",
+    "size_bytes": 43920,
+    "md5": "7a57c987934540ee04775bdbd3542e41",
+    "sha256": "de4681c91deb8f07602e7174257e5926ad0deffd4ae2d9859d18e6eaeb1fe671",
+    "purpose": "Questionnaire reproduction (attractiveness/eeriness/humanness items) and check for per-participant data",
+    "result": "Questionnaire only; no response data."
+  }
+]

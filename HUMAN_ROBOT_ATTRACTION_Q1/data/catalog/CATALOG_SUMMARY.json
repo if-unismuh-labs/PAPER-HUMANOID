@@ -1,6 +1,6 @@
 {
- "n_candidates": 134,
- "n_duplicates_removed": 10,
+ "n_candidates": 156,
+ "n_duplicates_removed": 11,
  "duplicates": [
   [
    "DS200",
@@ -41,62 +41,74 @@
   [
    "DS143",
    "DS024"
+  ],
+  [
+   "DS559",
+   "DS505"
   ]
  ],
  "tiers": {
-  "B": 9,
-  "C": 14,
-  "D": 66,
-  "E": 19,
-  "X": 26
+  "A": 1,
+  "B": 12,
+  "C": 21,
+  "D": 75,
+  "E": 20,
+  "X": 27
  },
  "access": {
-  "OPEN": 66,
-  "ON_REQUEST": 10,
-  "NOT_AVAILABLE": 43,
+  "OPEN": 68,
+  "ON_REQUEST": 12,
+  "NOT_AVAILABLE": 61,
   "REGISTRATION": 9,
   "RESTRICTED": 6
  },
  "evidence_level": {
-  "SAMPLE_INSPECTED": 21,
-  "DOCUMENTATION_READ": 46,
-  "METADATA_ONLY": 67
+  "DOCUMENTATION_READ": 61,
+  "SAMPLE_INSPECTED": 22,
+  "METADATA_ONLY": 73
  },
  "attraction_present": {
-  "yes": 37,
-  "unclear": 10,
-  "no": 87
+  "yes": 49,
+  "unclear": 14,
+  "no": 93
  },
  "paired_same_participants": {
-  "yes": 34,
-  "unclear": 60,
-  "no": 40
+  "yes": 44,
+  "unclear": 71,
+  "no": 41
  },
  "participants_by_tier_numeric": {
-  "A": 0,
-  "B": 1108,
-  "C": 2557,
-  "D": 3297,
+  "A": 96,
+  "B": 1246,
+  "C": 3599,
+  "D": 3349,
   "E": 870,
   "X": 1286
  },
- "datasets_in_window": 133,
- "inspection_quota_used_bytes": 885433117,
+ "datasets_in_window": 141,
+ "inspection_quota_used_bytes": 919687503,
  "inspection_quota_bytes": 5000000000,
  "downloads": {
-  "DOWNLOADED": 57,
-  "FAILED_curl_22": 1
+  "DOWNLOADED": 250,
+  "FAILED_curl_22": 2,
+  "DELETED_STIMULUS_IMAGES": 1,
+  "REFUSED_UNKNOWN_SIZE": 2,
+  "DELETED_IDENTIFIABLE": 1
  },
- "search_log_entries": 940,
- "n_eligible_non_X": 108,
+ "search_log_entries": 1093,
+ "n_eligible_non_X": 129,
  "tierB_by_domain": {
-  "ROBOT_DEPICTED_OR_IMAGINED": 3,
+  "ROBOT_DEPICTED_OR_IMAGINED": 5,
   "PHYSICAL_ROBOT": 2,
-  "OTHER_ARTIFICIAL_AGENT": 4
+  "OTHER_ARTIFICIAL_AGENT": 5
  },
- "robot_attraction_with_physiology_paired": [],
+ "robot_attraction_with_physiology_paired": [
+  "DS500"
+ ],
  "artificial_agent_attraction_with_physiology_paired": [
+  "DS551",
   "DS301",
-  "DS401"
+  "DS401",
+  "DS500"
  ]
 }

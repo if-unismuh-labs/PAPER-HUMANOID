@@ -65,7 +65,7 @@ def load():
     recs, logs = [], []
     for f in sorted(CAND.glob("*.json")):
         data = json.loads(f.read_text(encoding="utf-8"))
-        if f.name.endswith("_updates.txt"):
+        if f.name.endswith((".txt",)):
             continue
         if f.name.endswith("_search_log.json"):
             for e in data:
@@ -120,7 +120,7 @@ def main() -> int:
         n = as_int(r.get("n_participants_independent"))
         rows.append({
             "dataset_id": r["dataset_id"], "name": r["name"], "proposed_tier": r.get("proposed_tier", ""),
-            "tier_rationale": r.get("tier_rationale", ""), "target_agent": r.get("target_agent", ""), "repository": r.get("repository", ""),
+            "tier_rationale": r.get("tier_rationale", ""), "target_agent": r.get("target_agent", ""), "request_status": r.get("request_status", ""), "repository": r.get("repository", ""),
             "dataset_doi": r.get("dataset_doi", ""), "landing_url": r.get("landing_url", ""),
             "linked_publication_doi": r.get("linked_publication_doi", ""), "year_published": r.get("year_published", ""),
             "collection_period": r.get("collection_period", ""),
@@ -221,7 +221,9 @@ def main() -> int:
 
     def domain(t):
         t = (t or "").lower()
-        if "physical" in t:
+        if "robot" in t and any(k in t for k in ("photo", "image", "video", "illustration", "picture", "imagined", "portrait")):
+            return "ROBOT_DEPICTED_OR_IMAGINED"
+        if "physical" in t or "live robot" in t or "live interaction" in t:
             return "PHYSICAL_ROBOT"
         if "robot" in t:
             return "ROBOT_DEPICTED_OR_IMAGINED"
@@ -235,7 +237,7 @@ def main() -> int:
         fm.append({"dataset_id": r["dataset_id"], "name": r["name"], "tier": r["proposed_tier"], "target_agent": r["target_agent"],
                    "target_domain": domain(r["target_agent"]), "attraction": r["attraction_present"], "physiological": has(r["physiological"]),
                    "emotional": has(r["emotional"]), "behavioral": has(r["behavioral"]), "paired_same_participants": r["paired_same_participants"],
-                   "n_participants": r["n_participants_independent"], "access": r["access"], "evidence_level": r["evidence_level"],
+                   "n_participants": r["n_participants_independent"], "access": r["access"], "request_status": r["request_status"], "evidence_level": r["evidence_level"],
                    **{k: r[f"{k}_support"] for k in ("N01", "N02", "N03", "N04", "N05", "N06")}})
     write("DATASET_FEASIBILITY_MATRIX.csv", fm)
     summary_extra = {

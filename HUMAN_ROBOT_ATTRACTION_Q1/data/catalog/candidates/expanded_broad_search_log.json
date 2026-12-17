@@ -1,0 +1,1106 @@
+[
+ {
+  "query": "uncanny valley skin conductance attractiveness",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:40Z",
+  "n_results_screened": 25,
+  "n_kept": 1,
+  "note": "total=834 ; Cheetham 2015 -> DS556 (D)"
+ },
+ {
+  "query": "uncanny valley heart rate robot",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:40Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=424 "
+ },
+ {
+  "query": "android robot physiological response attractiveness",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:41Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=346 "
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:42Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=7645 "
+ },
+ {
+  "query": "robot physical attractiveness approach distance",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:43Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=21714 "
+ },
+ {
+  "query": "interpersonal attraction robot proxemics",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:43Z",
+  "n_results_screened": 25,
+  "n_kept": 1,
+  "note": "total=56 ; 2016 thesis on telepresence robot interpersonal attraction -> DS555"
+ },
+ {
+  "query": "Geminoid android attraction",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:55Z",
+  "n_results_screened": 18,
+  "n_kept": 0,
+  "note": "total=18 "
+ },
+ {
+  "query": "android robot interpersonal attraction physiological",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:55Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=46 "
+ },
+ {
+  "query": "McCroskey interpersonal attraction robot",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:56Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=32 "
+ },
+ {
+  "query": "social attraction robot heart rate",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:57Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=2955 "
+ },
+ {
+  "query": "robot attractiveness skin conductance",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:57Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=6845 "
+ },
+ {
+  "query": "virtual agent attractiveness gaze",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:58Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=5459 "
+ },
+ {
+  "query": "embodied conversational agent attractiveness eye gaze",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:59Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=1034 "
+ },
+ {
+  "query": "robot voice attractiveness",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:48:59Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=10422 "
+ },
+ {
+  "query": "child robot attraction",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:49:00Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=4565 "
+ },
+ {
+  "query": "uncanny valley eye tracking attractiveness",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:49:01Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=1149 "
+ },
+ {
+  "query": "uncanny valley facial electromyography",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:49:01Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=33 "
+ },
+ {
+  "query": "uncanny valley pupil",
+  "source": "OpenAlex works search filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T20:49:02Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=1043 "
+ },
+ {
+  "query": "robot face attractiveness ERP",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:46Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=4013 "
+ },
+ {
+  "query": "humanoid robot attractiveness EEG",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:47Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=762 "
+ },
+ {
+  "query": "robot attractiveness pupil dilation",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:48Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=837 "
+ },
+ {
+  "query": "sex doll physiological arousal",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:49Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=4162 "
+ },
+ {
+  "query": "sex robot eye tracking",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:49Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=17730 "
+ },
+ {
+  "query": "sexual arousal robot genital",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:50Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=769 "
+ },
+ {
+  "query": "android uncanny skin conductance",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:51Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=1025 "
+ },
+ {
+  "query": "virtual human attractiveness interpersonal distance",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:52Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=30917 "
+ },
+ {
+  "query": "agent attractiveness persuasion behavior",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:53Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": "total=27823 "
+ },
+ {
+  "query": "telepresence robot interpersonal attraction",
+  "source": "OpenAlex works search",
+  "date": "2026-12-16T20:50:54Z",
+  "n_results_screened": 25,
+  "n_kept": 1,
+  "note": "total=399 ; Blame my telepresence robot 2017 -> DS555"
+ },
+ {
+  "query": "(ABSTRACT:\"robot\" OR ABSTRACT:\"android\" OR ABSTRACT:\"humanoid\") AND (BODY:\"attractiveness\" OR BODY:\"interpersonal attraction\" OR BODY:\"social attraction\") AND (BODY:\"skin conductance\" OR BODY:\"electrodermal\" OR BODY:\"heart rate\" OR BODY:\"electromyography\" OR BODY:\"pupil\" OR BODY:\"eye tracking\" OR BODY:\"eye-tracking\")",
+  "source": "Europe PMC REST search (full-text index)",
+  "date": "2026-12-16T20:52:11Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=None HTTP Error 503:  (Europe PMC unavailable all session; NCBI PMC used as substitute)"
+ },
+ {
+  "query": "fulltext.search:attractiveness AND (\"skin conductance\" OR \"electrodermal\" OR \"heart rate\" OR \"electromyography\" OR \"pupil\") ; title_and_abstract.search:(robot OR android OR humanoid OR geminoid)",
+  "source": "OpenAlex works filter (fulltext.search)",
+  "date": "2026-12-16T20:52:35Z",
+  "n_results_screened": 100,
+  "n_kept": 0,
+  "note": "total=2027 "
+ },
+ {
+  "query": "uncanny valley attractiveness physiological [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T20:55:31Z",
+  "n_results_screened": 38,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness skin conductance [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T20:55:52Z",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "android physiological response attractiveness [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T20:56:56Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "(robot*[tiab] OR android*[tiab] OR humanoid[tiab]) AND (attractiveness[body] OR \"interpersonal attraction\"[body] OR \"social attraction\"[body]) AND (\"skin conductance\"[body] OR electrodermal[body] OR \"heart rate\"[body] OR electromyography[body] OR pupil*[body] OR \"eye tracking\"[body] OR \"eye-tracking\"[body])",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:57:16Z",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "count=3"
+ },
+ {
+  "query": "(robot[tiab] OR robots[tiab] OR android[tiab] OR androids[tiab] OR humanoid[tiab] OR \"uncanny valley\"[tiab]) AND (attractiveness OR \"interpersonal attraction\" OR \"social attraction\" OR \"physical attraction\") AND (\"skin conductance\" OR electrodermal OR \"heart rate\" OR electromyography OR pupil OR \"eye tracking\" OR \"eye-tracking\" OR \"interpersonal distance\" OR proxemics)",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:57:24Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "count=0"
+ },
+ {
+  "query": "(robot[tiab] OR android[tiab] OR humanoid[tiab] OR \"uncanny valley\"[tiab]) AND attractiveness AND (\"skin conductance\" OR \"heart rate\" OR electromyography OR pupil OR \"eye tracking\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:57:29Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "count=0"
+ },
+ {
+  "query": "(\"robot\"[tiab] OR \"robots\"[tiab] OR \"android\"[tiab] OR \"humanoid\"[tiab] OR \"uncanny valley\"[tiab]) AND (\"attractiveness\" OR \"interpersonal attraction\" OR \"social attraction\") AND (\"skin conductance\" OR \"electrodermal\" OR \"heart rate\" OR \"electromyography\" OR \"pupil\" OR \"eye tracking\" OR \"eye-tracking\" OR \"interpersonal distance\" OR \"proxemics\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:57:49Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "count=0"
+ },
+ {
+  "query": "geminoid android interaction attraction [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T20:57:59Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "(\"uncanny valley\" OR \"humanoid robot\" OR \"social robot\" OR \"android robot\" OR \"humanlike robot\" OR \"human-like robot\") AND (\"physical attractiveness\" OR \"interpersonal attraction\" OR \"social attraction\" OR \"attractiveness ratings\" OR \"rated attractiveness\" OR \"attractiveness index\") AND (\"skin conductance\" OR \"electrodermal activity\" OR \"heart rate\" OR \"facial electromyography\" OR \"pupil dilation\" OR \"pupil size\" OR \"eye tracking\" OR \"eye-tracking\" OR \"interpersonal distance\" OR \"approach distance\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:58:25Z",
+  "n_results_screened": 41,
+  "n_kept": 1,
+  "note": "count=41; Fromberger 2015 Virtual Viewing Time -> DS550 (B)"
+ },
+ {
+  "query": "(\"sex robot\" OR \"sex robots\" OR \"sex doll\" OR \"sex dolls\" OR \"love doll\") AND (\"eye tracking\" OR \"skin conductance\" OR \"heart rate\" OR \"sexual arousal\" OR \"genital\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:58:29Z",
+  "n_results_screened": 39,
+  "n_kept": 1,
+  "note": "count=39; Zakreski 2026 real vs artificial nudes -> DS553 (C)"
+ },
+ {
+  "query": "(\"virtual agent\" OR \"virtual human\" OR \"embodied agent\" OR \"virtual character\" OR \"conversational agent\") AND (\"physical attractiveness\" OR \"interpersonal attraction\" OR \"social attraction\" OR \"attractiveness ratings\") AND (\"skin conductance\" OR \"heart rate\" OR \"pupil dilation\" OR \"eye tracking\" OR \"interpersonal distance\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T20:58:33Z",
+  "n_results_screened": 28,
+  "n_kept": 0,
+  "note": "count=28"
+ },
+ {
+  "query": "robot interpersonal attraction behavior [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T20:58:39Z",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "robot social attraction McCroskey",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T20:59:42Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "\"uncanny valley\" AND (\"skin conductance\" OR \"electrodermal activity\" OR \"heart rate\" OR \"facial electromyography\" OR \"pupil dilation\" OR \"pupil size\" OR \"eye tracking\" OR \"eye movements\" OR \"interpersonal distance\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T21:00:16Z",
+  "n_results_screened": 300,
+  "n_kept": 0,
+  "note": "count=402"
+ },
+ {
+  "query": "(\"uncanny valley\" OR \"humanoid robot\" OR \"social robot\" OR \"android robot\" OR \"virtual agent\" OR \"virtual human\" OR \"virtual character\" OR \"embodied agent\" OR \"virtual characters\" OR \"humanoid robots\" OR \"social robots\") AND (\"skin conductance\" OR \"electrodermal activity\" OR \"heart rate\" OR \"facial electromyography\" OR \"pupil dilation\" OR \"pupil size\" OR \"eye tracking\" OR \"eye movements\" OR \"interpersonal distance\" OR \"viewing time\" OR \"penile plethysmography\") AND 2000:2016[pdat]",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T21:00:33Z",
+  "n_results_screened": 390,
+  "n_kept": 1,
+  "note": "count=390; Zakreski 2026 real vs artificial nudes -> DS553 (C)"
+ },
+ {
+  "query": "virtual agent physical attractiveness gaze behavior [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:00:45Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "\"Hugvie\" OR \"huggable communication medium\" OR \"Telenoid\" OR \"Geminoid\"",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T21:01:15Z",
+  "n_results_screened": 29,
+  "n_kept": 0,
+  "note": "count=29"
+ },
+ {
+  "query": "embodied conversational agent attractiveness physiological",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:01:47Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "avatar attractiveness heart rate",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:02:49Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "robot attractiveness physiological",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:02:56Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "robot attractiveness physiological",
+  "source": "Crossref works query.bibliographic until 2016-12-31",
+  "date": "2026-12-16T21:03:16Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "android attractiveness skin conductance",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:03:36Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "robot appearance approach distance proxemics attractiveness [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:03:52Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "android attractiveness skin conductance",
+  "source": "Crossref works query.bibliographic until 2016-12-31",
+  "date": "2026-12-16T21:03:56Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "uncanny valley attractiveness eye tracking",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:04:09Z",
+  "n_results_screened": 20,
+  "n_kept": 1,
+  "note": "Schwind & Jaeger 2016 book/i-com record -> DS552"
+ },
+ {
+  "query": "uncanny valley attractiveness eye tracking",
+  "source": "Crossref works query.bibliographic until 2016-12-31",
+  "date": "2026-12-16T21:04:29Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "robot interpersonal attraction proxemics",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:04:49Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "robot voice attractiveness [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:04:54Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "robot interpersonal attraction proxemics",
+  "source": "Crossref works query.bibliographic until 2016-12-31",
+  "date": "2026-12-16T21:05:10Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "robot attractiveness gaze fixation",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:05:30Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "robot attractiveness gaze fixation",
+  "source": "Crossref works query.bibliographic until 2016-12-31",
+  "date": "2026-12-16T21:05:50Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "child robot attraction [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:05:57Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "attractive robot heart rate",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:06:10Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "attractive robot heart rate",
+  "source": "Crossref works query.bibliographic until 2016-12-31",
+  "date": "2026-12-16T21:06:30Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "uncanny valley eye tracking [year=2000-2016]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:06:49Z",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "virtual agent attractiveness physiological arousal",
+  "source": "Crossref works query.bibliographic",
+  "date": "2026-12-16T21:06:50Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "title_and_abstract.search:(robot OR robots OR android OR humanoid OR geminoid) AND (attractiveness OR attraction OR attractive) AND (physiological OR \"skin conductance\" OR electrodermal OR \"heart rate\" OR gaze OR \"eye tracking\" OR proxemics OR distance OR EMG OR pupil OR EEG) ; to_publication_date:2016-12-31",
+  "source": "OpenAlex works filter (title_and_abstract.search) filter to_publication_date:2016-12-31",
+  "date": "2026-12-16T21:07:23Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=None HTTP Error 429: Too Many Requests"
+ },
+ {
+  "query": "uncanny valley AND (attractiveness OR attractive)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:33Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 "
+ },
+ {
+  "query": "robot AND attractiveness AND (eye OR gaze OR physiological OR \"skin conductance\" OR \"heart rate\")",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:37Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": "total=1 "
+ },
+ {
+  "query": "android AND attraction",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:40Z",
+  "n_results_screened": 5,
+  "n_kept": 0,
+  "note": "total=5 "
+ },
+ {
+  "query": "virtual characters AND \"sexual attractiveness\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:42Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 "
+ },
+ {
+  "query": "avatar AND attractiveness AND (gaze OR \"eye tracking\" OR distance)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:44Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 "
+ },
+ {
+  "query": "\"interpersonal attraction\" AND (robot OR agent OR avatar)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:49Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "total=0 "
+ },
+ {
+  "query": "uncanny valley electromyography",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:07:51Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "\"sex doll\" OR \"sex robot\" OR \"love doll\"",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:52Z",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": "total=3 "
+ },
+ {
+  "query": "uncanny valley AND (eye tracking OR skin conductance OR EMG OR pupil)",
+  "source": "DataCite API resource-type-id=dataset",
+  "date": "2026-12-16T21:07:54Z",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "total=2 "
+ },
+ {
+  "query": "uncanny valley skin conductance",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:08:54Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "sex robot physiological",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:09:58Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "uncanny valley attractiveness",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:03Z",
+  "n_results_screened": 3,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:04Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "robot attraction physiological",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:05Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "android robot attraction",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:06Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "virtual agent attractiveness gaze",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:07Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "interpersonal attraction robot",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:07Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "sex robot",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:09Z",
+  "n_results_screened": 25,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "uncanny valley skin conductance",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:10Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "social attraction robot",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:11Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "virtual character sexual attractiveness",
+  "source": "OSF SHARE trove index-card-search",
+  "date": "2026-12-16T21:10:12Z",
+  "n_results_screened": 1,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "sex doll arousal",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:11:00Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "robot attractiveness eye tracking",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:12:02Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "(\"Aglioti SM\"[Author] OR \"Fusaro M\"[Author] OR \"Lisi MP\"[Author]) AND (\"virtual reality\" OR \"immersive virtual\" OR \"embodied avatar\") AND (\"attractiveness\" OR \"erogenous\" OR \"erogeneity\")",
+  "source": "NCBI PMC esearch (full-text index; substitute for Europe PMC which returned HTTP 503)",
+  "date": "2026-12-16T21:12:47Z",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "count=6; Fusaro 2021 (no attractiveness item)"
+ },
+ {
+  "query": "robot attractiveness EEG",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:13:05Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "humanoid robot face attractiveness",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:13:34Z",
+  "n_results_screened": 40,
+  "n_kept": 0,
+  "note": ""
+ },
+ {
+  "query": "(ABSTRACT:\"robot\" OR ABSTRACT:\"android\" OR ABSTRACT:\"virtual agent\" OR ABSTRACT:\"avatar\") AND (\"attractiveness\") AND (\"skin conductance\" OR \"heart rate\" OR \"eye tracking\" OR \"pupil\" OR \"interpersonal distance\") AND (PUB_YEAR:[2000 TO 2016])",
+  "source": "Europe PMC REST search (full-text index)",
+  "date": "2026-12-16T21:14:09Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "hitCount=None HTTP Error 503:  (Europe PMC unavailable all session; NCBI PMC used as substitute)"
+ },
+ {
+  "query": "attractiveness robot heart rate",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:14:36Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "interpersonal attraction robot experiment",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:15:09Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "interpersonal attraction robot experiment [year=2017-2026]",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:15:38Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "android robot attractiveness",
+  "source": "Semantic Scholar graph paper/search",
+  "date": "2026-12-16T21:16:41Z",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP Error 429: "
+ },
+ {
+  "query": "\"Physiological Reactions To Uncanny Stimuli\" thesis",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "Ballion 2012 UCF thesis -> DS561 (D)"
+ },
+ {
+  "query": "\"Joint Effect of Attribution and Proxemics on Interpersonal Attraction\" telepresence robot",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS555 (C)"
+ },
+ {
+  "query": "uncanny valley skin conductance heart rate attractiveness ratings robot faces",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "PLoS One 10.1371/journal.pone.0311714 checked: Godspeed items only (no attractiveness) -> not kept"
+ },
+ {
+  "query": "Strait 2015 Too much humanness measures",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS559 (D)"
+ },
+ {
+  "query": "Siegel Breazeal Norton 2009 Persuasive robotics attractiveness",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "credibility/trust/engagement + donation; no attraction -> screened out"
+ },
+ {
+  "query": "Khan Sutcliffe Attractive agents are more persuasive",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS558 (D, attraction manipulation)"
+ },
+ {
+  "query": "Kanda 2008 Analysis of humanoid appearances measures",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "distance/delay behavior + impression factors; attraction item not verified -> screened out"
+ },
+ {
+  "query": "Ciechanowski 2019 In the shades of the uncanny valley",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 4,
+  "n_kept": 1,
+  "note": "-> DS557 (D)"
+ },
+ {
+  "query": "frontiersin.org 10.3389/fpsyg.2025.1625984 systematic review ECA UVE attractiveness (Table 1, 29 studies)",
+  "source": "web_fetch (citation chasing)",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 29,
+  "n_kept": 0,
+  "note": "review uses broad 'attractiveness' (=positive appraisal); only Schouten 2017 (DS336, X) has physiology"
+ },
+ {
+  "query": "dl.acm.org Diel et al. 2021 UV meta-analysis full text",
+  "source": "web_fetch",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP 403"
+ },
+ {
+  "query": "robot physical attractiveness eye tracking skin conductance heart rate humanoid",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "service-robot anthropomorphism SAM/physio (pleasure/arousal only) -> D, not kept"
+ },
+ {
+  "query": "virtual characters sexual attractiveness penile plethysmography eye tracking (Renaud/Trottier)",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "forensic CG characters incl. Tanner-stage child stimuli; attraction ratings not reported; sensitive -> not pursued"
+ },
+ {
+  "query": "Ho MacDorman attractiveness index robot physiological",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "index validation papers (ratings only)"
+ },
+ {
+  "query": "Diel Weigelt MacDorman 2021 meta-analysis OSF",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "no OSF data found"
+ },
+ {
+  "query": "Decoding the Uncanny Valley tracking gaze patterns ETRA 2025",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "comfort/humanness + eye tracking; no attraction -> not kept"
+ },
+ {
+  "query": "From the Uncanny Valley to Credible Presence eye-tracking 2026",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "found Schwind & Jaeger 2016 (i-com) via result -> DS552 (B)"
+ },
+ {
+  "query": "Bailenson 2003 interpersonal distance IVE likeability",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS565 (D)"
+ },
+ {
+  "query": "interpersonal attraction robot skin conductance heart rate eye tracking interpersonal distance",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "Lisi et al. 2026 Surrogate bias -> DS551 (A)"
+ },
+ {
+  "query": "Geminoid android attractiveness gaze physiological Ishiguro",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "Minato 2006 gaze study, no attraction"
+ },
+ {
+  "query": "robot attractiveness interpersonal distance approach distance",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "likability-based proxemics only"
+ },
+ {
+  "query": "essay.utwente.nl search robot attractiveness",
+  "source": "web_fetch",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP 403"
+ },
+ {
+  "query": "essay.utwente.nl thesis robot attractiveness physiology uncanny",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "Slijkhuis 2017, Koopman BSc: eeriness/likability ratings only"
+ },
+ {
+  "query": "master thesis android robot attraction physiological DiVA Bielefeld Delft Eindhoven",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "TU/e Starczewski 2020 (preference; no physio) and Seyfried Cohen (survey) -> not kept"
+ },
+ {
+  "query": "The aesthetic appeal of prosthetic limbs and the Uncanny Valley",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "prostheses, not robots -> X"
+ },
+ {
+  "query": "Niculescu 2013 Making social robots more attractive measures",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS562 (X)"
+ },
+ {
+  "query": "Building up child-robot relationship initial attraction 2011",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "Diaz-Boladeras et al.: preferences/observation, no attraction scale -> not kept"
+ },
+ {
+  "query": "Lee Peng Jin Yan 2006 AIBO social attraction",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS554 (C)"
+ },
+ {
+  "query": "J-STAGE android impression attractiveness physiological Actroid",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "Actroid-F SCR personal-space transfer (no attraction)"
+ },
+ {
+  "query": "virtual agent physical attractiveness skin conductance heart rate pupil ECA",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "Lisi 2026 (DS551); pupil-mimicry HRV (PMC7913357) has no attraction rating"
+ },
+ {
+  "query": "social attraction robot eye tracking physiological McCroskey",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "eye-contact psychophysiology (no attraction; DS134 already)"
+ },
+ {
+  "query": "robot task/physical/social attraction McCroskey behavioral measure",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "measure inventories only"
+ },
+ {
+  "query": "Mumm Mutlu 2011 human-robot proxemics measures",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 1,
+  "note": "-> DS564 (D)"
+ },
+ {
+  "query": "Walters Syrdal Koay Dautenhahn approach distance robot voice attractiveness",
+  "source": "web_search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 2,
+  "n_kept": 0,
+  "note": "approach distance only, no attraction"
+ },
+ {
+  "query": "figshare.com/s/477b07386822de1f7d36 (Lisi 2026 data)",
+  "source": "web_fetch + curl",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 0,
+  "n_kept": 0,
+  "note": "HTTP 202 empty (bot challenge); not bypassed"
+ },
+ {
+  "query": "api.figshare.com articles/search 'surrogate bias virtual agents touching embodied avatar'",
+  "source": "Figshare API search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 10,
+  "n_kept": 0,
+  "note": "no public record"
+ },
+ {
+  "query": "api.figshare.com/v2/articles/1383090",
+  "source": "Figshare API metadata",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 1,
+  "n_kept": 1,
+  "note": "Fromberger 2015 file list -> DS550"
+ },
+ {
+  "query": "Unpaywall lookups (6 DOIs)",
+  "source": "Unpaywall API",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 6,
+  "n_kept": 0,
+  "note": "OA locations for verification"
+ },
+ {
+  "query": "Crossref /works/{doi} title verification (17 DOIs)",
+  "source": "Crossref works lookup",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 17,
+  "n_kept": 0,
+  "note": "title matches recorded in work/crossref.json"
+ },
+ {
+  "query": "NCBI PMC efetch full texts: PMC4436365, PMC12917057, PMC3324473, PMC4443734, PMC5125404, PMC4502535, PMC3590815, PMC4300869, PMC4358369, PMC4484984, PMC7838160, PMC7913357, PMC13576381, PMC3654018",
+  "source": "NCBI PMC efetch full text",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 14,
+  "n_kept": 4,
+  "note": "full-text checks for attraction wording, physiology, data availability"
+ },
+ {
+  "query": "GitHub user:valentin-schwind repositories",
+  "source": "GitHub search",
+  "date": "2026-12-16 (UTC; time not recorded)",
+  "n_results_screened": 27,
+  "n_kept": 0,
+  "note": "no dataset for Schwind & Jaeger 2016"
+ }
+]
