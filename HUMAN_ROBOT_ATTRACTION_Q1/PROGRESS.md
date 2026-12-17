@@ -10,6 +10,7 @@
 | DATA-01C — Expanded search and download | **Completed** — 156 candidates; robot attraction × physiology still 0 verified in files (DS500 Reuten on request) | 2026-12-16 | Awaiting replies (DS006, DS010, DS302) and Research Lead review |
 | REF-03 — Bibliography update for dataset source articles | **Completed — CONDITIONAL_PASS (50 entries)** | 2026-12-17 | Research Lead chose 'update now' |
 | STEP 02a — Abstract and keywords draft v1 | **Draft — awaiting Research Lead review** (results/conclusion placeholders; Introduction not started) | 2026-12-17 | Pending |
+| STEP 02b — Bullet-point outline v2 with IEEE-cited references + abstract | **Draft — awaiting review** (9 pages; 50/50 references cited) | 2026-12-17 | Pending |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
