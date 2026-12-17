@@ -2,47 +2,47 @@ IEEE number,Stable ID,DOI,First cited in
 1,R30,10.1093/ct/qtaf007,I. INTRODUCTION
 2,R02,10.3390/biomimetics9090566,I. INTRODUCTION
 3,R44,10.1371/journal.pone.0249554,I. INTRODUCTION
-4,R06,10.1177/02654075241234377,I. INTRODUCTION
-5,N-P1,10.3390/mti1010003,I. INTRODUCTION
-6,R41,10.1093/cercor/bhae011,I. INTRODUCTION
-7,N-P4,10.1037/bul0000128,I. INTRODUCTION
-8,R01,10.1080/00224499.2022.2142190,I. INTRODUCTION
-9,R03,10.1007/s12369-025-01273-y,2.1 Human–Robot Attraction and Social Interaction
-10,R04,10.1002/mar.21975,2.1 Human–Robot Attraction and Social Interaction
-11,R07,10.1080/10447318.2022.2163350,2.1 Human–Robot Attraction and Social Interaction
-12,N-D300,10.3389/fpsyg.2022.719008,2.1 Human–Robot Attraction and Social Interaction
-13,N-D401,10.1057/s41599-026-06613-5,2.1 Human–Robot Attraction and Social Interaction
-14,R19,10.1093/ct/qtac020,2.1 Human–Robot Attraction and Social Interaction
-15,N-K1,10.1027/2151-2604/a000486,2.1 Human–Robot Attraction and Social Interaction
-16,N-D217,10.1016/j.cognition.2015.09.008,2.1 Human–Robot Attraction and Social Interaction
-17,N-R29,10.1145/3555812,2.1 Human–Robot Attraction and Social Interaction
-18,R08,10.1038/s41597-024-03128-z,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-19,R09,10.1126/scirobotics.aec1762,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-20,R10,10.1016/j.isci.2023.108562,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-21,R11,10.1037/emo0001601,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-22,R28,10.3389/fpsyg.2019.00693,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-23,N-D303,10.1371/journal.pone.0231539,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-24,N-D301,10.1038/s41598-025-15579-4,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-25,R32,10.1007/s12369-024-01146-w,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-26,N-A1,10.1111/psyp.14604,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-27,N-A2,10.1088/1361-6579/ac5007,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
-28,R16,10.1111/psyp.14359,2.3 Cross-Modal Response Discordance and Attraction Measurement
-29,R17,10.1037/emo0001249,2.3 Cross-Modal Response Discordance and Attraction Measurement
-30,R15,10.1016/j.cpr.2024.102382,2.3 Cross-Modal Response Discordance and Attraction Measurement
-31,N-P2,10.1007/s10508-009-9556-9,2.3 Cross-Modal Response Discordance and Attraction Measurement
-32,R42,10.1007/s12369-024-01112-6,2.3 Cross-Modal Response Discordance and Attraction Measurement
-33,R18,10.1016/j.chb.2023.108008,2.3 Cross-Modal Response Discordance and Attraction Measurement
-34,N-D550,10.1371/journal.pone.0127156,2.3 Cross-Modal Response Discordance and Attraction Measurement
-35,N-B1,10.1111/psyp.14262,2.3 Cross-Modal Response Discordance and Attraction Measurement
-36,R47,10.1515/ijb-2023-0037,2.3 Cross-Modal Response Discordance and Attraction Measurement
-37,R35,10.1145/3656580,2.4 Multimodal Explainable Learning and Research Gaps
-38,N-D1,10.1016/j.ijmedinf.2023.105026,2.4 Multimodal Explainable Learning and Research Gaps
-39,R24,10.1016/j.patter.2023.100804,2.4 Multimodal Explainable Learning and Research Gaps
-40,R36,10.1016/j.ijar.2023.109112,2.4 Multimodal Explainable Learning and Research Gaps
-41,R21,10.1177/10946705241297196,3.3 Construct Validation and Cross-Study Harmonization
-42,R46,10.1177/00131644231155804,3.3 Construct Validation and Cross-Study Harmonization
-43,R45,10.1037/met0000441,3.3 Construct Validation and Cross-Study Harmonization
-44,N-C1,10.1111/psyp.13762,3.3 Construct Validation and Cross-Study Harmonization
+4,R01,10.1080/00224499.2022.2142190,I. INTRODUCTION
+5,R06,10.1177/02654075241234377,I. INTRODUCTION
+6,R04,10.1002/mar.21975,I. INTRODUCTION
+7,R07,10.1080/10447318.2022.2163350,I. INTRODUCTION
+8,N-K1,10.1027/2151-2604/a000486,I. INTRODUCTION
+9,R03,10.1007/s12369-025-01273-y,I. INTRODUCTION
+10,N-P1,10.3390/mti1010003,I. INTRODUCTION
+11,R41,10.1093/cercor/bhae011,I. INTRODUCTION
+12,N-R29,10.1145/3555812,I. INTRODUCTION
+13,R16,10.1111/psyp.14359,I. INTRODUCTION
+14,R17,10.1037/emo0001249,I. INTRODUCTION
+15,N-P2,10.1007/s10508-009-9556-9,I. INTRODUCTION
+16,N-P4,10.1037/bul0000128,I. INTRODUCTION
+17,R09,10.1126/scirobotics.aec1762,I. INTRODUCTION
+18,R10,10.1016/j.isci.2023.108562,I. INTRODUCTION
+19,R08,10.1038/s41597-024-03128-z,I. INTRODUCTION
+20,N-C1,10.1111/psyp.13762,I. INTRODUCTION
+21,N-B1,10.1111/psyp.14262,I. INTRODUCTION
+22,R24,10.1016/j.patter.2023.100804,I. INTRODUCTION
+23,N-D300,10.3389/fpsyg.2022.719008,2.1 Human–Robot Attraction and Social Interaction
+24,N-D401,10.1057/s41599-026-06613-5,2.1 Human–Robot Attraction and Social Interaction
+25,R19,10.1093/ct/qtac020,2.1 Human–Robot Attraction and Social Interaction
+26,N-D217,10.1016/j.cognition.2015.09.008,2.1 Human–Robot Attraction and Social Interaction
+27,R11,10.1037/emo0001601,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+28,R28,10.3389/fpsyg.2019.00693,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+29,N-D303,10.1371/journal.pone.0231539,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+30,N-D301,10.1038/s41598-025-15579-4,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+31,R32,10.1007/s12369-024-01146-w,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+32,N-A1,10.1111/psyp.14604,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+33,N-A2,10.1088/1361-6579/ac5007,"2.2 Physiological, Emotional, and Behavioral Responses to Robots"
+34,R15,10.1016/j.cpr.2024.102382,2.3 Cross-Modal Response Discordance and Attraction Measurement
+35,R42,10.1007/s12369-024-01112-6,2.3 Cross-Modal Response Discordance and Attraction Measurement
+36,R18,10.1016/j.chb.2023.108008,2.3 Cross-Modal Response Discordance and Attraction Measurement
+37,N-D550,10.1371/journal.pone.0127156,2.3 Cross-Modal Response Discordance and Attraction Measurement
+38,R47,10.1515/ijb-2023-0037,2.3 Cross-Modal Response Discordance and Attraction Measurement
+39,R35,10.1145/3656580,2.4 Multimodal Explainable Learning and Research Gaps
+40,N-D1,10.1016/j.ijmedinf.2023.105026,2.4 Multimodal Explainable Learning and Research Gaps
+41,R36,10.1016/j.ijar.2023.109112,2.4 Multimodal Explainable Learning and Research Gaps
+42,R21,10.1177/10946705241297196,3.3 Construct Validation and Cross-Study Harmonization
+43,R46,10.1177/00131644231155804,3.3 Construct Validation and Cross-Study Harmonization
+44,R45,10.1037/met0000441,3.3 Construct Validation and Cross-Study Harmonization
 45,R25,10.1002/sim.10121,3.5 Multimodal Human–Robot Attraction Modelling
 46,N-P3,10.1080/02643290701290146,3.6 Uncertainty-Aware Attraction Discordance Quantification
 47,R38,10.1007/s43684-023-00060-8,3.7 Explainable Learning and Statistical Analysis

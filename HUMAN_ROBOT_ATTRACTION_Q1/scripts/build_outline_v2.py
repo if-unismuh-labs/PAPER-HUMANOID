@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Build the bullet-point manuscript outline v2 with IEEE-numbered citations.
+"""Build the MAIN manuscript file (manuscripts/03_PAPER_OUTLINE_V2.docx) with IEEE-numbered citations.
 
 Usage:
-    python scripts/build_outline_v2.py
+    python scripts/build_outline_v2.py [--force]
+
+Sections that have been drafted as prose (see PROSE below; sources in manuscripts/src/) replace their bullet points;
+all other sections remain bullet points. Citation numbers follow first appearance across the whole document.
+Edit guard: a fingerprint of the generated text is stored in the DOCX core properties. If the main file was edited
+by hand (e.g., in Word), the build stops instead of overwriting it; merge the edits into the sources first, or use --force.
 
 Inputs: manuscripts/02_ABSTRACT_KEYWORDS.md (abstract + keywords draft),
         references/final/REFERENCE_MASTER_FINAL.csv (locked bibliography, 50 entries).
@@ -201,6 +206,25 @@ OUTLINE = [
 ]
 
 CITE = re.compile(r"\{([A-Z0-9\-]+)\}")
+PROSE = {("I. INTRODUCTION", None): ROOT / "manuscripts" / "src" / "04_CHAPTER_I_INTRODUCTION.src.md"}
+
+
+def prose_paragraphs(ch, sub):
+    path = PROSE.get((ch, sub))
+    if not path or not path.exists():
+        return None
+    body = "\n".join(path.read_text(encoding="utf-8").strip().splitlines()[1:]).strip()
+    return [p.strip() for p in re.split(r"\n\s*\n", body) if p.strip()]
+
+
+def section_texts(ch, sub, items):
+    pr = prose_paragraphs(ch, sub)
+    return ("prose", pr) if pr is not None else ("bullets", items)
+
+
+def fingerprint(doc) -> str:
+    import hashlib
+    return hashlib.sha256("\n".join(p.text for p in doc.paragraphs).encode("utf-8")).hexdigest()
 
 
 def initials(given: str) -> str:
@@ -234,10 +258,21 @@ def ieee_entry(r: dict) -> str:
 
 
 def main() -> int:
+    import argparse
+    from docx import Document
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--force", action="store_true")
+    args = ap.parse_args()
+    if OUT.exists() and not args.force:
+        old = Document(str(OUT))
+        stored = (old.core_properties.comments or "").replace("gen-sha256:", "")
+        if stored and stored != fingerprint(old):
+            sys.exit("STOP: the main file was edited outside the generator. Merge the edits into the sources "
+                     "(manuscripts/src/*, scripts/build_outline_v2.py) before rebuilding, or rerun with --force.")
     refs = {r["Stable ID"]: r for r in csv.DictReader(open(ROOT / "references/final/REFERENCE_MASTER_FINAL.csv", encoding="utf-8-sig"))}
     order, problems = [], []
-    for _, _, items in OUTLINE:
-        for b in items:
+    for ch, sub, items in OUTLINE:
+        for b in section_texts(ch, sub, items)[1]:
             keys = CITE.findall(b)
             if re.search(r"(\{[A-Z0-9\-]+\}\s*){3,}", b):
                 problems.append(f"> 2 adjacent citations: {b[:60]}")
@@ -266,7 +301,7 @@ def main() -> int:
     hp = doc.sections[0].header.paragraphs[0]
     for r in hp.runs:
         r.text = ""
-    r = hp.add_run("HUMAN_ROBOT_ATTRACTION_Q1 · Manuscript outline v2 · draft, not for citation")
+    r = hp.add_run("HUMAN_ROBOT_ATTRACTION_Q1 · Main manuscript file · draft, not for citation")
     set_run_font(r, size=8, italic=True)
     p = doc.add_paragraph(style="Title")
     set_run_font(p.add_run(TITLE), size=16, bold=True)
@@ -284,10 +319,23 @@ def main() -> int:
             current = ch
         if sub:
             heading(doc, sub, 2)
-        for b in items:
-            para = doc.add_paragraph(style="List Bullet")
-            set_run_font(para.add_run(render(b)))
-            para.style.font.color.rgb = None
+        kind, texts = section_texts(ch, sub, items)
+        for b in texts:
+            if kind == "bullets":
+                para = doc.add_paragraph(style="List Bullet")
+                set_run_font(para.add_run(render(b)))
+                para.style.font.color.rgb = None
+                continue
+            for line in b.splitlines():
+                line = render(line.strip())
+                para = doc.add_paragraph(style="Normal")
+                if re.match(r"RQ\d\.", line):
+                    para.alignment = WD_ALIGN_PARAGRAPH.LEFT
+                    rq, _, rest = line.partition(" ")
+                    set_run_font(para.add_run(rq + " "), bold=True)
+                    set_run_font(para.add_run(rest))
+                else:
+                    set_run_font(para.add_run(line))
     heading(doc, "REFERENCES", 1)
     for k in order:
         para = doc.add_paragraph(style="Normal")
@@ -295,12 +343,13 @@ def main() -> int:
         para.alignment = WD_ALIGN_PARAGRAPH.LEFT
         set_run_font(para.add_run(f"[{num[k]}] {ieee_entry(refs[k])}"), size=10)
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    doc.core_properties.comments = "gen-sha256:" + fingerprint(doc)
     doc.save(OUT)
     with open(MAP, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["IEEE number", "Stable ID", "DOI", "First cited in"])
         for k in order:
-            first = next(s or ch for ch, s, items in OUTLINE for b in items if "{" + k + "}" in b)
+            first = next(s or ch for ch, s, items in OUTLINE for b in section_texts(ch, s, items)[1] if "{" + k + "}" in b)
             w.writerow([num[k], k, refs[k]["DOI"], first])
     soffice = shutil.which("soffice")
     if soffice:
@@ -308,8 +357,9 @@ def main() -> int:
                        capture_output=True, timeout=300)
     n_sub = sum(1 for _, s, _ in OUTLINE if s)
     words = len(re.findall(r"[A-Za-z0-9’'\-–]+", abstract))
+    prose = [f"{ch if not sub else sub}" for (ch, sub) in PROSE if prose_paragraphs(ch, sub)]
     print(f"Wrote {OUT.relative_to(ROOT)}: {len(order)} references cited, {n_sub} subsections, abstract {words} words, "
-          f"keywords {len(keywords.split(';'))}")
+          f"keywords {len(keywords.split(';'))}; prose sections: {prose}")
     return 0
 
 
