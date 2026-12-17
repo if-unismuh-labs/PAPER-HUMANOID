@@ -1,0 +1,21 @@
+{
+ "node": "ecta9",
+ "dataset": "DS600_Onnasch2022",
+ "files": [
+  {
+   "path": "codebook.xlsx",
+   "size": 28423,
+   "md5": "0955d792b77d1d90ae09fc807377d603"
+  },
+  {
+   "path": "questionnaire_data.xlsx",
+   "size": 111149,
+   "md5": "bf5fc98923222c3d3da45af1395a7d6c"
+  },
+  {
+   "path": "experiment_data.xlsx",
+   "size": 37967,
+   "md5": "8ac55a35767e8f82e25b685eb3df4500"
+  }
+ ]
+}

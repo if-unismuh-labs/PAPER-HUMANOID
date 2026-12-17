@@ -1,0 +1,886 @@
+{
+ "node": "6wmcq",
+ "dataset": "DS603_WillemseWykowska2019",
+ "files": [
+  {
+   "path": "Supplementary Materials/readme.md",
+   "size": 450,
+   "md5": "26ba3f26d9e3d56865f96397ddffee8c"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/readme.md",
+   "size": 587,
+   "md5": "b42a300d0dbafe1e299cfdd09ba67c28"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/Data Processing flow.docx",
+   "size": 24798,
+   "md5": "12ab417c71d725e2f1488dd74dc7c4cf"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/preBIT.m",
+   "size": 1310,
+   "md5": "8abb5809a3d0699bf6fbab012f9dab30"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/GL_iCub data processing.ipynb",
+   "size": 8645,
+   "md5": "cc4c90bb47bec78bd85d8020dae7816a"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/calculate_pp_means.py",
+   "size": 11560,
+   "md5": "1c986df9b4466bba969286a3fc592497"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/BIT.m",
+   "size": 91093,
+   "md5": "d77f2ae5f1d02c1ccb2a7fd735557920"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/GL_iCub data processing.py",
+   "size": 4285,
+   "md5": "c050420ce9df0c5fac8b597a2bdd00de"
+  },
+  {
+   "path": "Supplementary Materials/Scripts and Data/Data.tar.gz",
+   "size": 1397755077,
+   "md5": "2a3ac9427476a125a85cf609a29274c4"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/readme.md",
+   "size": 3454,
+   "md5": "f944e4cf76fb4b6daeb8a9c806caea15"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Gaze Leading Experiment/participant instructions en_it.docx",
+   "size": 14307,
+   "md5": "29f1d951698b3f366bd14e6718668d40"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Gaze Leading Experiment/glicub.tar",
+   "size": 12226560,
+   "md5": "403d789d992e127ee146d7920df0fa67"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/GodspeedJimmy/3_GSjimmy.osexp",
+   "size": 9680,
+   "md5": "7e699894f39852e06860d5d2064833ce"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/InStance_Questionnaire_ita_instructions_Jimmy.psyexp",
+   "size": 42576,
+   "md5": "879c9206326d54f8aa7979571f29b1a7"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy0.csv",
+   "size": 3929,
+   "md5": "b32fa3cfcd43ae7f04e04293fdba39c3"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy1.csv",
+   "size": 3789,
+   "md5": "bce27da60eb181195688e8ccc6808d64"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/createTrialists.py",
+   "size": 687,
+   "md5": "f4138af146a8782c1df7338d70533035"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/condFile.csv",
+   "size": 7552,
+   "md5": "26a2f3760c736c920c8e90f104ead0e9"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy3.csv",
+   "size": 3783,
+   "md5": "5eb88b0555a6340843a251945fddab7a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy2.csv",
+   "size": 3803,
+   "md5": "01644b13c8f6508fec340d73ca64a768"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy4.csv",
+   "size": 3849,
+   "md5": "4d8834688ad6c61aee93ef44532f5666"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy6.csv",
+   "size": 3881,
+   "md5": "b8990f1bc1d98109ded14df326f415df"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy5.csv",
+   "size": 3983,
+   "md5": "267692eff2945e652ff551481e199cf7"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy9.csv",
+   "size": 3703,
+   "md5": "a8f10d98c8309c3336e245383e7d1290"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy8.csv",
+   "size": 3799,
+   "md5": "ee350570c4206c8b8360526d9d66f107"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy7.csv",
+   "size": 3721,
+   "md5": "7371b760b269a75f64e65c2d114c590e"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy10.csv",
+   "size": 3853,
+   "md5": "6c2b36385745ebb12408274f6312c4b5"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy11.csv",
+   "size": 3767,
+   "md5": "f10e17cdb631af6d112c73517c0263ec"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy14.csv",
+   "size": 3875,
+   "md5": "d38a1c934ac4399278f589662a13c5d9"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy16.csv",
+   "size": 3739,
+   "md5": "f7ad8bb0db709efbc12feb88c69fd7f1"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy12.csv",
+   "size": 3861,
+   "md5": "29a0e78f92d0103f07c6ae9c22586fd9"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy13.csv",
+   "size": 3701,
+   "md5": "f16b48edb552a2b70523a293426d8c13"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy15.csv",
+   "size": 3985,
+   "md5": "5ae581e44ceaa6d1c2c76b76ff602d57"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy17.csv",
+   "size": 3859,
+   "md5": "c11e7ce5ddc83e78cfa4a6b822f8dd99"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 2.png",
+   "size": 1160295,
+   "md5": "86fa48aea90a4fc263530c470a13463a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 3.png",
+   "size": 1049410,
+   "md5": "1692aa3017b5fdddc73b139e04b3bd7a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 5.png",
+   "size": 1218753,
+   "md5": "2b25cd4d8345dd17a778acca4b76d040"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 6.png",
+   "size": 1271436,
+   "md5": "05ff6e41af380f91bcb4ecefb67c1f9e"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 7.png",
+   "size": 1122420,
+   "md5": "e18f52feabe95a13bb37e178721337d4"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 4.png",
+   "size": 1350256,
+   "md5": "05ea3d7578fc6fa54a41413afb9aaec6"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 8.png",
+   "size": 1253989,
+   "md5": "30eda309fcfddde54b54128d77786955"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 9.png",
+   "size": 1226035,
+   "md5": "5e48310434ab033dce838c40ac030280"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 10.png",
+   "size": 1137666,
+   "md5": "e009c2bff2ddb49606b2332b05bbeaee"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 11.png",
+   "size": 1207568,
+   "md5": "5bdd4714183fc96f2335060feb891f42"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 12.png",
+   "size": 1223897,
+   "md5": "5285975c7b23f2815167253b1310061d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 14.png",
+   "size": 1095414,
+   "md5": "5d0fe91c644a0e73e803ee48177696b8"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 13.png",
+   "size": 1162041,
+   "md5": "d2d139f7d149aa3d2c9b10e1ac476390"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 15.png",
+   "size": 1059657,
+   "md5": "41bf6af09039640dfe3c021c2602311f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 16.png",
+   "size": 1621821,
+   "md5": "a022d4269030c32b5bd7584682a085ba"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 21.png",
+   "size": 1208934,
+   "md5": "bebb22bb2e6ed85190d5595103f76301"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 18.png",
+   "size": 1152257,
+   "md5": "d02d67b21d6bdf86309173a180b55aec"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 17.png",
+   "size": 1234826,
+   "md5": "9681e105603085b2b9f8adf6a42c64d2"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 20.png",
+   "size": 1237803,
+   "md5": "036c361229fc29dd43fa34ae9a5e74f9"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 19.png",
+   "size": 1214821,
+   "md5": "e6396e9a5c0a6b7cd13cf48546bb8507"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 22.png",
+   "size": 1215583,
+   "md5": "b234e3c869d53db8bf79fb0cd021fa28"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 23.png",
+   "size": 1408412,
+   "md5": "8aa3ca20543e82ba3c41bcdef9f6f2ad"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 25.png",
+   "size": 1167359,
+   "md5": "f64dc4b970c4f0ad2a95c94ca091d4b3"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 24.png",
+   "size": 1097500,
+   "md5": "d0b975a5123199663d3e1ec2eb511266"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 26.png",
+   "size": 1204267,
+   "md5": "c30407fd98552c8e870ed873b813d3d4"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 27.png",
+   "size": 1275966,
+   "md5": "65d62dd4459aa357bb2e403a6a8fe21d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 28.png",
+   "size": 1191724,
+   "md5": "ed4781b2922a0b4d078e1c2714623562"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 30.png",
+   "size": 1133116,
+   "md5": "e06c9a69b2a95f5dc4edc85424ff3e1f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 29.png",
+   "size": 1141511,
+   "md5": "8e8ddff74247442cb421787b92721aae"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 31.png",
+   "size": 1174572,
+   "md5": "5bd65360eb3098dbf3dd21d7fd126a5a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 32.png",
+   "size": 1289924,
+   "md5": "3792011c0ba93e162a9d745310cee6a1"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 33.png",
+   "size": 1252381,
+   "md5": "7d9f231404101c04aff733ba385d4673"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 34.png",
+   "size": 966718,
+   "md5": "74f8bf1dfd2a063a9263ddc6f7726110"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 36.png",
+   "size": 1100009,
+   "md5": "b12a48a1fd31a7c6cd52da33fb6c004d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/slide 35.png",
+   "size": 1142074,
+   "md5": "b76724b8fd595cb291218957176c7e4f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/scenarios/Thumbs.db",
+   "size": 924672,
+   "md5": "6a0be4e631f581d96d391ea1af30283c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy18.csv",
+   "size": 3861,
+   "md5": "fabf86d97cc4b9d79a8e89fa36681a94"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy19.csv",
+   "size": 3959,
+   "md5": "43a742d2472e1d15e607184e3a47b9ac"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy20.csv",
+   "size": 3837,
+   "md5": "a0f4e91529d8bb96166b5227080c8f8c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy21.csv",
+   "size": 3687,
+   "md5": "61924d8d6690a109498519d79b1c9fdb"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy22.csv",
+   "size": 3919,
+   "md5": "dbf95e5f325800e181180b29f0ccd419"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy25.csv",
+   "size": 3719,
+   "md5": "31ef4998740a3c70d2d180457c71af21"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy26.csv",
+   "size": 3929,
+   "md5": "3ab456d88ef71cad42be089fb554bd19"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy23.csv",
+   "size": 3971,
+   "md5": "ef77996657ae450f4e8c2a0e74015018"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy24.csv",
+   "size": 3869,
+   "md5": "e39d1a587662bb031945189d442e5838"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy27.csv",
+   "size": 3873,
+   "md5": "e36ad5c55579f1169c58fe2663bfd94d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy28.csv",
+   "size": 3759,
+   "md5": "75c90237bef4b3cf7e286ab664614f45"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy31.csv",
+   "size": 3765,
+   "md5": "9b3a3e7a978e413a1bcf6592f9e841dc"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy32.csv",
+   "size": 3841,
+   "md5": "9b24d7dcb40339e7a1333d2a9b212725"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy30.csv",
+   "size": 3945,
+   "md5": "afa993c8c52544dbc7bb6722011e34b4"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy29.csv",
+   "size": 3871,
+   "md5": "69992730c7198f175d57166bdd81ad53"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy33.csv",
+   "size": 3699,
+   "md5": "56de0e9dea372ad97b8d69ee5363fe9b"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy34.csv",
+   "size": 4035,
+   "md5": "8e1efeaea59a51b1135c1183255f2b1d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy36.csv",
+   "size": 3873,
+   "md5": "70921bbc1f2dba21b879bb1a1d021eea"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy35.csv",
+   "size": 3787,
+   "md5": "1b9b4122c1b7daa5fa9761fd248c7b4e"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy37.csv",
+   "size": 3865,
+   "md5": "50293726caf79685563a2bd82fa46c98"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy38.csv",
+   "size": 3803,
+   "md5": "64217a1362d050b459f34d9bcca48153"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/IntentionalStanceJimmy/triallist_Jimmy39.csv",
+   "size": 3925,
+   "md5": "7fc809d4c7f8c5813be9f4ac6fa1142c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Jimmy/YoniCubJimmy/JimmyYoni.tar.gz",
+   "size": 15626654,
+   "md5": "da2a72ea539556dfb63ecb1cb3721e8a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/End Exp/FinalQs.docx",
+   "size": 13813,
+   "md5": "1ac94bba206d5fd085fb4df7297eac1e"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/GodspeedDylan/3_GSdylan.osexp",
+   "size": 9443,
+   "md5": "fc38d5ff75492e59dc704d298dd02beb"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/condFile.csv",
+   "size": 7552,
+   "md5": "26a2f3760c736c920c8e90f104ead0e9"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/createTrialists.py",
+   "size": 445,
+   "md5": "9481e76188b89388484a862ad67b8c49"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan1.csv",
+   "size": 3845,
+   "md5": "0f4bd6d17ce6d4f7dc5d61f88cf4f229"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/InStance_Questionnaire_ita_instructions_Dylan.psyexp",
+   "size": 41674,
+   "md5": "3eeb5dd89c04fc6725b4ce3513dc598c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan0.csv",
+   "size": 3705,
+   "md5": "f6a579c0e4c657bd0218ddb00b8ced78"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan3.csv",
+   "size": 3851,
+   "md5": "c0ac4d7f5677c523cd976047264555f6"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan2.csv",
+   "size": 3831,
+   "md5": "c962ad17abd15d86bf5f326caac4909c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan4.csv",
+   "size": 3785,
+   "md5": "a913a78134ceaeb088181e520f61aa82"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan6.csv",
+   "size": 3753,
+   "md5": "a9b59a4722f754ba4fce748a2e628ee0"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan5.csv",
+   "size": 3651,
+   "md5": "9da0cd803e83a50b53f6c1df1a3bb3ce"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan7.csv",
+   "size": 3913,
+   "md5": "e737ac9d7665eac5ea27a6152cb095bf"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan9.csv",
+   "size": 3931,
+   "md5": "fb93a10b8fa5c083598fb3f66123d75e"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan10.csv",
+   "size": 3781,
+   "md5": "c3ae1095eb5839df2f29cadf3333eb59"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan8.csv",
+   "size": 3835,
+   "md5": "c960b9ccde1a2e5101615a25c8cfe747"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan12.csv",
+   "size": 3773,
+   "md5": "556f7a5685ed6f5f2383b5ee6545e696"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan11.csv",
+   "size": 3867,
+   "md5": "3f90d6cf5f677ad543630e6bfdb52be8"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 2.png",
+   "size": 1160295,
+   "md5": "86fa48aea90a4fc263530c470a13463a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 3.png",
+   "size": 1049410,
+   "md5": "1692aa3017b5fdddc73b139e04b3bd7a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 4.png",
+   "size": 1350256,
+   "md5": "05ea3d7578fc6fa54a41413afb9aaec6"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 6.png",
+   "size": 1271436,
+   "md5": "05ff6e41af380f91bcb4ecefb67c1f9e"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 7.png",
+   "size": 1122420,
+   "md5": "e18f52feabe95a13bb37e178721337d4"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 5.png",
+   "size": 1218753,
+   "md5": "2b25cd4d8345dd17a778acca4b76d040"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 9.png",
+   "size": 1226035,
+   "md5": "5e48310434ab033dce838c40ac030280"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 8.png",
+   "size": 1253989,
+   "md5": "30eda309fcfddde54b54128d77786955"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 10.png",
+   "size": 1137666,
+   "md5": "e009c2bff2ddb49606b2332b05bbeaee"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 11.png",
+   "size": 1207568,
+   "md5": "5bdd4714183fc96f2335060feb891f42"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 12.png",
+   "size": 1223897,
+   "md5": "5285975c7b23f2815167253b1310061d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 14.png",
+   "size": 1095414,
+   "md5": "5d0fe91c644a0e73e803ee48177696b8"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 13.png",
+   "size": 1162041,
+   "md5": "d2d139f7d149aa3d2c9b10e1ac476390"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 15.png",
+   "size": 1059657,
+   "md5": "41bf6af09039640dfe3c021c2602311f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 16.png",
+   "size": 1621821,
+   "md5": "a022d4269030c32b5bd7584682a085ba"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 18.png",
+   "size": 1152257,
+   "md5": "d02d67b21d6bdf86309173a180b55aec"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 20.png",
+   "size": 1237803,
+   "md5": "036c361229fc29dd43fa34ae9a5e74f9"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 17.png",
+   "size": 1234826,
+   "md5": "9681e105603085b2b9f8adf6a42c64d2"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 19.png",
+   "size": 1214821,
+   "md5": "e6396e9a5c0a6b7cd13cf48546bb8507"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 21.png",
+   "size": 1208934,
+   "md5": "bebb22bb2e6ed85190d5595103f76301"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 22.png",
+   "size": 1215583,
+   "md5": "b234e3c869d53db8bf79fb0cd021fa28"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 23.png",
+   "size": 1408412,
+   "md5": "8aa3ca20543e82ba3c41bcdef9f6f2ad"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 24.png",
+   "size": 1097500,
+   "md5": "d0b975a5123199663d3e1ec2eb511266"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 25.png",
+   "size": 1167359,
+   "md5": "f64dc4b970c4f0ad2a95c94ca091d4b3"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 26.png",
+   "size": 1204267,
+   "md5": "c30407fd98552c8e870ed873b813d3d4"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 28.png",
+   "size": 1191724,
+   "md5": "ed4781b2922a0b4d078e1c2714623562"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 27.png",
+   "size": 1275966,
+   "md5": "65d62dd4459aa357bb2e403a6a8fe21d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 31.png",
+   "size": 1174572,
+   "md5": "5bd65360eb3098dbf3dd21d7fd126a5a"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 29.png",
+   "size": 1141511,
+   "md5": "8e8ddff74247442cb421787b92721aae"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 30.png",
+   "size": 1133116,
+   "md5": "e06c9a69b2a95f5dc4edc85424ff3e1f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 34.png",
+   "size": 966718,
+   "md5": "74f8bf1dfd2a063a9263ddc6f7726110"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 33.png",
+   "size": 1252381,
+   "md5": "7d9f231404101c04aff733ba385d4673"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 32.png",
+   "size": 1289924,
+   "md5": "3792011c0ba93e162a9d745310cee6a1"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 36.png",
+   "size": 1100009,
+   "md5": "b12a48a1fd31a7c6cd52da33fb6c004d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/slide 35.png",
+   "size": 1142074,
+   "md5": "b76724b8fd595cb291218957176c7e4f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/scenarios/Thumbs.db",
+   "size": 924672,
+   "md5": "6a0be4e631f581d96d391ea1af30283c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan13.csv",
+   "size": 3933,
+   "md5": "6056fbfd9b1d76d5ce2249e4c70f51c5"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan14.csv",
+   "size": 3759,
+   "md5": "265a086e3bf556261300d2d97cb34f6f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan15.csv",
+   "size": 3649,
+   "md5": "27af6d4e7a9700c06bb04e146a28f776"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan16.csv",
+   "size": 3895,
+   "md5": "53614adaeecff77492954883e1677fcc"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan17.csv",
+   "size": 3775,
+   "md5": "579f49ee367544b100c35c8f445052b7"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan19.csv",
+   "size": 3675,
+   "md5": "969bd0b8cda123aacc7f3876aa312c27"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan18.csv",
+   "size": 3773,
+   "md5": "2932d061118c171fec1ce2d8432a7aa7"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan20.csv",
+   "size": 3797,
+   "md5": "a4e59ad5cb37e61bfc346d358bfdda9b"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan21.csv",
+   "size": 3947,
+   "md5": "173383587d020dbcc4cf93c9630e1cca"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan22.csv",
+   "size": 3715,
+   "md5": "6cd1ebb1936968b5d45d52972d79b306"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan23.csv",
+   "size": 3663,
+   "md5": "656d7a2461fc6f83ee20cafff4a82b98"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan27.csv",
+   "size": 3761,
+   "md5": "89d4f720142158fad4b8b408c10b1bb0"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan25.csv",
+   "size": 3915,
+   "md5": "bdf5dadef829f4d7dc696c41e30e21c7"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan26.csv",
+   "size": 3705,
+   "md5": "8bcc3111114a37a32ac1576432bcf1df"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan28.csv",
+   "size": 3875,
+   "md5": "1f7461a1751c68fbe61a4fa0f0f574ad"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan24.csv",
+   "size": 3765,
+   "md5": "8be2fac67d503c4fac1ea800b005ca61"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan29.csv",
+   "size": 3763,
+   "md5": "120641b004ed37b74765879789b1c69d"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan33.csv",
+   "size": 3935,
+   "md5": "5ee5725eb42623e66f69ee8316b393c6"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan31.csv",
+   "size": 3869,
+   "md5": "8d906a893943928e12536ae343de956f"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan30.csv",
+   "size": 3689,
+   "md5": "c29b073645e0f1a8560ea3727d4548ea"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan32.csv",
+   "size": 3793,
+   "md5": "f059e685fd7646f437a3497cb36c59e3"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan34.csv",
+   "size": 3599,
+   "md5": "306e3fcf61b2aa28fcd37fb1fbf7cc3c"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan35.csv",
+   "size": 3847,
+   "md5": "c5f966168be90a306509414ea8534556"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan36.csv",
+   "size": 3761,
+   "md5": "2539017730aef5279d333fb05f18838b"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan38.csv",
+   "size": 3831,
+   "md5": "555167adb7013ea4487a4011bfbe31ea"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan37.csv",
+   "size": 3769,
+   "md5": "d2d2c90f78026b8e31c5ff908d01d602"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/IntentionalStanceDylan/triallist_Dylan39.csv",
+   "size": 3709,
+   "md5": "057e672391b0fdae82e5ed05648542c6"
+  },
+  {
+   "path": "Supplementary Materials/Stimuli/Post-Dylan/YoniCubDylan/DylanYoni.tar.gz",
+   "size": 15625950,
+   "md5": "db0766177982807ca233eb0dc3b250c6"
+  },
+  {
+   "path": "Supplementary Materials/Video/Icub_Gazeleading.mp4",
+   "size": 63966131,
+   "md5": "dc122b9777ea4c60230e75615e3d4951"
+  }
+ ]
+}

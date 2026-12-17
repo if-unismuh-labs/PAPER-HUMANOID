@@ -74,6 +74,14 @@
 - DS006/DS010/DS302 marked REQUEST_SENT — awaiting reply. Data protection: Mathur raw Qualtrics (IP/geolocation) shredded; DS206 stimulus image archives deleted.
 - Session download 34,254,386 B; cumulative 919,687,503 / 5,000,000,000 B. Report: `reports/DATASET_EXPANDED_SEARCH_AND_DOWNLOAD.md`; catalog validation 17/17.
 
+## DATA-01D log — replacement dataset search (2006–2026)
+
+- Three parallel research agents (gaze/pupil, physiology, repository sweep), executor web searches, and OSF SHARE + Zenodo API queries; 156 known candidates excluded.
+- No new Tier A/B dataset. Best new candidate DS600 Onnasch 2022 (OSF ecta9; 184 participants; 5-item attractiveness index + gaze-cueing RT) is Tier C because the files share no participant key; draft J (not sent) requests the key.
+- New Tier D/E: DS601–DS608 (liking/likeability with EEG, gaze, or heart rate; one virtual-human comparator).
+- Catalog window widened to 2006–2026; 165 candidates (A1 B12 C22 D82 E21 X27); validation 17/17.
+- Downloaded 2,143,431 B; cumulative 921,830,934 / 5,000,000,000 B. Report: `reports/DATASET_REPLACEMENT_SEARCH_REPORT.md`.
+
 ## Main manuscript file (decision 2026-12-17)
 
 - `manuscripts/03_PAPER_OUTLINE_V2.docx` (+ PDF) is the single main manuscript file: abstract, keywords, drafted chapters as prose, remaining chapters as bullet points, and one IEEE reference list numbered by first appearance.

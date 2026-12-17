@@ -24,7 +24,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CAT = ROOT / "data" / "catalog"
 CAND = CAT / "candidates"
-WINDOW = (2017, 2026)
+WINDOW = (2006, 2026)  # widened from 2017–2026 to 20 years at the Research Lead's request (DATA-01D)
 TIER_ORDER = {"A": 0, "B": 1, "C": 2, "D": 3, "E": 4, "X": 5}
 ACCESS_ORDER = {"OPEN": 0, "REGISTRATION": 1, "ON_REQUEST": 2, "RESTRICTED": 3, "NOT_AVAILABLE": 4}
 
@@ -184,12 +184,12 @@ def main() -> int:
         y = as_int(r["year_published"])
         yc.append({"dataset_id": r["dataset_id"], "name": r["name"], "proposed_tier": r["proposed_tier"],
                    "year_published": r["year_published"], "collection_period": r["collection_period"],
-                   "in_window_2017_2026": "yes" if y and WINDOW[0] <= y <= WINDOW[1] else "no" if y else "unknown"})
+                   f"in_window_{WINDOW[0]}_{WINDOW[1]}": "yes" if y and WINDOW[0] <= y <= WINDOW[1] else "no" if y else "unknown"})
     for yr in range(WINDOW[0], WINDOW[1] + 1):
         sub = [r for r in rows if as_int(r["year_published"]) == yr]
         yc.append({"dataset_id": f"YEAR_{yr}", "name": f"{len(sub)} datasets published in {yr}",
                    "proposed_tier": "; ".join(f"{k}:{v}" for k, v in sorted(Counter(r['proposed_tier'] for r in sub).items())),
-                   "year_published": yr, "collection_period": "", "in_window_2017_2026": "yes"})
+                   "year_published": yr, "collection_period": "", f"in_window_{WINDOW[0]}_{WINDOW[1]}": "yes"})
     write("DATASET_YEAR_COVERAGE.csv", yc)
 
     write("DATASET_ACCESS_LICENSE_MATRIX.csv", [{k: r[k] for k in (
@@ -264,7 +264,7 @@ def main() -> int:
         "paired_same_participants": dict(Counter(r["paired_same_participants"] for r in rows)),
         "participants_by_tier_numeric": {t: sum(as_int(r["n_participants_numeric"]) or 0 for r in rows if r["proposed_tier"] == t)
                                          for t in TIER_ORDER},
-        "datasets_in_window": sum(1 for y in yc if y["in_window_2017_2026"] == "yes" and not y["dataset_id"].startswith("YEAR_")),
+        "datasets_in_window": sum(1 for y in yc if y[f"in_window_{WINDOW[0]}_{WINDOW[1]}"] == "yes" and not y["dataset_id"].startswith("YEAR_")),
         "inspection_quota_used_bytes": used, "inspection_quota_bytes": 5_000_000_000,
         "downloads": dict(Counter(m["status"] for m in man)),
         "search_log_entries": len(log_rows), "n_eligible_non_X": len(eligible), **summary_extra,

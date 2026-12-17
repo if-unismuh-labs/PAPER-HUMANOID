@@ -45,7 +45,7 @@
   {
    "check": "Inspection quota ≤ 5,000,000,000 bytes",
    "passed": true,
-   "detail": "919,687,503"
+   "detail": "921,830,934"
   },
   {
    "check": "No checksum mismatch in manifest",
@@ -55,12 +55,12 @@
   {
    "check": "Search log non-empty",
    "passed": true,
-   "detail": "1093"
+   "detail": "1098"
   },
   {
    "check": "Candidate count target (≥ 40) met",
    "passed": true,
-   "detail": "156"
+   "detail": "165"
   },
   {
    "check": "Registry rows == access matrix rows",

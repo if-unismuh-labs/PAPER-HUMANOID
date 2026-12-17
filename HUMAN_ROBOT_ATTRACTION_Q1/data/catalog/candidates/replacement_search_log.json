@@ -1,0 +1,42 @@
+[
+ {
+  "query": "Robot attraction/attractiveness/appeal x eye tracking, gaze, pupillometry, viewing time, RT; citation chains of Szczuka & Krämer 2019, Reuten 2018, Schwind & Jäger 2016, Oh & Ju 2020 (2006–2026)",
+  "source": "Research agent (web, Crossref, OpenAlex, OSF, Zenodo, figshare)",
+  "date": "2026-12-17",
+  "n_results_screened": 25,
+  "n_kept": 2,
+  "note": "New: Perugia 2021 (DS604), Willemse 2018 (DS602); both likeability only."
+ },
+ {
+  "query": "Robot attraction x EDA/ECG/HRV/EEG/fNIRS/fMRI/EMG/hormones/genital arousal; citation chains of Li, Ju & Reeves 2017, Willemse & van Erp, Hoffmann & Krämer 2021, Strait 2015, Wei 2024 (2006–2026)",
+  "source": "Research agent (web, Crossref, OpenAlex, OSF, OpenNeuro)",
+  "date": "2026-12-17",
+  "n_results_screened": 25,
+  "n_kept": 2,
+  "note": "New: Fitzpatrick 2025 (DS601), Pérez-Arenas 2025 (DS605); liking only. Liu 2019 already in registry."
+ },
+ {
+  "query": "Repository-first sweep: OSF, Zenodo, figshare, Mendeley, Dataverse, ICPSR, PsychArchives, OpenNeuro, Kaggle, GitHub, HuggingFace — robot attractiveness/attraction/sex robot/android attractiveness/robot proxemics",
+  "source": "Research agent",
+  "date": "2026-12-17",
+  "n_results_screened": 25,
+  "n_kept": 3,
+  "note": "New: Onnasch 2022 (DS600, attractiveness index), Willemse & Wykowska 2019 (DS603); DS006 figshare still 403."
+ },
+ {
+  "query": "sex doll/sex robot viewing time, eye tracking, genital arousal or skin conductance; physical humanoid robot interpersonal/social attraction with HR/SC/EEG; android Geminoid/Erica attractiveness physiology; robot speed dating",
+  "source": "Web search (4 queries)",
+  "date": "2026-12-17",
+  "n_results_screened": 10,
+  "n_kept": 2,
+  "note": "New leads: Riddoch 2023 Pepper heart-rate synchrony (DS606), IJHCI 2026 virtual-human sexual appeal fNIRS+ET (DS607)."
+ },
+ {
+  "query": "robot attractiveness; robot attraction; sex robot; android attractiveness; robot likeability eye tracking; robot skin conductance; robot heart rate attraction; sex doll; humanoid robot EEG attractiveness; robot physical attractiveness",
+  "source": "OSF SHARE index-card API + Zenodo records API (type=dataset)",
+  "date": "2026-12-17",
+  "n_results_screened": 160,
+  "n_kept": 0,
+  "note": "All relevant hits already in registry or surveys without response measures (sex-doll ownership, consent vignettes)."
+ }
+]

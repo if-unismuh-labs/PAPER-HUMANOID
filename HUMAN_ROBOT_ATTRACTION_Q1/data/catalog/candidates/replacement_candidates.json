@@ -1,0 +1,654 @@
+[
+ {
+  "dataset_doi": "",
+  "download_files": [
+   {
+    "name": "questionnaire_data.xlsx",
+    "url": "https://osf.io/ecta9/",
+    "size_bytes": 111149,
+    "md5": ""
+   },
+   {
+    "name": "experiment_data.xlsx",
+    "url": "https://osf.io/ecta9/",
+    "size_bytes": 37967,
+    "md5": ""
+   },
+   {
+    "name": "codebook.xlsx",
+    "url": "https://osf.io/ecta9/",
+    "size_bytes": 28423,
+    "md5": ""
+   }
+  ],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "INSPECTED: 75 questionnaire columns (expectations, ATI, 19 Godspeed-type items, RoSAS, hedonic quality, mind perception, demographics); 12 RT/accuracy columns",
+  "individual": [
+   "Gender, occupation, robot experience",
+   "Affinity for technology interaction (ATI)"
+  ],
+  "raw_media_only": false,
+  "session_id": false,
+  "format": "XLSX",
+  "total_size_bytes": 177539,
+  "version": "OSF project ecta9",
+  "license": "not stated",
+  "leakage_risks": "Row-order join would be unverifiable; do not join without the authors' key.",
+  "cross_dataset_compatibility": "Attractiveness index overlaps with other revised-Godspeed studies (N06 candidate).",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS600",
+  "name": "Robot eye-design gaze cueing with revised-Godspeed attractiveness index (Onnasch et al. 2022; Sawyer robot image)",
+  "repository": "OSF",
+  "landing_url": "https://osf.io/ecta9/",
+  "linked_publication_doi": "10.3389/frobt.2022.848295",
+  "year_published": 2022,
+  "n_participants_independent": 184,
+  "n_participants_basis": "INSPECTED",
+  "n_observations": "INSPECTED: 184 questionnaire rows (8 eye-design conditions x 23) and 184 RT summary rows (same 8 x 23 cells); RT = per-participant means of valid/invalid cue trials",
+  "attraction": {
+   "present": true,
+   "types": [
+    "attractiveness",
+    "physical"
+   ],
+   "instrument": "Attractiveness index, 5 semantic differentials in German (codebook v_GOD_attr_1..5: unattraktiv–attraktiv, hässlich–schön, abstoßend–angenehm, grob–stilvoll, unordentlich–elegant), 1–5",
+   "item_level": true,
+   "construct_validity": "Aesthetic/physical attractiveness of a robot image (attractiveness index of the revised Godspeed indices); not interpersonal or romantic attraction"
+  },
+  "physiological": [],
+  "emotional": [
+   "Eeriness index (8 items)",
+   "Hedonic quality (AttrakDiff short)"
+  ],
+  "behavioral": [
+   "Gaze-cueing reaction times (valid vs invalid cues), hits/false alarms/misses"
+  ],
+  "robot": [
+   "Sawyer robot image with 4 eye designs (human eyes, arrow, crosshair, pixel) x 2 eye counts"
+  ],
+  "participant_id": false,
+  "condition_labels": true,
+  "paired_same_participants": "unclear",
+  "access": "OPEN",
+  "access_contact": "Corresponding author Linda Onnasch (contact as printed in the article)",
+  "quality_notes": "INSPECTED: questionnaire sheet has no participant identifier; the RT sheet has a hashed subject ID only in a secondary sheet. Both files contain 23 participants per condition, so pairing exists by design but rows cannot be joined reliably without a linkage key.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/ecta9/",
+   "https://doi.org/10.3389/frobt.2022.848295"
+  ],
+  "proposed_tier": "C",
+  "tier_rationale": "Attraction-specific (attractiveness index) ratings of a robot plus behavioural RT from the same 184 people by design, but no participant key links the two files; becomes Tier B only if the authors supply the linkage key.",
+  "novelty_support": {
+   "N01": "PARTIAL",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "PARTIAL",
+   "N05": "NO",
+   "N06": "PARTIAL",
+   "note": "N02/N03 need the linkage key; RT measures attentional cueing, not an attraction response"
+  },
+  "target_agent": "robot image (Sawyer)"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "CSV, MAT, RData, ZIP",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC BY 4.0",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS601",
+  "name": "Neural correlates of the uncanny valley for robots and hyper-realistic masks (Fitzpatrick et al. 2025): EEG + Godspeed ratings",
+  "repository": "OSF",
+  "landing_url": "https://osf.io/5nz2h/",
+  "linked_publication_doi": "10.1371/journal.pone.0311714",
+  "year_published": 2025,
+  "n_participants_independent": 29,
+  "n_participants_basis": "INSPECTED",
+  "n_observations": "INSPECTED: robot ratings long file 6,960 rows = 29 participants x 10 items x 24 images; EEG group files (~60–70 MB each) not downloaded",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Godspeed items incl. Dislike–Like (liking, not attraction); 10 items, 1–5",
+   "item_level": true,
+   "construct_validity": "Liking/uncanniness, not attraction"
+  },
+  "physiological": [
+   {
+    "signal": "EEG/ERP (MVPA)",
+    "sampling_rate_hz": "",
+    "device": "not checked"
+   }
+  ],
+  "emotional": [
+   "Anxious–Relaxed item"
+  ],
+  "behavioral": [],
+  "robot": [
+   "Robot, android and human face images (experiment 1)"
+  ],
+  "participant_id": true,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "access": "OPEN",
+  "access_contact": "OSF project page",
+  "quality_notes": "Ratings and EEG from the same participants; mapping of rating IDs (1–29) to EEG file IDs needs verification. Five participants excluded from EEG analysis (paper).",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://osf.io/5nz2h/",
+   "https://doi.org/10.1371/journal.pone.0311714"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "EEG + liking ratings of robot images; no attraction instrument.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "PARTIAL",
+   "N06": "NO",
+   "note": "competing-construct (liking) comparator"
+  },
+  "target_agent": "robot/android images"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [
+   {
+    "name": "GrandMeanData.xlsx",
+    "url": "https://raw.githubusercontent.com/s4hri/engagement-with-robots-that-follow-gaze/master/GrandMeanData.xlsx",
+    "size_bytes": 46772,
+    "md5": ""
+   }
+  ],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "XLSX",
+  "total_size_bytes": 46772,
+  "version": "",
+  "license": "not stated",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS602",
+  "name": "Robot faces that follow gaze (Willemse, Marchesi & Wykowska 2018): eye-movement latency, RT and Godspeed likeability (iCub images)",
+  "repository": "GitHub",
+  "landing_url": "https://github.com/s4hri/engagement-with-robots-that-follow-gaze",
+  "linked_publication_doi": "10.3389/fpsyg.2018.00070",
+  "year_published": 2018,
+  "n_participants_independent": 32,
+  "n_participants_basis": "INSPECTED",
+  "n_observations": "INSPECTED: 3 sheets x 32 participants (condition means)",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Godspeed likeability and anthropomorphism totals per robot condition",
+   "item_level": false,
+   "construct_validity": "Likeability, not attraction"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "Saccade latency (eye tracking)",
+   "Target-discrimination RT"
+  ],
+  "robot": [
+   "iCub face images: gaze-following vs disjoint"
+  ],
+  "participant_id": true,
+  "condition_labels": true,
+  "paired_same_participants": true,
+  "access": "OPEN",
+  "access_contact": "Repository README",
+  "quality_notes": "INSPECTED: participant IDs shared across sheets; file contains date of birth and test date (quasi-identifiers) — keep local only.",
+  "evidence_level": "SAMPLE_INSPECTED",
+  "evidence_urls": [
+   "https://github.com/s4hri/engagement-with-robots-that-follow-gaze",
+   "https://doi.org/10.3389/fpsyg.2018.00070"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Gaze/RT + likeability; no attraction measure.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "likeability comparator only"
+  },
+  "target_agent": "robot image (iCub)"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "TSV/processed in tar.gz",
+  "total_size_bytes": 1397755077,
+  "version": "",
+  "license": "CC BY 4.0",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "1.4 GB archive",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS603",
+  "name": "Embodied iCub gaze-following in natural interaction (Willemse & Wykowska 2019): mobile eye tracking + Godspeed likeability",
+  "repository": "OSF",
+  "landing_url": "https://osf.io/6wmcq/",
+  "linked_publication_doi": "10.1098/rstb.2018.0036",
+  "year_published": 2019,
+  "n_participants_independent": 37,
+  "n_participants_basis": "PAPER",
+  "n_observations": "PAPER/agent report: 37 recruited, 25 in paired analyses; data in one 1,397,755,077-byte tar.gz (not downloaded)",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Godspeed likeability",
+   "item_level": "unclear",
+   "construct_validity": "Likeability, not attraction"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "Mobile eye tracking; return-to-face saccade latency"
+  ],
+  "robot": [
+   "Physical iCub robot"
+  ],
+  "participant_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "access": "OPEN",
+  "access_contact": "OSF project page",
+  "quality_notes": "Not downloaded: 1.4 GB archive for a likeability-only dataset is not a good use of inspection quota.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://osf.io/6wmcq/",
+   "https://doi.org/10.1098/rstb.2018.0036"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physical robot + gaze + likeability; no attraction measure.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "likeability comparator only"
+  },
+  "target_agent": "physical robot (iCub)"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": 3,
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "not reported",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not stated",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS604",
+  "name": "Gaze as an implicit cue of uncanniness in repeated interactions with Furhat (Perugia et al. 2021)",
+  "repository": "Other",
+  "landing_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2021.645956/full",
+  "linked_publication_doi": "10.3389/frobt.2021.645956",
+  "year_published": 2021,
+  "n_participants_independent": 52,
+  "n_participants_basis": "PAPER",
+  "n_observations": "PAPER: valid gaze for 47, 46 and 41 participants in sessions 1–3",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Likability scale (items not reported)",
+   "item_level": "unclear",
+   "construct_validity": "Likability/uncanniness, not attraction"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "Wearable eye tracking during chats and a joint task",
+   "Task performance"
+  ],
+  "robot": [
+   "Physical Furhat robot, repeated sessions"
+  ],
+  "participant_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "access": "ON_REQUEST",
+  "access_contact": "Corresponding author Giulia Perugia (as printed in the article)",
+  "quality_notes": "Anonymized data stated available on request.",
+  "evidence_level": "DOCUMENTATION_READ",
+  "evidence_urls": [
+   "https://doi.org/10.3389/frobt.2021.645956"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physical robot + gaze + likability over 3 sessions; no attraction measure.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "repeated-session gaze comparator"
+  },
+  "target_agent": "physical robot (Furhat)"
+ },
+ {
+  "dataset_doi": "10.17632/7rydn8vpnd.1",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "not checked",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "CC BY 4.0 (DataCite)",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS605",
+  "name": "Robotic face processing with EEG and 1–10 liking ratings (Pérez-Arenas et al. 2025; SIMA robot faces)",
+  "repository": "Mendeley",
+  "landing_url": "https://doi.org/10.17632/7rydn8vpnd.1",
+  "linked_publication_doi": "10.3390/brainsci16010009",
+  "year_published": 2025,
+  "n_participants_independent": 46,
+  "n_participants_basis": "PAPER",
+  "n_observations": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "'1 dislike very much – 10 like very much' per face",
+   "item_level": true,
+   "construct_validity": "Liking, not attraction"
+  },
+  "physiological": [
+   {
+    "signal": "EEG/ERP",
+    "sampling_rate_hz": "",
+    "device": "not checked"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [],
+  "robot": [
+   "SIMA robot face images vs human faces"
+  ],
+  "participant_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": true,
+  "access": "OPEN",
+  "access_contact": "Mendeley Data page",
+  "quality_notes": "Dataset DOI resolves to a login-gated page; contents unverified.",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.17632/7rydn8vpnd.1",
+   "https://doi.org/10.3390/brainsci16010009"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "EEG + liking of robot faces; no attraction measure.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "liking comparator"
+  },
+  "target_agent": "robot face images (SIMA)"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not stated",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS606",
+  "name": "Cardio-visual synchrony and prosocial behaviour toward Pepper (Riddoch et al. 2023)",
+  "repository": "Other",
+  "landing_url": "https://doi.org/10.12688/openreseurope.15003.1",
+  "linked_publication_doi": "10.12688/openreseurope.15003.1",
+  "year_published": 2023,
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_observations": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Liking/positive-attitude questionnaires",
+   "item_level": "unclear",
+   "construct_validity": "Liking and prosocial attitude, not attraction"
+  },
+  "physiological": [
+   {
+    "signal": "Heart rate (wrist monitor, used to drive robot lights)",
+    "sampling_rate_hz": "",
+    "device": "wrist heart-rate monitor"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "Hesitancy to hit the robot",
+   "Gaze cueing"
+  ],
+  "robot": [
+   "Physical Pepper robot"
+  ],
+  "participant_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "Open Research Europe data-availability statement (not checked)",
+  "quality_notes": "Abstract-level evidence; heart rate was a manipulation input, not an outcome.",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.12688/openreseurope.15003.1"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Physical robot + heart rate + liking; no attraction measure.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "weak comparator"
+  },
+  "target_agent": "physical robot (Pepper)"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not stated",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS607",
+  "name": "Gendered processing of sexual appeal in advertising: AI-generated virtual humans vs real models (fNIRS + eye tracking; IJHCI 2026)",
+  "repository": "Other",
+  "landing_url": "https://doi.org/10.1080/10447318.2026.2701602",
+  "linked_publication_doi": "10.1080/10447318.2026.2701602",
+  "year_published": 2026,
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_observations": "not reported",
+  "attraction": {
+   "present": "unclear",
+   "types": [
+    "sexual"
+   ],
+   "instrument": "Sexual appeal of advertisements (wording not verified)",
+   "item_level": "unclear",
+   "construct_validity": "Advertising sexual appeal of virtual humans, not attraction to robots"
+  },
+  "physiological": [
+   {
+    "signal": "fNIRS",
+    "sampling_rate_hz": "",
+    "device": "not checked"
+   }
+  ],
+  "emotional": [],
+  "behavioral": [
+   "Eye tracking"
+  ],
+  "robot": [
+   "AI-generated virtual humans (not robots)"
+  ],
+  "participant_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "not checked",
+  "quality_notes": "Metadata only; virtual-human comparator.",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.1080/10447318.2026.2701602"
+  ],
+  "proposed_tier": "E",
+  "tier_rationale": "Virtual-human comparator with fNIRS and gaze; not robot-directed.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "comparator only if data obtainable"
+  },
+  "target_agent": "AI-generated virtual humans"
+ },
+ {
+  "dataset_doi": "",
+  "download_files": [],
+  "collection_period": "not reported",
+  "n_sessions": "1",
+  "n_features": "not reported",
+  "individual": [],
+  "raw_media_only": false,
+  "session_id": "unclear",
+  "format": "",
+  "total_size_bytes": "",
+  "version": "",
+  "license": "not stated",
+  "leakage_risks": "",
+  "cross_dataset_compatibility": "",
+  "storage_compute": "small",
+  "exclusion_reason": "",
+  "notes": "DATA-01D replacement search (2006–2026).",
+  "dataset_id": "DS608",
+  "name": "Robot gaze-timing combinations and the uncanny valley (Hsieh et al. 2026)",
+  "repository": "Other",
+  "landing_url": "https://doi.org/10.1016/j.chbr.2026.101378",
+  "linked_publication_doi": "10.1016/j.chbr.2026.101378",
+  "year_published": 2026,
+  "n_participants_independent": "not reported",
+  "n_participants_basis": "PAPER",
+  "n_observations": "not reported",
+  "attraction": {
+   "present": false,
+   "types": [],
+   "instrument": "Rating measures not verified from accessible text",
+   "item_level": "unclear",
+   "construct_validity": "unverified"
+  },
+  "physiological": [],
+  "emotional": [],
+  "behavioral": [
+   "Robot gaze timing manipulation"
+  ],
+  "robot": [
+   "Robot gaze timing"
+  ],
+  "participant_id": "unclear",
+  "condition_labels": "unclear",
+  "paired_same_participants": "unclear",
+  "access": "NOT_AVAILABLE",
+  "access_contact": "not checked",
+  "quality_notes": "Lead only; qualifying rating measure unverified.",
+  "evidence_level": "METADATA_ONLY",
+  "evidence_urls": [
+   "https://doi.org/10.1016/j.chbr.2026.101378"
+  ],
+  "proposed_tier": "D",
+  "tier_rationale": "Uncanny-valley gaze study; attraction measure unverified, treated as no attraction label.",
+  "novelty_support": {
+   "N01": "NO",
+   "N02": "NO",
+   "N03": "NO",
+   "N04": "NO",
+   "N05": "NO",
+   "N06": "NO",
+   "note": "lead only"
+  },
+  "target_agent": "robot (gaze timing)"
+ }
+]

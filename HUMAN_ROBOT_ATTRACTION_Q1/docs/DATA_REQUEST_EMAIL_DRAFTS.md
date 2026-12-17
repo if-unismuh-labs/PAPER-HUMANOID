@@ -155,4 +155,25 @@ Kind regards,
 
 ---
 
+## J. DS600 — Onnasch et al. (2022), *Front. Robot. AI* 9:848295 (10.3389/frobt.2022.848295; OSF ecta9) — DATA-01D, not sent
+
+Subject: Data request — participant key linking questionnaire and reaction-time files (Onnasch et al., 2022)
+
+Dear Prof. Onnasch,
+
+My name is Muh Khaidir Nur. I am working on a study of how self-reported attraction toward robots relates to behavioural and physiological responses. Thank you for making the data of your 2022 gaze-cueing study openly available on OSF (ecta9).
+
+In the shared files, `questionnaire_data.xlsx` (including the attractiveness index, v_GOD_attr_1–5) and `experiment_data.xlsx` (reaction times) each contain 184 participants, 23 per eye-design condition, but we could not find a participant identifier that links the two files. Would you be willing to share:
+1. a participant key (or the row correspondence) linking each questionnaire row to the matching reaction-time row;
+2. if available, trial-level reaction times with the same participant key?
+
+We would use the linked data only to relate the robot's rated attractiveness to the same participants' cueing responses, at the participant level, and we would not join your participants with those of any other study.
+
+[Common block]
+
+Kind regards,
+[Signature block]
+
+---
+
 **Not an email — browser check by the Research Lead:** DS101 (figshare 10.6084/m9.figshare.32769570, CC-BY-4.0, 284.6 MB) is open but blocked from the Codespace. Open the record and check whether any of the six social-evaluation items measures attractiveness; if one does, DS101 becomes Tier B (pupil response + attraction, 49 participants).
