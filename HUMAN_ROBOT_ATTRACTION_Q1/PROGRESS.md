@@ -11,6 +11,7 @@
 | REF-03 — Bibliography update for dataset source articles | **Completed — CONDITIONAL_PASS (50 entries)** | 2026-12-17 | Research Lead chose 'update now' |
 | STEP 02a — Abstract and keywords draft v1 | **Draft — awaiting Research Lead review** (results/conclusion placeholders; Introduction not started) | 2026-12-17 | Pending |
 | STEP 02b — Bullet-point outline v2 with IEEE-cited references + abstract | **Draft — awaiting review** (9 pages; 50/50 references cited) | 2026-12-17 | Pending |
+| STEP 02c — Chapter I Introduction draft v1 | **Draft — awaiting review** (1,239 words; 22 refs; max 1 adjacent citation) | 2026-12-17 | Approved to start by Research Lead |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log
