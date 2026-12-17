@@ -1,0 +1,142 @@
+{
+ "repo": "github",
+ "ident": "hcuve/ASAS",
+ "dataset": "DS023_ASAS",
+ "files": [
+  {
+   "path": ".DS_Store",
+   "size": 6148,
+   "md5": ""
+  },
+  {
+   "path": ".gitattributes",
+   "size": 66,
+   "md5": ""
+  },
+  {
+   "path": ".gitignore",
+   "size": 1130,
+   "md5": ""
+  },
+  {
+   "path": "FactoShyny.Rmd",
+   "size": 1232,
+   "md5": ""
+  },
+  {
+   "path": "Figures.Rmd",
+   "size": 44123,
+   "md5": ""
+  },
+  {
+   "path": "IAPS_PREPROCESSING_2021_1.Rmd",
+   "size": 88062,
+   "md5": ""
+  },
+  {
+   "path": "IAPS_PREPROCESSING_2021_1_56_357_611_616.Rmd",
+   "size": 94863,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/Experimenrt 2.Rmd",
+   "size": 119778,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/Experiment 2.Rmd",
+   "size": 71859,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/IAPS_PREPROCESSING.Rmd",
+   "size": 52669,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/IAPS_PREPROCESSING_2021.Rmd",
+   "size": 73977,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/IAPS_PREPROCESSING_GitSample.Rmd",
+   "size": 7522,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/intero_study_preprocessing.Rmd",
+   "size": 61397,
+   "md5": ""
+  },
+  {
+   "path": "Old scripts/pupil_arousal_datarmd.Rmd",
+   "size": 162136,
+   "md5": ""
+  },
+  {
+   "path": "PCA figures1.Rmd",
+   "size": 52852,
+   "md5": ""
+  },
+  {
+   "path": "Paper_Analyses_subj_obje_arousal.Rmd",
+   "size": 262495,
+   "md5": ""
+  },
+  {
+   "path": "Paper_Analyses_subj_obje_arousal1.Rmd",
+   "size": 312596,
+   "md5": ""
+  },
+  {
+   "path": "Power.Rmd",
+   "size": 3629,
+   "md5": ""
+  },
+  {
+   "path": "Questionnaires_scoring2021.Rmd",
+   "size": 29024,
+   "md5": ""
+  },
+  {
+   "path": "README.md",
+   "size": 177,
+   "md5": ""
+  },
+  {
+   "path": "Subj_Obj_Ar_Bayes_Prev.Rmd",
+   "size": 24523,
+   "md5": ""
+  },
+  {
+   "path": "Subj_Obj_Ar_Bayes_Prev1.Rmd",
+   "size": 51468,
+   "md5": ""
+  },
+  {
+   "path": "annonymise.Rmd",
+   "size": 365,
+   "md5": ""
+  },
+  {
+   "path": "anonymise.Rmd",
+   "size": 1041,
+   "md5": ""
+  },
+  {
+   "path": "data_RDS_v1.RDS",
+   "size": 384385,
+   "md5": ""
+  },
+  {
+   "path": "intero_study_preprocessing.Rmd",
+   "size": 70654,
+   "md5": ""
+  },
+  {
+   "path": "resample_data.R",
+   "size": 12695,
+   "md5": ""
+  }
+ ]
+}

@@ -56,11 +56,11 @@
   "X": 27
  },
  "access": {
-  "OPEN": 73,
+  "OPEN": 72,
   "ON_REQUEST": 13,
   "NOT_AVAILABLE": 64,
   "REGISTRATION": 9,
-  "RESTRICTED": 6
+  "RESTRICTED": 7
  },
  "evidence_level": {
   "DOCUMENTATION_READ": 63,
@@ -86,14 +86,17 @@
   "X": 1286
  },
  "datasets_in_window": 164,
- "inspection_quota_used_bytes": 921830934,
+ "inspection_quota_used_bytes": 4140382739,
  "inspection_quota_bytes": 5000000000,
  "downloads": {
-  "DOWNLOADED": 261,
-  "FAILED_curl_22": 2,
+  "DOWNLOADED": 342,
+  "FAILED_curl_22": 10,
   "DELETED_STIMULUS_IMAGES": 1,
   "REFUSED_UNKNOWN_SIZE": 2,
-  "DELETED_IDENTIFIABLE": 1
+  "DELETED_IDENTIFIABLE": 1,
+  "FAILED_curl_18": 2,
+  "DELETED_MEDIA": 1,
+  "INTERRUPTED_DISCARDED": 1
  },
  "search_log_entries": 1098,
  "n_eligible_non_X": 138,

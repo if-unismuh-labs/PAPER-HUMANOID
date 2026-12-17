@@ -183,7 +183,8 @@
    "tier_rationale": "B (verified, DATA-01B): Study 2 beta file holds, per subject (n=41), the 11-item parasocial romantic relationship (PSL) score, state anxiety and 42-channel fNIRS GLM betas for two conditions — same participants in one file. Physical attractiveness of the agent is a manipulated factor (Study 1), not a measured rating. fNIRS is derived (betas), not raw. Target is a screen-based AI virtual agent; paper read at abstract level only (publisher 406)."
   },
   "DS003": {
-   "target_agent": "generic robot (imagined)"
+   "target_agent": "generic robot (imagined)",
+   "notes": "merged duplicate DS202 (attraction_candidates.json): Total size = csv + R script + RData listed sizes (excludes output CSV/PNGs). Linked DOI verified via Crossref (2024). | DATA-01E: R workspace (.RData) added; analysis package complete on disk."
   },
   "DS020": {
    "target_agent": "generic robot (imagined)"
@@ -198,7 +199,8 @@
    "target_agent": "physical robot (live interaction)"
   },
   "DS126": {
-   "target_agent": "text chat agent"
+   "target_agent": "text chat agent",
+   "notes": "Supplement content (raw data vs materials) unverified. | DATA-01E: figshare returns HTTP 403 from the Codespace; browser download needed."
   },
   "DS400": {
    "target_agent": "robot images"
@@ -218,7 +220,8 @@
   "DS101": {
    "total_size_bytes": 284606909,
    "license": "CC-BY-4.0",
-   "tier_rationale": "D (unchanged, DATA-01B): 49 participants, pupil responses (observers) to dynamic/static pupil cues of human vs robot agents; six 7-point social-evaluation items not named in any reachable source; figshare blocked (403). Upgrade to B only if a browser check shows an explicit attractiveness item."
+   "tier_rationale": "D (unchanged, DATA-01B): 49 participants, pupil responses (observers) to dynamic/static pupil cues of human vs robot agents; six 7-point social-evaluation items not named in any reachable source; figshare blocked (403). Upgrade to B only if a browser check shows an explicit attractiveness item.",
+   "notes": "Priority for item-level check via browser (figshare blocked here). | DATA-01E: figshare API and ndownloader return HTTP 403 from the Codespace; browser download by the Research Lead needed."
   },
   "DS215": {
    "target_agent": "AI companion apps"
@@ -282,6 +285,68 @@
     "construct_validity": "Not paired — different participants"
    },
    "paired_same_participants": false
+  },
+  "DS004": {
+   "notes": "DATA-01E: post-print added; subjective XLSX readable with calamine engine."
+  },
+  "DS023": {
+   "notes": "DATA-01E: GitHub repository (24 analysis files, 1,983,522 B) downloaded."
+  },
+  "DS100": {
+   "notes": "Strong comparator for N02 prototyping (self-report rapport/trust vs fNIRS/oxytocin/gaze). | merged duplicate DS018 (seeds_candidates.json): | DATA-01E: full archive Dataset-Multimodal-HRI.zip (323,510,795 B) downloaded, MD5 match (resumed after a dropped connection)."
+  },
+  "DS107": {
+   "notes": "Mirror on figshare 10.6084/m9.figshare.35157043. | DATA-01E: data file (136,058 B) downloaded."
+  },
+  "DS109": {
+   "notes": "Manuscript in preparation; README downloaded (1,628 B). | DATA-01E: analysis files downloaded (1,040,856 B); 75 robot video/stimulus files skipped (raw media)."
+  },
+  "DS110": {
+   "notes": "Study 1 (online) and Study 2 (lab EMG) are different samples. | DATA-01E: 11 analysis files downloaded (3,248,619 B); stimulus files skipped."
+  },
+  "DS111": {
+   "notes": "Read-me downloaded (2,240 B). | DATA-01E: 8 data files downloaded (19,146,910 B)."
+  },
+  "DS114": {
+   "notes": "Teleoperation (not social) HRI; check overlap of participants across experiments before pooling. | DATA-01E: PhysioHRC_1.0.zip (45,732,484 B) downloaded, MD5 match."
+  },
+  "DS116": {
+   "notes": "DATA-01E: Mendeley file links return HTTP 403 from the Codespace (bot protection); 2 files (142,528 B) need a browser download."
+  },
+  "DS119": {
+   "notes": "DATA-01E: data file (53,227 B) downloaded."
+  },
+  "DS121": {
+   "notes": "DATA-01E: EEG_data_RETRO.zip (148,543,036 B) downloaded, MD5 match (resumed)."
+  },
+  "DS129": {
+   "notes": "DATA-01E: 3 data files (23,936 B) downloaded."
+  },
+  "DS131": {
+   "notes": "DATA-01E: dataset.zip (724,171,812 B; 578 CSV, 1.96 GB extracted) downloaded, MD5 match; not extracted."
+  },
+  "DS135": {
+   "notes": "DATA-01E: data file (389,926 B) downloaded."
+  },
+  "DS209": {
+   "notes": "Mendeley sha256: Eyetracking.sav fede69a0...; Mousetracking.sav 3a897d7a...; long format 8129837b... Linked DOI verified via Crossref (2019). | DATA-01E: Mendeley file links return HTTP 403 from the Codespace; 3 SAV files (1,166,160 B) need a browser download."
+  },
+  "DS210": {
+   "notes": "Linked DOI verified via Crossref (2021). | DATA-01E: manuscript, supplement, code and README downloaded over IPv4. Raw data (274,709,415 B) and processed data (7,887,717 B) are RESTRICTED on DataverseNL (HTTP 403) and require a data-access request; task archive (audio stimuli) deleted under the no-media rule.",
+   "access": "RESTRICTED",
+   "access_contact": "DataverseNL access request on the dataset page (doi:10.34894/RFUGGD); corresponding author M. E. Kret (as printed in the article)"
+  },
+  "DS220": {
+   "notes": "Related earlier paper Roth et al. 2022 (10.1037/ebs0000265). | DATA-01E: Data.7z (single XLSX), ReadMe and scripts downloaded over IPv4."
+  },
+  "DS601": {
+   "notes": "DATA-01D replacement search (2006–2026). | DATA-01E: remaining analysis files incl. EEG group files and MVPA archives downloaded (264,469,476 B); stimulus images skipped."
+  },
+  "DS603": {
+   "notes": "DATA-01D replacement search (2006–2026). | DATA-01E: Data.tar.gz (1,397,755,077 B; 2,155 files, 5.08 GB extracted) and scripts downloaded, MD5 match; not extracted."
+  },
+  "DS015": {
+   "notes": "DATA-01E: single 1,978,236,754 B RAR archive exceeds the remaining inspection quota; not downloaded."
   }
  }
 }

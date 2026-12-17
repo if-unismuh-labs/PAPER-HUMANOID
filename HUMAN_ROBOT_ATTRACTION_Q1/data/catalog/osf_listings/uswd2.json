@@ -1,0 +1,31 @@
+{
+ "node": "uswd2",
+ "dataset": "DS004_RobotTrustDynamics",
+ "files": [
+  {
+   "path": "data/experiment 1/subjective_data.xlsx",
+   "size": 27499,
+   "md5": "8b4fd8732de0da9e6886a563b770f13d"
+  },
+  {
+   "path": "data/experiment 1/objective_data.xlsx",
+   "size": 64669,
+   "md5": "5e2a035882c4ce065c37c58a8949a12c"
+  },
+  {
+   "path": "data/experiment 2/objective_data.xlsx",
+   "size": 38678,
+   "md5": "311a9cac8bf7c924ed64fd9d78ce2f32"
+  },
+  {
+   "path": "data/experiment 2/subjective_data.xlsx",
+   "size": 22078,
+   "md5": "4a4d331ad368b9b463f363604a32ddef"
+  },
+  {
+   "path": "Robot_Trust_Dynamics_PostPrint.pdf",
+   "size": 978080,
+   "md5": "4678b37db134d5b5c978ebdeea2e467e"
+  }
+ ]
+}

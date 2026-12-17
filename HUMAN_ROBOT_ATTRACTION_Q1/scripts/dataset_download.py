@@ -138,7 +138,7 @@ def main() -> int:
             print("REFUSED: would leave < 20 % free disk")
             return 4
         dest_dir.mkdir(parents=True, exist_ok=True)
-        r = subprocess.run(["curl", "-sSL", "-f", "-C", "-", "-A", UA, "--retry", "3", "--max-time", "3600",
+        r = subprocess.run(["curl", "-4", "-sSL", "-f", "-C", "-", "-A", UA, "--retry", "3", "--max-time", "3600",
                             "-o", str(dest), a.url], capture_output=True, text=True)
         after = dest.stat().st_size if dest.exists() else 0
         transferred = max(0, after - have)

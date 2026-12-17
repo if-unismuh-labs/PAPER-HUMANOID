@@ -1,0 +1,21 @@
+{
+ "node": "q6jt7",
+ "dataset": "DS208_FaceAttractivenessGaze_OSF",
+ "files": [
+  {
+   "path": "Figure 1.png",
+   "size": 284564,
+   "md5": "d1ac317f2c7352ac19120fe09e1f06b2"
+  },
+  {
+   "path": "Supplementary Material.xlsx",
+   "size": 149367,
+   "md5": "836bfc595a730a645c43f23565af293d"
+  },
+  {
+   "path": "jamovi files and data.zip",
+   "size": 1603522,
+   "md5": "4ce4ec1f505816d33179820c4a9ccaa7"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "17121106",
+ "dataset": "DS131_PepperCafeteriaImplicit",
+ "files": [
+  {
+   "path": "dataset.zip",
+   "size": 724171812,
+   "md5": "3dda36f542697e6a298c0566e67e6f37"
+  }
+ ]
+}

@@ -14,19 +14,18 @@
   "failed": []
  },
  "DS003_TechnicallyInLove": {
-  "files": 12,
-  "bytes": 361154,
-  "opened_ok": 12,
+  "files": 13,
+  "bytes": 3279114,
+  "opened_ok": 13,
   "open_failed": 0,
   "failed": []
  },
  "DS004_RobotTrustDynamics": {
-  "files": 4,
-  "bytes": 152924,
-  "opened_ok": 4,
+  "files": 5,
+  "bytes": 1131004,
+  "opened_ok": 5,
   "open_failed": 0,
-  "failed": [],
-  "note": "xlsx readable with calamine engine (invalid workbook sheet spec for openpyxl)"
+  "failed": []
  },
  "DS005_RobotTouchPersuasion": {
   "files": 2,
@@ -70,6 +69,20 @@
   "open_failed": 0,
   "failed": []
  },
+ "DS023_ASAS": {
+  "files": 24,
+  "bytes": 1983522,
+  "opened_ok": 24,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS100_MultiLevelBrainHormoneHRI": {
+  "files": 1,
+  "bytes": 323510795,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
  "DS103_LonelyHumanLikeness": {
   "files": 1,
   "bytes": 323257,
@@ -84,16 +97,79 @@
   "open_failed": 0,
   "failed": []
  },
- "DS109_AnchoredAppearanceEMG": {
+ "DS107_WheeledHumanoidKanseiEEG": {
   "files": 1,
-  "bytes": 1628,
+  "bytes": 136058,
   "opened_ok": 1,
   "open_failed": 0,
   "failed": []
  },
+ "DS109_AnchoredAppearanceEMG": {
+  "files": 3,
+  "bytes": 1042484,
+  "opened_ok": 3,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS110_HumanlikenessRobotsEMG": {
+  "files": 11,
+  "bytes": 3248619,
+  "opened_ok": 11,
+  "open_failed": 0,
+  "failed": []
+ },
  "DS111_UVEyeTrackingFaces": {
+  "files": 9,
+  "bytes": 19149150,
+  "opened_ok": 9,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS114_PhysioHRC": {
   "files": 1,
-  "bytes": 2240,
+  "bytes": 45732484,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS116_RobotKinematicsUX": {
+  "files": 0,
+  "bytes": 0,
+  "opened_ok": 0,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS119_HumanVsRobotAssistanceLoad": {
+  "files": 1,
+  "bytes": 53227,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS121_EEGTrustSocialRobots": {
+  "files": 1,
+  "bytes": 148543036,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS129_PE-HRI": {
+  "files": 3,
+  "bytes": 23936,
+  "opened_ok": 3,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS131_PepperCafeteriaImplicit": {
+  "files": 1,
+  "bytes": 724171812,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS135_TerritorialIntrusivenessMR": {
+  "files": 1,
+  "bytes": 389926,
   "opened_ok": 1,
   "open_failed": 0,
   "failed": []
@@ -125,7 +201,7 @@
   "opened_ok": 1235,
   "open_failed": 0,
   "failed": [],
-  "note": "112 Empatica tags.csv are empty (0 bytes; no event-button presses) \u2014 valid by design"
+  "note": "113 zero-byte Empatica tags.csv files (no event markers) counted as openable"
  },
  "DS204_LonelyYoungAdultsHumanLikeness": {
   "files": 2,
@@ -169,10 +245,24 @@
   "open_failed": 0,
   "failed": []
  },
+ "DS210_PhysioSynchronyBlindDate": {
+  "files": 4,
+  "bytes": 2134744,
+  "opened_ok": 4,
+  "open_failed": 0,
+  "failed": []
+ },
  "DS217_MathurReichling2016": {
   "files": 51,
   "bytes": 3106264,
   "opened_ok": 51,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS220_FaceAttractivenessReplication": {
+  "files": 3,
+  "bytes": 6389496,
+  "opened_ok": 3,
   "open_failed": 0,
   "failed": []
  },
@@ -229,6 +319,34 @@
   "files": 4,
   "bytes": 497244,
   "opened_ok": 4,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS600_Onnasch2022": {
+  "files": 3,
+  "bytes": 177539,
+  "opened_ok": 3,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS601_Fitzpatrick2025": {
+  "files": 12,
+  "bytes": 266164445,
+  "opened_ok": 12,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS602_Willemse2018": {
+  "files": 1,
+  "bytes": 46772,
+  "opened_ok": 1,
+  "open_failed": 0,
+  "failed": []
+ },
+ "DS603_WillemseWykowska2019": {
+  "files": 9,
+  "bytes": 1397897805,
+  "opened_ok": 9,
   "open_failed": 0,
   "failed": []
  }

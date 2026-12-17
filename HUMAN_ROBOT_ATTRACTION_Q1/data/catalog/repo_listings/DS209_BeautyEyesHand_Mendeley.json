@@ -1,0 +1,22 @@
+{
+ "repo": "mendeley",
+ "ident": "3hc25tg9pp:1",
+ "dataset": "DS209_BeautyEyesHand_Mendeley",
+ "files": [
+  {
+   "path": "eye tracking_long format.sav",
+   "size": 72193,
+   "md5": ""
+  },
+  {
+   "path": "Eyetracking.sav",
+   "size": 303698,
+   "md5": ""
+  },
+  {
+   "path": "Mousetracking.sav",
+   "size": 790269,
+   "md5": ""
+  }
+ ]
+}

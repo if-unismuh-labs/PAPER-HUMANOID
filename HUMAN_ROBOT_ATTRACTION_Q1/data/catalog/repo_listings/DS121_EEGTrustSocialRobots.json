@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "12754929",
+ "dataset": "DS121_EEGTrustSocialRobots",
+ "files": [
+  {
+   "path": "EEG data_RETRO.zip",
+   "size": 148543036,
+   "md5": "239a8c0756792c32810d56a46140c876"
+  }
+ ]
+}

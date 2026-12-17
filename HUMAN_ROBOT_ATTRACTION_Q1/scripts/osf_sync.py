@@ -74,7 +74,7 @@ def main() -> int:
         {k: f[k] for k in ("path", "size", "md5")} for f in files]}, indent=1, ensure_ascii=False), encoding="utf-8")
     local = ROOT / "data" / "raw" / a.dataset
     for f in files:
-        ext = Path(f["path"]).suffix.lower()
+        ext = Path(f["path"]).suffix.lower() or Path(f["path"]).name.lower()
         name = f["path"].replace("/", "__").replace(" ", "_")
         keep = ext in KEEP and not any(h in f["path"].lower() for h in SKIP_HINT)
         have = [p for p in local.glob("*") if p.stat().st_size == f["size"]] if local.exists() else []

@@ -1,0 +1,66 @@
+{
+ "node": "eqx7w",
+ "dataset": "DS111_UVEyeTrackingFaces",
+ "files": [
+  {
+   "path": "Statistical analysis/Stats1_Categorization.omv",
+   "size": 74673,
+   "md5": "65bada1bf2f5556c661ede5e7d7ca23d"
+  },
+  {
+   "path": "Statistical analysis/Stats2_ ResponseTime.omv",
+   "size": 78892,
+   "md5": "258c53e2630cd4b0ec8f2024b23cd255"
+  },
+  {
+   "path": "Statistical analysis/Stats3_ROIs.omv",
+   "size": 125840,
+   "md5": "24c0d52a46cf8f6874969599292755cf"
+  },
+  {
+   "path": "Supplemental Material/Supplemental Material 2.pdf",
+   "size": 3103367,
+   "md5": "f9e324e23e77bcfc68af7412c7ce0573"
+  },
+  {
+   "path": "Supplemental Material/Supplemental Material 1.pdf",
+   "size": 36951,
+   "md5": "232643c79394130e0b3bb5145a386498"
+  },
+  {
+   "path": "Raw and processed data/Raw valid datafIles.zip",
+   "size": 14661329,
+   "md5": "de5b94e5ab418f3f36336927b76cef1f"
+  },
+  {
+   "path": "Raw and processed data/DataFiles read-me.txt",
+   "size": 2240,
+   "md5": "6d8ca667d74f3f29fcb078700e10d0b7"
+  },
+  {
+   "path": "Raw and processed data/UncannyValley_StatsReady.xlsx",
+   "size": 170341,
+   "md5": "7ba0bf34cc8148c74e908f09e617770e"
+  },
+  {
+   "path": "Raw and processed data/UncannyValley_ParticipantsData.xlsx",
+   "size": 895517,
+   "md5": "dd806d4408411da98c5059e3b2548b82"
+  },
+  {
+   "path": "Stimuli set/Practice set.zip",
+   "size": 1289137,
+   "md5": "774e77496bfd5f2d7467afc5ec7a7640"
+  },
+  {
+   "path": "Stimuli set/Experimental set.zip",
+   "size": 6232432,
+   "md5": "ccb051b8bf0628cb82d4b4c69102e522"
+  },
+  {
+   "path": "Stimuli set/Stimuli set read-me.txt",
+   "size": 1451,
+   "md5": "4b5dc54b68fd89237869c87788bc74a6"
+  }
+ ]
+}

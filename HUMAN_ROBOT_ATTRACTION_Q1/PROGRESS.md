@@ -82,6 +82,14 @@
 - Catalog window widened to 2006–2026; 165 candidates (A1 B12 C22 D82 E21 X27); validation 17/17.
 - Downloaded 2,143,431 B; cumulative 921,830,934 / 5,000,000,000 B. Report: `reports/DATASET_REPLACEMENT_SEARCH_REPORT.md`.
 
+## DATA-01E log — bulk download of verified open datasets
+
+- 18 open, verified datasets downloaded or completed (DS003, DS004, DS023, DS100, DS107, DS109, DS110, DS111, DS114, DS119, DS121, DS129, DS131, DS135, DS210 partial, DS220, DS601, DS603); all repository checksums MATCH.
+- Blocked, not circumvented: Figshare (DS101, DS126, DS551) and Mendeley Data (DS116, DS209) return 403 from the Codespace; DS210 raw/processed data are RESTRICTED on DataverseNL. Over-quota: DS015 and the multi-GB Tier D sets.
+- New `scripts/repo_sync.py` (Zenodo/Figshare/Dataverse/Mendeley/GitHub); downloader forced to IPv4; DS210 audio task archive deleted under the no-media rule.
+- Raw inventory: 50 datasets, 2,335 files, 6,465,671,419 B on disk, all openable; catalog validation 17/17.
+- Session transfer 3,218,551,805 B; cumulative 4,140,382,739 / 5,000,000,000 B. Report: `reports/DATASET_BULK_DOWNLOAD_REPORT.md`.
+
 ## Main manuscript file (decision 2026-12-17)
 
 - `manuscripts/03_PAPER_OUTLINE_V2.docx` (+ PDF) is the single main manuscript file: abstract, keywords, drafted chapters as prose, remaining chapters as bullet points, and one IEEE reference list numbered by first appearance.

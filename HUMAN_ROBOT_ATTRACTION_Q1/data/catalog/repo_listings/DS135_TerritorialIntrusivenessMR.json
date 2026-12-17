@@ -1,0 +1,12 @@
+{
+ "repo": "dataverse",
+ "ident": "dataverse.harvard.edu|doi:10.7910/DVN/QJDINE",
+ "dataset": "DS135_TerritorialIntrusivenessMR",
+ "files": [
+  {
+   "path": "date1.xlsx",
+   "size": 389926,
+   "md5": "1831d2ebe8ed02d697d40ee48d3bce2c"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "repo": "dataverse",
+ "ident": "dataverse.nl|doi:10.34894/RFUGGD",
+ "dataset": "DS210_PhysioSynchronyBlindDate",
+ "files": [
+  {
+   "path": "1.Manuscript_NATHUMBEHAV-200610996A.docx",
+   "size": 134993,
+   "md5": ""
+  },
+  {
+   "path": "1.Supplementary_Materials_FINAL_NATHUMBEHAV-200610996A.docx",
+   "size": 1942489,
+   "md5": ""
+  },
+  {
+   "path": "2.Task.7z",
+   "size": 87284014,
+   "md5": ""
+  },
+  {
+   "path": "3.Raw data.7z",
+   "size": 274709415,
+   "md5": ""
+  },
+  {
+   "path": "4.Computer Code.7z",
+   "size": 31666,
+   "md5": ""
+  },
+  {
+   "path": "5.Processed data.7z",
+   "size": 7887717,
+   "md5": ""
+  },
+  {
+   "path": "6.README.docx",
+   "size": 25596,
+   "md5": ""
+  },
+  {
+   "path": "7.Ethical_ApplicationformCEP_MEKret.docx",
+   "size": 286916,
+   "md5": ""
+  }
+ ]
+}

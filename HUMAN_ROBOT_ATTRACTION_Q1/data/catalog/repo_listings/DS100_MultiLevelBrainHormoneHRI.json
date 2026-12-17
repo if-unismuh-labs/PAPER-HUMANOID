@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "20942415",
+ "dataset": "DS100_MultiLevelBrainHormoneHRI",
+ "files": [
+  {
+   "path": "Dataset-Multimodal-HRI.zip",
+   "size": 323510795,
+   "md5": "f1299b7759c686df0f02c1f8051fcafb"
+  }
+ ]
+}

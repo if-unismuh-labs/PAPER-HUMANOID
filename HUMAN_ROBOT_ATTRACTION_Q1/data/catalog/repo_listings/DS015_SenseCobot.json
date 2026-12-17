@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "10124005",
+ "dataset": "DS015_SenseCobot",
+ "files": [
+  {
+   "path": "SenseCobot.rar",
+   "size": 1978236754,
+   "md5": "35aa48798ea9a29c86e9bbcc2b579bd9"
+  }
+ ]
+}

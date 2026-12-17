@@ -1,0 +1,22 @@
+{
+ "repo": "dataverse",
+ "ident": "dataverse.nl|doi:10.34894/9FOVX0",
+ "dataset": "DS220_FaceAttractivenessReplication",
+ "files": [
+  {
+   "path": "Data.7z",
+   "size": 6383160,
+   "md5": ""
+  },
+  {
+   "path": "ReadMe.txt",
+   "size": 3493,
+   "md5": ""
+  },
+  {
+   "path": "Scripts.7z",
+   "size": 2843,
+   "md5": ""
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "24710741",
+ "dataset": "DS107_WheeledHumanoidKanseiEEG",
+ "files": [
+  {
+   "path": "Research_Data_20261130.zip",
+   "size": 136058,
+   "md5": "bbb0c2c8dd6e73e6e05cb8b727f33bee"
+  }
+ ]
+}

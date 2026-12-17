@@ -1,0 +1,166 @@
+{
+ "node": "eu9p7",
+ "dataset": "DS110_HumanlikenessRobotsEMG",
+ "files": [
+  {
+   "path": "Study 1 Prolific Study/Study 1 Data File/Study one data.sav",
+   "size": 34738,
+   "md5": "e95577562a614371f9f9d27e436823e7"
+  },
+  {
+   "path": "Study 1 Prolific Study/Study 1 Materials/Study 1 Survey.pdf",
+   "size": 1313518,
+   "md5": "36a43b3d3e4764e0bbc39118eb3fa51a"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Audio files/AUDIO 1 - EVIL.docx",
+   "size": 20300,
+   "md5": "fee4e4ffdba29d1b5774e83fe595f2ff"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Audio files/Audio 2 - Good (Liam%27s Edit).docx",
+   "size": 22612,
+   "md5": "2d77f5c15eb1ef7d2aa0ba86b39cae38"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Audio files/Audio 2 - Good.mp3",
+   "size": 7523790,
+   "md5": "f1729171b9d2d0d10d6c626dfb6d1ea5"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Audio files/Audio 1 (Evil).mp3",
+   "size": 7445873,
+   "md5": "f8494a643782b17fe6dc681d956d9a9d"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Scenarios.docx",
+   "size": 14821,
+   "md5": "ae5c677e91921e34c0eddb825b446c5a"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/M05 Moss.jpg",
+   "size": 69820,
+   "md5": "a9374e10a6e039f05d9536cb5cea8a14"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/M06 EPFL biorobotics.jpg",
+   "size": 1436940,
+   "md5": "50c89c3052847f4a64cd2aea2f1c2a94"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/A02 Geminoid DK.jpg",
+   "size": 34063,
+   "md5": "1db2f9a690fd0e6ec469016f4e8ceddd"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/References.txt",
+   "size": 1697,
+   "md5": "a7ae4c9bd5ffb73870d81f7e315cbe99"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/H07 HRP 4 Kawada.jpg",
+   "size": 84864,
+   "md5": "c903a6d2dfff718617fe0d973ac0da7c"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/H02 Diego San Hanson.jpg",
+   "size": 203150,
+   "md5": "da9f4e90d8bb3db3e4f3c7704082dbdc"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/A06 Philip.jpg",
+   "size": 49929,
+   "md5": "e2db1c904a73156ff89a57f4ac5f342c"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/H05 Snackbot.jpg",
+   "size": 141311,
+   "md5": "f22292b5402910b7f122dcf76ede6076"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/A05 Philip DK.jpg",
+   "size": 30384,
+   "md5": "5a84f6b5c26fa66c5f1829ca5cd8d46c"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/A04 Geminoid F.jpg",
+   "size": 46767,
+   "md5": "8e4518e93ce9bed923edd72c18c2e2db"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/A03 Jules.jpg",
+   "size": 87217,
+   "md5": "32930df7b133472957c0d0658c8dd726"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/H01 Kobian.JPG",
+   "size": 40301,
+   "md5": "03da3de90690246bb320804293c001ff"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/H03 Kojiro.jpg",
+   "size": 65431,
+   "md5": "9bc70a3d42706fdc2777d22754f2658c"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/M02 four legged.jpg",
+   "size": 76636,
+   "md5": "20c80a264e79070f8ccbda7d3d4463df"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/M03 modular snake.jpg",
+   "size": 3393233,
+   "md5": "7bbd3915129f783bbfdbbc32d8be2e92"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Stimuli/Robot Images and Scenarios/Images/M01 Four Legged Explorer.jpg",
+   "size": 27600,
+   "md5": "4d089ffc3d559f8d42ead1c7794e8734"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Data Files/EMG Data .xlsx",
+   "size": 1446483,
+   "md5": "ec928771dd00b2a74095baed022e8436"
+  },
+  {
+   "path": "Study 2 EMG Study/Study 2 Data Files/Ratings Data.sav",
+   "size": 38108,
+   "md5": "6e22d0eb6a92322d9cae477ae865e610"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Participant Record sheet.docx",
+   "size": 17673,
+   "md5": "de99c52bc10275a23e96b423e493f958"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Information and debrief sheets.docx",
+   "size": 18179,
+   "md5": "0aeff02a5a87cbe85f2a9f0948f21267"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Robot attitudes questionnaire FINAL.doc",
+   "size": 47104,
+   "md5": "b17f2c6a69b2aa616e60c788945fd544"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Summary.docx",
+   "size": 218180,
+   "md5": "bd6c3d5b1da65eac30f8565a2700ecbf"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Robot attitudes for lab notebook.doc",
+   "size": 48128,
+   "md5": "86fb118bd2ee43d0ec3cb1c641c4643b"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Instructions.docx",
+   "size": 15308,
+   "md5": "3404a3385393c080ec8d3423e34b763b"
+  },
+  {
+   "path": "Study 2 EMG Study/Data Collection Materials/Demographic questionnaire FINAL.doc",
+   "size": 51200,
+   "md5": "f5439ba97a83bd937d562a49178de8e4"
+  }
+ ]
+}

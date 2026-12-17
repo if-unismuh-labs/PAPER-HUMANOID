@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "18895458",
+ "dataset": "DS119_HumanVsRobotAssistanceLoad",
+ "files": [
+  {
+   "path": "DATASETS.xlsx",
+   "size": 53227,
+   "md5": "e94e5e730045ddebae2e1da5d6145fad"
+  }
+ ]
+}

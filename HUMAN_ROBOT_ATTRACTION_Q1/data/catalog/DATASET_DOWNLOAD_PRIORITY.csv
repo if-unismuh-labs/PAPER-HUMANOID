@@ -117,11 +117,11 @@
 116,DS606,Cardio-visual synchrony and prosocial behaviour toward Pepper (Riddoch et al. 2023),D,unclear,NOT_AVAILABLE,not reported,,unknown,METADATA_ONLY,NO PUBLIC DATA
 117,DS608,Robot gaze-timing combinations and the uncanny valley (Hsieh et al. 2026),D,unclear,NOT_AVAILABLE,not reported,,unknown,METADATA_ONLY,NO PUBLIC DATA
 118,DS203,"Five Minutes to Love: self-disclosure, attraction and skin-conductance synchrony in real speed-dating events (NL/US/CN)",E,yes,OPEN,316,371996915,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
-119,DS210,Physiological synchrony is associated with attraction in a blind date setting (Prochazkova et al. 2021) - DataverseNL,E,yes,OPEN,142,372302806,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
-120,DS023,"Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",E,yes,OPEN,51,384385,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
-121,DS207,"Social and nonsocial synchrony are interrelated and romantically attractive (Cohen, Abargil, Ahissar & Atzil 2024) - speed-dating EDA synchrony",E,yes,OPEN,48,122331,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
-122,DS009,"EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",E,yes,ON_REQUEST,50,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
-123,DS211,Bio-behavioral synchrony as a potential mechanism for mate selection (Zeevi et al. 2022) - speed-date EDA + motion,E,yes,ON_REQUEST,not reported,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+119,DS023,"Autonomic-subjective affective space (ASAS; Cuve et al. 2023, IAPS)",E,yes,OPEN,51,384385,yes,DOCUMENTATION_READ,INSPECT/ACQUIRE (open)
+120,DS207,"Social and nonsocial synchrony are interrelated and romantically attractive (Cohen, Abargil, Ahissar & Atzil 2024) - speed-dating EDA synchrony",E,yes,OPEN,48,122331,yes,SAMPLE_INSPECTED,INSPECT/ACQUIRE (open)
+121,DS009,"EEG-based recognition of initial romantic attraction (human-human; Yuan, He & Liu 2022)",E,yes,ON_REQUEST,50,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+122,DS211,Bio-behavioral synchrony as a potential mechanism for mate selection (Zeevi et al. 2022) - speed-date EDA + motion,E,yes,ON_REQUEST,not reported,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
+123,DS210,Physiological synchrony is associated with attraction in a blind date setting (Prochazkova et al. 2021) - DataverseNL,E,yes,RESTRICTED,142,372302806,yes,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
 124,DS212,"MatchNMingle (Mingle part on 4TU.ResearchData; speed dates + cocktail party, wearables)",E,yes,RESTRICTED,92,,unknown,DOCUMENTATION_READ,REQUEST ACCESS (draft email)
 125,DS311,Generative brain-computer interface for personally attractive GAN faces (Spapé et al. 2021),E,yes,NOT_AVAILABLE,30,,unknown,METADATA_ONLY,NO PUBLIC DATA
 126,DS304,Differential gaze patterns in facial attractiveness and beauty evaluation of virtual characters (Shi et al. 2026),E,yes,NOT_AVAILABLE,24,,unknown,METADATA_ONLY,NO PUBLIC DATA

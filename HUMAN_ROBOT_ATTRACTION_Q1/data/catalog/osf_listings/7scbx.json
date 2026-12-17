@@ -1,0 +1,391 @@
+{
+ "node": "7scbx",
+ "dataset": "DS109_AnchoredAppearanceEMG",
+ "files": [
+  {
+   "path": "Pre-registration Document for Robots and IAPS.docx",
+   "size": 39247,
+   "md5": "16cb4584870e90ac6dd126b8908f05e1"
+  },
+  {
+   "path": "SPR2026 Study 2 Poster/SPR2026_Poster_Study2_AnchoredInAppearance_4.pdf",
+   "size": 1001609,
+   "md5": "eac7e4e573ff78b7e8e33a2ef8922014"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R18.png",
+   "size": 1965759,
+   "md5": "fddd52201a95fe5ab0487deb8bc51da1"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R26.jpg",
+   "size": 484932,
+   "md5": "7bfb7abe7153f25eb787823aec3cd45d"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R04.png",
+   "size": 2139248,
+   "md5": "72752d46042237aa959038b2f65e77dc"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R13.png",
+   "size": 1820862,
+   "md5": "6a3eb4ca4b0de1cbda45c9266fda7f35"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/human_anchor.png",
+   "size": 1836176,
+   "md5": "2114b4f74e92f2c02ab3a739f92a33e8"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R27.png",
+   "size": 1248363,
+   "md5": "93fbf0d770565df20c4f50b5c4eef654"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R24.png",
+   "size": 1441379,
+   "md5": "f904a5aaf206c429cc80e318deb39247"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R20.png",
+   "size": 1765356,
+   "md5": "0aede81a7d68df29edb9d7b867a55f01"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R16.png",
+   "size": 1821698,
+   "md5": "cf632c80b63cc78cbc97d2e7b9a31028"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R15.png",
+   "size": 1584457,
+   "md5": "8398379da5a54733bcdc9543f444becc"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R21.png",
+   "size": 1932814,
+   "md5": "ed463aedd32715322e0273d9e29d3278"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R05.png",
+   "size": 1504628,
+   "md5": "c1f9933d39d96dc3f7cf7e004a96afbe"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R01.png",
+   "size": 1730738,
+   "md5": "b6691ad25e6bb6851931ba9ade942554"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R22.png",
+   "size": 1735203,
+   "md5": "0eda404aae38340623d8442eb5e15a78"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R07.png",
+   "size": 2620065,
+   "md5": "2af94ef04412045ff4a52a7ef5bc4eb7"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R25.png",
+   "size": 2017730,
+   "md5": "d1edb5b21a7fad97c9910d2dbb44ca58"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R19.png",
+   "size": 2230266,
+   "md5": "a70c4fe91a76feafb0b1c198003bc1eb"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R28.png",
+   "size": 1884070,
+   "md5": "d7447e49395cdb6817b56e6f13812464"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R10.png",
+   "size": 2014708,
+   "md5": "a5c7134dcf4d75f071aa8a92daa09ac7"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R23.png",
+   "size": 1940801,
+   "md5": "8d1ae4dff5638fca26ff4b2753f6e4b2"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R06.png",
+   "size": 1978097,
+   "md5": "cb489b9aa3b10d55b7b715d6a46fbbf1"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R12.png",
+   "size": 2049645,
+   "md5": "812a6f6237aac485dfaf422f1326cf84"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R02.png",
+   "size": 1927372,
+   "md5": "27b7ae4bfd9b97dc3d582e3e3820a882"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R03.png",
+   "size": 5651870,
+   "md5": "9c949ca1ec47f056b098ec4ad40f9a09"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Still Robot Images Study 2/R09.png",
+   "size": 1864033,
+   "md5": "b8d787630fb9d4e88b14b58657af6351"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R20_social.mp4",
+   "size": 5635398,
+   "md5": "6b7164e148171a40b9a9b0ebe56f87bc"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R25_social.mp4",
+   "size": 2224477,
+   "md5": "e3132f9a193201ccf74a83e2a800b6fc"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R28_social.mp4",
+   "size": 7700112,
+   "md5": "13b2cfff15f5a7b10591ddf87e720616"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R07_neutral.mp4",
+   "size": 2671673,
+   "md5": "c5af4919ecf3917acf83b9824a28d057"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R10_neutral.mp4",
+   "size": 1682188,
+   "md5": "695b6c536367ab3e70982fd22b05c25e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R21_neutral.mp4",
+   "size": 1643939,
+   "md5": "df35fbfb6fa50f3dfc193bdc577c7bdf"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R01_social.mp4",
+   "size": 1749982,
+   "md5": "8c8e1bafb84b42b72ff0b10441690d4b"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R06_social.mp4",
+   "size": 8570299,
+   "md5": "b7738b5e28626932e2953e8cb84740fc"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R16_social.mp4",
+   "size": 8292213,
+   "md5": "2b4d0dee172e698ee3ac19b284b0fea3"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R09_neutral.mp4",
+   "size": 2672879,
+   "md5": "f0f7fe2f20cdb62d189bcff75d010df7"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R12_neutral.mp4",
+   "size": 9771400,
+   "md5": "d675368fdd98a76d5bbb56422a86952e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R23_neutral.mp4",
+   "size": 4663570,
+   "md5": "77ae315a755962678e0bf25d787da2a4"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R13_neutral.mp4",
+   "size": 8722821,
+   "md5": "49e241f8935cfdda0b7486dabb1b528e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R02_neutral.mp4",
+   "size": 7401033,
+   "md5": "d806fe2fb3791058c8bbf8d2a50c634a"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R26_social.mp4",
+   "size": 14278956,
+   "md5": "55097d0005f3884b69ea498a141da610"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R15_social.mp4",
+   "size": 4999394,
+   "md5": "d6e8448a2d3a1251cfa67586a115f0f7"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R18_social.mp4",
+   "size": 9311089,
+   "md5": "91b435e0dc38847ec8a8b4aa9040e74e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R24_neutral.mp4",
+   "size": 5786995,
+   "md5": "5ab6637dab6d8e5ffe81e1016cfdbc08"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R05_social.mp4",
+   "size": 11184988,
+   "md5": "9845475c562ad83fcd5a944009f4e0b7"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R04_social.mp4",
+   "size": 6211613,
+   "md5": "394dafa61f6fcceeef746240d0439428"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R03_neutral.mp4",
+   "size": 6549339,
+   "md5": "ceb1461c4d6a4b806c30b546478dad24"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R27_neutral.mp4",
+   "size": 6128056,
+   "md5": "1782615da15bfc44cb9d3d2519e998af"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R19_social.mp4",
+   "size": 23496065,
+   "md5": "a3130d979a5973eeab97b357a680f96e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set A Videos/R22_neutral.mp4",
+   "size": 7790612,
+   "md5": "e8a6189f2cbd50b19c9f0bed3c988f3e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R09_social.mp4",
+   "size": 696001,
+   "md5": "b87937002fe70ef0b0530c40c3223548"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R12_social.mp4",
+   "size": 14630901,
+   "md5": "5d2fa0e0b36bf3166fe385bfc9c61ec8"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R07_social.mp4",
+   "size": 1556461,
+   "md5": "415223713ce92b6517b8ce9829623da0"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R21_social.mp4",
+   "size": 1603690,
+   "md5": "3b305a97158c9732c7a83036b85ca643"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R01_neutral.mp4",
+   "size": 1866529,
+   "md5": "5a82a9fb792f8bbd525a4f05c3a46139"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R25_neutral.mp4",
+   "size": 2280274,
+   "md5": "18b744c111a724317e57ca6d4ccb3133"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R02_social.mp4",
+   "size": 16792026,
+   "md5": "4f03946efbdd2d59f3e1e05753bc64a4"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R06_neutral.mp4",
+   "size": 7855278,
+   "md5": "bcbbf1a3d5cc95a1443fdc608dbc3ed8"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R15_neutral.mp4",
+   "size": 6824148,
+   "md5": "09e0ed080c86f9da1851a0b38bcafc8b"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R04_neutral.mp4",
+   "size": 5829069,
+   "md5": "6b1e3c3a067f578cda70b9d06dde830e"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R20_neutral.mp4",
+   "size": 6313713,
+   "md5": "5a4a07271e49c3a10013057f9723ae00"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R27_social.mp4",
+   "size": 4279501,
+   "md5": "194635db41be85474ef55556c06ec951"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R05_neutral.mp4",
+   "size": 6409919,
+   "md5": "1b5458f7d4dbdb3af56637dbe85ebe1f"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R03_social.mp4",
+   "size": 9841681,
+   "md5": "bf6d49309ca689f0a9250a64f1444736"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R10_social.mp4",
+   "size": 5741753,
+   "md5": "cd60fce28bedc63e8b216536a4748ff3"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R22_social.mp4",
+   "size": 6770855,
+   "md5": "58e21e58db223bc962948f3503fb8673"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R13_social.mp4",
+   "size": 9990565,
+   "md5": "6313beed50b04744843c0ac2d4a38d17"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R18_neutral.mp4",
+   "size": 8499988,
+   "md5": "ae11b8f39d35eb61fe677f3637f132fa"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R23_social.mp4",
+   "size": 6158703,
+   "md5": "720ba5612aa5ccb0215939aa95a8f672"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R24_social.mp4",
+   "size": 6294501,
+   "md5": "63ac6a46afe9838a19745d9ec5c0793d"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R16_neutral.mp4",
+   "size": 7510645,
+   "md5": "ff74266cd82b97bec2cfe4efbc477fd3"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R19_neutral.mp4",
+   "size": 28289131,
+   "md5": "3088e7bb52a3e0d8cb88e61842e71e03"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R28_neutral.mp4",
+   "size": 8416647,
+   "md5": "66b3024c0e2f075c23432b8f9f39bf11"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Set B Videos/R26_neutral.mp4",
+   "size": 16112075,
+   "md5": "ab3429c0c6e74ec6ab22f02bbd9a37a2"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Human Videos/human_social.mp4",
+   "size": 869065,
+   "md5": "1870db556c1cb7641c7cb63ef546ef9f"
+  },
+  {
+   "path": "Robot Stimuli and Norms/Robot Videos Study 2/Human Videos/human_neutral.mp4",
+   "size": 877307,
+   "md5": "ef98cbef6a62a726cf51372e1559738f"
+  }
+ ]
+}

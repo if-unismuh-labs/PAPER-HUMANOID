@@ -1,0 +1,12 @@
+{
+ "repo": "zenodo",
+ "ident": "19040257",
+ "dataset": "DS114_PhysioHRC",
+ "files": [
+  {
+   "path": "PhysioHRC_1.0.zip",
+   "size": 45732484,
+   "md5": "edeec6ca02e06e3e2a05dd636f443ff7"
+  }
+ ]
+}

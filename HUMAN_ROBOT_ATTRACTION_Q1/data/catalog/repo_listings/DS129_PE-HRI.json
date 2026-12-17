@@ -1,0 +1,22 @@
+{
+ "repo": "zenodo",
+ "ident": "4633092",
+ "dataset": "DS129_PE-HRI",
+ "files": [
+  {
+   "path": "README.md",
+   "size": 8589,
+   "md5": "ef76e7c4c6d92ea23f9316baf6e2fa72"
+  },
+  {
+   "path": "PE-HRI_behavioral.csv",
+   "size": 13008,
+   "md5": "8006f72c1f581bdd3488a76372b66786"
+  },
+  {
+   "path": "PE-HRI_learning_and_performance.csv",
+   "size": 2339,
+   "md5": "527144cd9d158ee9062eb685a0e23ed8"
+  }
+ ]
+}

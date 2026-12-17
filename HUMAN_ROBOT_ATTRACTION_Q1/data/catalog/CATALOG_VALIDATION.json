@@ -45,7 +45,7 @@
   {
    "check": "Inspection quota ≤ 5,000,000,000 bytes",
    "passed": true,
-   "detail": "921,830,934"
+   "detail": "4,140,382,739"
   },
   {
    "check": "No checksum mismatch in manifest",
