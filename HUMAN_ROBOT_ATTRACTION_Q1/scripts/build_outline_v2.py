@@ -206,7 +206,14 @@ OUTLINE = [
 ]
 
 CITE = re.compile(r"\{([A-Z0-9\-]+)\}")
-PROSE = {("I. INTRODUCTION", None): ROOT / "manuscripts" / "src" / "04_CHAPTER_I_INTRODUCTION.src.md"}
+SRC = ROOT / "manuscripts" / "src"
+PROSE = {
+    ("I. INTRODUCTION", None): SRC / "04_CHAPTER_I_INTRODUCTION.src.md",
+    ("II. LITERATURE REVIEW", "2.1 Human–Robot Attraction and Social Interaction"): SRC / "05_CHAPTER_II_2_1.src.md",
+    ("II. LITERATURE REVIEW", "2.2 Physiological, Emotional, and Behavioral Responses to Robots"): SRC / "05_CHAPTER_II_2_2.src.md",
+    ("II. LITERATURE REVIEW", "2.3 Cross-Modal Response Discordance and Attraction Measurement"): SRC / "05_CHAPTER_II_2_3.src.md",
+    ("II. LITERATURE REVIEW", "2.4 Multimodal Explainable Learning and Research Gaps"): SRC / "05_CHAPTER_II_2_4.src.md",
+}
 
 
 def prose_paragraphs(ch, sub):
@@ -290,7 +297,7 @@ def main() -> int:
 
     def render(text: str) -> str:
         text = re.sub(r"\}\s+\{", "}{", text)
-        text = re.sub(r"\{([A-Z0-9\-]+)\}\{([A-Z0-9\-]+)\}", lambda m: f"[{num[m.group(1)]}], [{num[m.group(2)]}]", text)
+        text = re.sub(r"\{([A-Z0-9\-]+)\}\{([A-Z0-9\-]+)\}", lambda m: ", ".join(f"[{n}]" for n in sorted((num[m.group(1)], num[m.group(2)]))), text)
         return CITE.sub(lambda m: f"[{num[m.group(1)]}]", text)
 
     md = (ROOT / "manuscripts/02_ABSTRACT_KEYWORDS.md").read_text(encoding="utf-8")
