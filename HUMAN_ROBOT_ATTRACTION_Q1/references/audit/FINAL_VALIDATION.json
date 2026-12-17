@@ -70,12 +70,12 @@
   {
    "check": "Recent literature is primary (≥ 80% from 2022–2026)",
    "passed": true,
-   "detail": "{'2022–2026': 43, 'pre-2022': 7}"
+   "detail": "{'2022–2026': 40, 'pre-2022': 10}"
   },
   {
    "check": "Sections 3.4 and 3.6 supported by ≥ 2 references each",
    "passed": true,
-   "detail": "3.4=2, 3.6=5"
+   "detail": "3.4=2, 3.6=6"
   },
   {
    "check": "No key section unsupported",

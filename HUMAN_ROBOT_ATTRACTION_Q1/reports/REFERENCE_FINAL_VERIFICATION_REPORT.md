@@ -244,3 +244,34 @@ python scripts/build_final_bibliography.py          # rebuild setelah matriks Sc
 | Teks notice R06/R40 sebagian | Wajib dibaca penuh sebelum membahas detail R40 Studi 2 |
 | Penukaran diskresioner (6) | Menunggu persetujuan ChatGPT/Research Lead |
 | Dataset berpasangan attraction + fisiologi belum ada | Memengaruhi N01–N03, dan berpotensi isu kelayakan judul |
+
+
+---
+
+## Addendum REF-03 (2026-12-17) — Pembaruan untuk sitasi sumber dataset
+
+Pemicu: pada tahap DATA-01B/01C ditemukan dataset terbuka yang sudah diverifikasi dari file, tetapi paper sumbernya belum ada di bibliografi. Research Lead memilih "perbarui sekarang" dengan batas tetap ≤ 50.
+
+| Masuk (asal REF-03) | Dataset | Bukti | Keluar (SUPPORTING) |
+|---|---|---|---|
+| N-D301 Diekhof et al. 2025, *Sci. Rep.* (10.1038/s41598-025-15579-4) | DS301 | FULL_TEXT + file data | R40 (erratum; C1 berlebih) |
+| N-D401 Jin et al. 2026, *Humanit. Soc. Sci. Commun.* (10.1057/s41599-026-06613-5) | DS401 | ABSTRACT_ONLY + file data | R33 |
+| N-D303 Welsch et al. 2020, *PLOS ONE* (10.1371/journal.pone.0231539) | DS303 | FULL_TEXT + file data | R20 |
+| N-D300 Szczuka 2022, *Front. Psychol.* (10.3389/fpsyg.2022.719008) | DS300 | FULL_TEXT + file data | R14 |
+| N-D550 Fromberger et al. 2015, *PLOS ONE* (10.1371/journal.pone.0127156) | DS550 | FULL_TEXT + file data | R43 |
+| N-D217 Mathur & Reichling 2016, *Cognition* (10.1016/j.cognition.2015.09.008) | DS217 | ABSTRACT_ONLY + file data | R05 |
+
+Yang tidak dimasukkan:
+- **DS203** *Five Minutes to Love*: hanya ada sebagai preprint Authorea (10.22541/au.177089775.50810095/v1), tidak peer-reviewed. Disitasi lewat Data Availability bila dipakai.
+- **Reuten 2018** (DS500) dan **Oh & Ju 2020** (DS302): datanya belum diperoleh. Keduanya masuk cadangan prioritas bila data tiba; masing-masing harus menggantikan satu entri SUPPORTING.
+
+Hasil setelah REF-03 (diverifikasi ulang):
+- **50 entri**; 22/22 pemeriksaan lulus; parser `rispy` dan `bibtexparser` tetap konsisten.
+- Metadata: 46 VERIFIED, 4 VERIFIED_WITH_CORRECTIONS (R06 dan N-D303 karena ada notice; R18 dan N-D217 karena selisih tahun di OpenAlex, tahun issue Crossref yang dipakai); 0 FAIL.
+- Integritas: 0 retraksi; CORRECTED 2 (R06 corrigendum administratif; N-D303 republikasi Fig. 3 + SI, lihat `CORRECTION_ERRATUM_REPORT.md`).
+- Scopus tingkat jurnal: 50/50 tercakup pada tahun terbit. EID artikel dan kuartil tetap PENDING.
+- Screening: 26 FULL_TEXT, 22 ABSTRACT_ONLY, 2 METADATA_ONLY.
+- Rentang tahun: 40/50 (80%) terbit 2022–2026, tepat di ambang minimum. Menambah referensi pra-2022 lagi akan melanggar ambang ini.
+- Kategori: C1 11 · C2 4 · C3 8 · C4 4 · C5 12 · C6 4 · C7 4 · C8 3.
+
+Status keputusan tetap **CONDITIONAL_PASS**. Syarat yang terbuka sama seperti §20, ditambah dua penukaran yang menunggu data (Reuten, Oh & Ju).

@@ -57,3 +57,13 @@ Decision: the manuscript cites R40 only for the moderating role of social connec
 ## Bibliography-slot consequence
 
 Neither notice requires a separate entry under current use, so all five replacement slots remain available (45 retained + 5 new = 50).
+
+## REF-03 update (2026-12-17)
+
+- **R40 removed** from the active bibliography in the REF-03 swap (see exclusion registry). Its erratum (10.1016/j.techfore.2024.123804) no longer requires attention.
+- **N-D303 — Welsch et al. (2020), *PLOS ONE* 15(4): e0231539.**
+  - Notice: 10.1371/journal.pone.0239935 (Crossref `update-to`, type `correction`, publisher-sourced), 24 Sep 2020.
+  - Full notice text was read on the PLOS site (open access). It is a *Notice of Republication*: incorrect versions of Fig. 3 and of the Supporting Information files were published in error, and the article was republished on 18 May 2020.
+  - Impact: tables/figures yes (Fig. 3); dataset files yes (Supporting Information). No reported change to statistical results or conclusions.
+  - The S1–S3 files used in DATA-01C were downloaded on 2026-12-16 from the current article page, so they are the corrected (republished) versions.
+  - Decision: cite the original DOI. **No separate bibliography slot.** Mention the republication in the Data Availability statement if the dataset is used.

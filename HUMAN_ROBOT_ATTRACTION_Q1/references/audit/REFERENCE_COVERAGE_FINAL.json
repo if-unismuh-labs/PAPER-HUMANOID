@@ -5,7 +5,7 @@
   "C1": {
    "name": "Human–robot attraction and social interaction",
    "planning_target": 12,
-   "count": 13
+   "count": 11
   },
   "C2": {
    "name": "Attraction instruments and construct validity",
@@ -15,7 +15,7 @@
   "C3": {
    "name": "Human physiological measurement and processing",
    "planning_target": 8,
-   "count": 7
+   "count": 8
   },
   "C4": {
    "name": "Emotional and behavioral responses",
@@ -40,20 +40,20 @@
   "C8": {
    "name": "Dataset evidence and ethical considerations",
    "planning_target": 2,
-   "count": 2
+   "count": 3
   }
  },
  "sections": {
-  "2.1": 16,
-  "2.2": 15,
-  "2.3": 12,
+  "2.1": 15,
+  "2.2": 16,
+  "2.3": 13,
   "2.4": 4,
   "3.1": 1,
-  "3.2": 2,
-  "3.3": 12,
+  "3.2": 8,
+  "3.3": 10,
   "3.4": 2,
   "3.5": 3,
-  "3.6": 5,
+  "3.6": 6,
   "3.7": 3,
   "3.8": 4,
   "4.8": 2,
@@ -61,48 +61,48 @@
  },
  "key_sections_unsupported": [],
  "rq": {
-  "RQ1": 26,
+  "RQ1": 27,
   "RQ2": 6,
-  "RQ3": 17,
+  "RQ3": 21,
   "RQ4": 9,
-  "RQ5": 10,
+  "RQ5": 8,
   "RQ6": 8
  },
  "novelty": {
-  "N01": 14,
-  "N02": 17,
+  "N01": 13,
+  "N02": 21,
   "N03": 10,
-  "N04": 8,
-  "N05": 13,
-  "N06": 5
+  "N04": 6,
+  "N05": 14,
+  "N06": 6
  },
  "recency": {
-  "2022–2026": 43,
-  "pre-2022": 7
+  "2022–2026": 40,
+  "pre-2022": 10
  },
  "tier": {
-  "CORE": 33,
-  "SUPPORTING": 17
+  "CORE": 37,
+  "SUPPORTING": 13
  },
  "origin": {
-  "V3_49": 39,
-  "REF-02": 11
+  "V3_49": 33,
+  "REF-02": 11,
+  "REF-03": 6
  },
  "integrity": {
   "NO_NOTICE_FOUND": 48,
-  "CORRECTED": 1,
-  "ERRATUM": 1
+  "CORRECTED": 2
  },
  "metadata_status": {
-  "VERIFIED": 47,
-  "VERIFIED_WITH_CORRECTIONS": 3
+  "VERIFIED": 46,
+  "VERIFIED_WITH_CORRECTIONS": 4
  },
  "scopus_journal_level": {
   "JOURNAL_COVERED_IN_PUB_YEAR": 50
  },
  "screening_evidence": {
-  "ABSTRACT_ONLY": 23,
-  "FULL_TEXT": 24,
-  "METADATA_ONLY": 3
+  "ABSTRACT_ONLY": 22,
+  "FULL_TEXT": 26,
+  "METADATA_ONLY": 2
  }
 }

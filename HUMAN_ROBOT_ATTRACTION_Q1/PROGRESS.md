@@ -8,6 +8,7 @@
 | DATA-01 — Dataset discovery & feasibility audit | **Completed — decision NO-GO for main objective; partial-scope options O1–O4** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision before DATA-02 |
 | DATA-01B — Targeted dataset recovery | **Completed — CONDITIONAL GO (partial scope); robot attraction × physiology remains NO-GO** | 2026-12-16 | Awaiting ChatGPT audit and Research Lead decision |
 | DATA-01C — Expanded search and download | **Completed** — 156 candidates; robot attraction × physiology still 0 verified in files (DS500 Reuten on request) | 2026-12-16 | Awaiting replies (DS006, DS010, DS302) and Research Lead review |
+| REF-03 — Bibliography update for dataset source articles | **Completed — CONDITIONAL_PASS (50 entries)** | 2026-12-17 | Research Lead chose 'update now' |
 | STEP 02 — Remaining: reference acquisition, preliminary Abstract + Ch. I–III, dataset acquisition | Not started | — | Pending |
 
 ## STEP 01 log

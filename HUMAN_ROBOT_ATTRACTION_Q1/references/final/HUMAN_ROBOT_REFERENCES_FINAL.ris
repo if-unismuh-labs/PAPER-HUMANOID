@@ -83,23 +83,6 @@ N1  - R04 | C1 | sections 2.1;3.3 | CORE
 ER  - 
 
 TY  - JOUR
-TI  - Intimacy with Socially Interactive AI: Humans’ Preferences Between Physical Robots and Virtual Agents in Different Types of Relationships
-AU  - Liang, Qingyu
-AU  - Ollier-Malaterre, Ariane
-PY  - 2026
-DA  - 2026/07/02
-T2  - International Journal of Human–Computer Interaction
-JO  - International Journal of Human–Computer Interaction
-SP  - 1
-EP  - 34
-SN  - 1044-7318; 1532-7590
-PB  - Informa UK Limited
-DO  - 10.1080/10447318.2026.2676759
-UR  - https://doi.org/10.1080/10447318.2026.2676759
-N1  - R05 | C1 | sections 2.1 | SUPPORTING
-ER  - 
-
-TY  - JOUR
 TI  - Technically in love: Individual differences relating to sexual and platonic relationships with robots
 AU  - Leshner, Connor E.
 AU  - Johnson, Jessica R.
@@ -238,28 +221,6 @@ N1  - R11 | C3 | sections 2.2 | SUPPORTING
 ER  - 
 
 TY  - JOUR
-TI  - Evaluating the effects of active social touch and robot expressiveness on user attitudes and behaviour in human–robot interaction
-AU  - Gamboa-Montero, Juan Jose
-AU  - Carrasco-Martinez, Sara
-AU  - Fernandez-Rodicio, Enrique
-AU  - Alonso-Martin, Fernando
-AU  - Castillo, Jose Carlos
-PY  - 2025
-DA  - 2025/05/27
-T2  - Scientific Reports
-JO  - Scientific Reports
-J2  - Sci Rep
-VL  - 15
-IS  - 1
-SP  - 18483
-SN  - 2045-2322
-PB  - Springer Science and Business Media LLC
-DO  - 10.1038/s41598-025-01490-5
-UR  - https://doi.org/10.1038/s41598-025-01490-5
-N1  - R14 | C4 | sections 2.2 | SUPPORTING
-ER  - 
-
-TY  - JOUR
 TI  - Vague sensations. About the background and consequences of discordance between actual and perceived physiological changes
 AU  - Köteles, Ferenc
 PY  - 2024
@@ -348,27 +309,6 @@ PB  - Oxford University Press (OUP)
 DO  - 10.1093/ct/qtac020
 UR  - https://doi.org/10.1093/ct/qtac020
 N1  - R19 | C1 | sections 2.1;3.3 | SUPPORTING
-ER  - 
-
-TY  - JOUR
-TI  - Exploring the Role of Sociability, Ownership, and Affinity for Technology in Shaping Acceptance and Intention to Use Personal Assistance Robots.
-AU  - Roesler, Eileen
-AU  - Rudolph, Sophie
-AU  - Siebert, Felix Wilhelm
-PY  - 2024
-DA  - 2024/02/19
-T2  - International Journal of Social Robotics
-JO  - International Journal of Social Robotics
-J2  - Int J of Soc Robotics
-VL  - 16
-IS  - 6
-SP  - 1463
-EP  - 1474
-SN  - 1875-4791; 1875-4805
-PB  - Springer Science and Business Media LLC
-DO  - 10.1007/s12369-024-01098-1
-UR  - https://doi.org/10.1007/s12369-024-01098-1
-N1  - R20 | C1 | sections 2.1;3.3 | SUPPORTING
 ER  - 
 
 TY  - JOUR
@@ -510,23 +450,6 @@ N1  - R32 | C4 | sections 2.2;3.3 | CORE
 ER  - 
 
 TY  - JOUR
-TI  - How culture modulates anthropomorphism in Human-Robot Interaction: A review
-AU  - Roselli, Cecilia
-AU  - Lapomarda, Leonardo
-AU  - Datteri, Edoardo
-PY  - 2025
-T2  - Acta Psychologica
-JO  - Acta Psychologica
-VL  - 255
-SP  - 104871
-SN  - 0001-6918
-PB  - Elsevier BV
-DO  - 10.1016/j.actpsy.2025.104871
-UR  - https://doi.org/10.1016/j.actpsy.2025.104871
-N1  - R33 | C1 | sections 2.1;3.3 | SUPPORTING
-ER  - 
-
-TY  - JOUR
 TI  - Foundations & Trends in Multimodal Machine Learning: Principles, Challenges, and Open Questions
 AU  - Liang, Paul Pu
 AU  - Zadeh, Amir
@@ -605,22 +528,6 @@ N1  - R39 | C8 | sections 5.4 | SUPPORTING
 ER  - 
 
 TY  - JOUR
-TI  - Viewing machines as humans but humans as machines? Social connectedness shapes the robot anthropomorphism-dehumanization link
-AU  - Dang, Jianning
-AU  - Liu, Li
-PY  - 2024
-T2  - Technological Forecasting and Social Change
-JO  - Technological Forecasting and Social Change
-VL  - 208
-SP  - 123683
-SN  - 0040-1625
-PB  - Elsevier BV
-DO  - 10.1016/j.techfore.2024.123683
-UR  - https://doi.org/10.1016/j.techfore.2024.123683
-N1  - R40 | C1 | sections 2.1 | SUPPORTING | notice: erratum:10.1016/j.techfore.2024.123804 (source=publisher)
-ER  - 
-
-TY  - JOUR
 TI  - Separable amygdala activation patterns in the evaluations of robots
 AU  - Wei, Zhengde
 AU  - Chen, Ying
@@ -667,26 +574,6 @@ PB  - Springer Science and Business Media LLC
 DO  - 10.1007/s12369-024-01112-6
 UR  - https://doi.org/10.1007/s12369-024-01112-6
 N1  - R42 | C5 | sections 2.3 | CORE
-ER  - 
-
-TY  - JOUR
-TI  - Robotic gaze and human views: A systematic exploration of robotic gaze aversion and its effects on human behaviors and attitudes
-AU  - Koller, Michael
-AU  - Weiss, Astrid
-AU  - Hirschmanner, Matthias
-AU  - Vincze, Markus
-PY  - 2023
-DA  - 2023/04/10
-T2  - Frontiers in Robotics and AI
-JO  - Frontiers in Robotics and AI
-J2  - Front. Robot. AI
-VL  - 10
-SP  - 1062714
-SN  - 2296-9144
-PB  - Frontiers Media SA
-DO  - 10.3389/frobt.2023.1062714
-UR  - https://doi.org/10.3389/frobt.2023.1062714
-N1  - R43 | C4 | sections 2.2 | SUPPORTING
 ER  - 
 
 TY  - JOUR
@@ -1007,4 +894,127 @@ PB  - American Psychological Association (APA)
 DO  - 10.1037/bul0000128
 UR  - https://doi.org/10.1037/bul0000128
 N1  - N-P4 | C3 | sections 2.2;3.7 | CORE
+ER  - 
+
+TY  - JOUR
+TI  - The uncanny valley effect and immune activation in virtual reality
+AU  - Diekhof, Esther K.
+AU  - Kastner, Svenja
+AU  - Deinert, Donna
+AU  - Foerster, Monika
+AU  - Steinicke, Frank
+PY  - 2025
+DA  - 2025/08/19
+T2  - Scientific Reports
+JO  - Scientific Reports
+J2  - Sci Rep
+VL  - 15
+IS  - 1
+SP  - 30473
+SN  - 2045-2322
+PB  - Springer Science and Business Media LLC
+DO  - 10.1038/s41598-025-15579-4
+UR  - https://doi.org/10.1038/s41598-025-15579-4
+N1  - N-D301 | C3 | sections 2.2;3.2;3.6 | CORE
+ER  - 
+
+TY  - JOUR
+TI  - Falling in love with AI virtual agents: the role of physical attractiveness and perceived interactivity in parasocial romantic relationships
+AU  - Jin, Siyu
+AU  - Xu, Fang
+AU  - Yuan, Zihui
+AU  - Niu, Gengfeng
+AU  - Zhou, Zongkui
+PY  - 2026
+DA  - 2026/02/05
+T2  - Humanities and Social Sciences Communications
+JO  - Humanities and Social Sciences Communications
+J2  - Humanit Soc Sci Commun
+VL  - 13
+IS  - 1
+SP  - 284
+SN  - 2662-9992
+PB  - Springer Science and Business Media LLC
+DO  - 10.1057/s41599-026-06613-5
+UR  - https://doi.org/10.1057/s41599-026-06613-5
+N1  - N-D401 | C1 | sections 2.1;2.2;3.2 | CORE
+ER  - 
+
+TY  - JOUR
+TI  - Sexual attraction modulates interpersonal distance and approach-avoidance movements towards virtual agents in males
+AU  - Welsch, Robin
+AU  - von Castell, Christoph
+AU  - Rettenberger, Martin
+AU  - Turner, Daniel
+AU  - Hecht, Heiko
+AU  - Fromberger, Peter
+PY  - 2020
+DA  - 2020/04/21
+T2  - PLOS ONE
+JO  - PLOS ONE
+J2  - PLoS ONE
+VL  - 15
+IS  - 4
+SP  - e0231539
+SN  - 1932-6203
+PB  - Public Library of Science (PLoS)
+DO  - 10.1371/journal.pone.0231539
+UR  - https://doi.org/10.1371/journal.pone.0231539
+N1  - N-D303 | C4 | sections 2.2;3.2 | CORE | notice: correction:10.1371/journal.pone.0239935 (source=publisher)
+ER  - 
+
+TY  - JOUR
+TI  - Flirting With or Through Media: How the Communication Partners’ Ontological Class and Sexual Priming Affect Heterosexual Males’ Interest in Flirtatious Messages and Their Perception of the Source
+AU  - Szczuka, Jessica M.
+PY  - 2022
+DA  - 2022/02/22
+T2  - Frontiers in Psychology
+JO  - Frontiers in Psychology
+J2  - Front. Psychol.
+VL  - 13
+SP  - 719008
+SN  - 1664-1078
+PB  - Frontiers Media SA
+DO  - 10.3389/fpsyg.2022.719008
+UR  - https://doi.org/10.3389/fpsyg.2022.719008
+N1  - N-D300 | C1 | sections 2.1;3.2 | CORE
+ER  - 
+
+TY  - JOUR
+TI  - Virtual Viewing Time: The Relationship between Presence and Sexual Interest in Androphilic and Gynephilic Men
+AU  - Fromberger, Peter
+AU  - Meyer, Sabrina
+AU  - Kempf, Christina
+AU  - Jordan, Kirsten
+AU  - Müller, Jürgen L.
+PY  - 2015
+DA  - 2015/05/18
+T2  - PLOS ONE
+JO  - PLOS ONE
+J2  - PLoS ONE
+VL  - 10
+IS  - 5
+SP  - e0127156
+SN  - 1932-6203
+PB  - Public Library of Science (PLoS)
+DO  - 10.1371/journal.pone.0127156
+UR  - https://doi.org/10.1371/journal.pone.0127156
+N1  - N-D550 | C4 | sections 2.3;3.2 | SUPPORTING
+ER  - 
+
+TY  - JOUR
+TI  - Navigating a social world with robot partners: A quantitative cartography of the Uncanny Valley
+AU  - Mathur, Maya B.
+AU  - Reichling, David B.
+PY  - 2016
+T2  - Cognition
+JO  - Cognition
+VL  - 146
+SP  - 22
+EP  - 32
+SN  - 0010-0277
+PB  - Elsevier BV
+DO  - 10.1016/j.cognition.2015.09.008
+UR  - https://doi.org/10.1016/j.cognition.2015.09.008
+N1  - N-D217 | C8 | sections 2.1;3.2 | SUPPORTING
 ER  - 
